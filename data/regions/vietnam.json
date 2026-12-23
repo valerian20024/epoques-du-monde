@@ -1,0 +1,178 @@
+{
+  "id": "vietnam",
+  "name": "Vietnam",
+  "color": "#0e7490",
+  "before": "Le delta du fleuve Rouge et les montagnes voisines sont habités depuis des dizaines de milliers d'années par des chasseurs-cueilleurs, dits hoabinhiens.",
+  "eras": [
+    {
+      "id": "vietnam-rice-farmers",
+      "name": "Premiers riziculteurs",
+      "start": -2000,
+      "end": -700,
+      "approximate": true,
+      "text": "La riziculture arrive du sud de la Chine actuelle, puis le bronze.",
+      "dates": []
+    },
+    {
+      "id": "vietnam-dongson",
+      "name": "Dong Son",
+      "start": -700,
+      "end": -111,
+      "approximate": true,
+      "text": "Grands tambours de bronze, échangés dans toute l'Asie du Sud-Est, et premières citadelles.",
+      "debated": "La tradition fait remonter les rois Hùng à 2879 av. J.-C. L'archéologie ne confirme pas une date aussi ancienne.",
+      "dates": [
+        {
+          "year": -257,
+          "text": "Royaume d'Âu Lạc, citadelle de Cổ Loa (vers)",
+          "label": "Cổ Loa"
+        }
+      ]
+    },
+    {
+      "id": "vietnam-chinese-rule",
+      "name": "Domination chinoise",
+      "start": -111,
+      "end": 938,
+      "foreignRule": true,
+      "text": "Mille ans dans l'empire chinois, avec des révoltes répétées. Écriture, administration et bouddhisme s'installent.",
+      "dates": [
+        {
+          "year": 40,
+          "text": "Révolte des sœurs Trưng",
+          "label": "Sœurs Trưng"
+        },
+        {
+          "year": 544,
+          "text": "Lý Bí se proclame empereur"
+        },
+        {
+          "year": 938,
+          "text": "Victoire du fleuve Bạch Đằng, indépendance"
+        }
+      ]
+    },
+    {
+      "id": "vietnam-champa",
+      "name": "Champa",
+      "start": 192,
+      "end": 1832,
+      "approximate": true,
+      "text": "Au centre et au sud, royaumes cham de langue austronésienne, hindous puis en partie musulmans, bâtisseurs de Mỹ Sơn.",
+      "dates": [
+        {
+          "year": 1177,
+          "text": "Les Chams pillent Angkor"
+        },
+        {
+          "year": 1471,
+          "text": "Le Dai Viet prend Vijaya, capitale cham",
+          "label": "Chute de Vijaya"
+        }
+      ]
+    },
+    {
+      "id": "vietnam-daiviet",
+      "name": "Dai Viet des Ly et des Tran",
+      "start": 938,
+      "end": 1407,
+      "text": "Un royaume indépendant autour de l'actuelle Hanoï, qui repousse trois fois les Mongols.",
+      "dates": [
+        {
+          "year": 1010,
+          "text": "Fondation de Thăng Long, la future Hanoï",
+          "label": "Hanoï"
+        },
+        {
+          "year": 1288,
+          "text": "Victoire navale sur les Mongols"
+        }
+      ]
+    },
+    {
+      "id": "vietnam-le",
+      "name": "Dynastie Le et seigneurs rivaux",
+      "start": 1407,
+      "end": 1802,
+      "text": "Après vingt ans d'occupation Ming, un État confucéen s'étend vers le sud. Il se divise ensuite entre deux familles de seigneurs.",
+      "dates": [
+        {
+          "year": 1428,
+          "text": "Lê Lợi chasse les Ming",
+          "label": "Lê Lợi"
+        },
+        {
+          "year": 1651,
+          "text": "Dictionnaire d'Alexandre de Rhodes, base de l'écriture latine"
+        },
+        {
+          "year": 1771,
+          "text": "Révolte des Tây Sơn"
+        }
+      ]
+    },
+    {
+      "id": "vietnam-nguyen",
+      "name": "Empire Nguyen",
+      "start": 1802,
+      "end": 1945,
+      "text": "Le pays est unifié depuis Huê, puis la dynastie ne règne plus que sous contrôle français.",
+      "dates": [
+        {
+          "year": 1802,
+          "text": "Gia Long unifie le Vietnam",
+          "label": "Huê"
+        }
+      ]
+    },
+    {
+      "id": "vietnam-colonial",
+      "name": "Colonisation française",
+      "start": 1859,
+      "end": 1954,
+      "foreignRule": true,
+      "text": "Cochinchine, Annam et Tonkin entrent dans l'Indochine. Plantations, prisons et mouvements nationalistes.",
+      "dates": [
+        {
+          "year": 1859,
+          "text": "Les Français prennent Saïgon"
+        },
+        {
+          "year": 1887,
+          "text": "Union indochinoise"
+        },
+        {
+          "year": 1945,
+          "text": "Grande famine, puis Hô Chi Minh proclame l'indépendance"
+        },
+        {
+          "year": 1954,
+          "text": "Diên Biên Phu",
+          "label": "Diên Biên Phu"
+        }
+      ]
+    },
+    {
+      "id": "vietnam-contemporary",
+      "name": "Vietnam indépendant",
+      "start": 1954,
+      "end": null,
+      "text": "Deux États, une guerre qui fait des millions de morts, la réunification, puis l'ouverture économique.",
+      "dates": [
+        {
+          "year": 1965,
+          "text": "Débarquement massif de troupes américaines"
+        },
+        {
+          "year": 1975,
+          "text": "Chute de Saïgon, réunification",
+          "label": "Réunification"
+        },
+        {
+          "year": 1986,
+          "text": "Réformes du Đổi mới"
+        }
+      ]
+    }
+  ]
+}

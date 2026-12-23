@@ -1,0 +1,194 @@
+{
+  "id": "mesoamerica",
+  "name": "Mésoamérique et Amérique centrale",
+  "shortName": "Mésoamérique",
+  "color": "#9a3f8f",
+  "before": "Le maïs est domestiqué au Mexique il y a environ 9 000 ans et nourrira tout le continent.",
+  "eras": [
+    {
+      "id": "mesoamerica-olmecs",
+      "name": "Olmèques",
+      "start": -1500,
+      "end": -400,
+      "approximate": true,
+      "text": "Sur le golfe du Mexique : têtes colossales, centres cérémoniels, influence sur toute la Mésoamérique.",
+      "dates": [
+        {
+          "year": -900,
+          "text": "Déclin de San Lorenzo, essor de La Venta (vers)",
+          "label": "Olmèques"
+        }
+      ]
+    },
+    {
+      "id": "mesoamerica-preclassic",
+      "name": "Mayas préclassiques",
+      "start": -1000,
+      "end": 250,
+      "approximate": true,
+      "text": "Au Guatemala, d'immenses cités comme El Mirador précèdent de loin l'âge dit classique.",
+      "dates": [
+        {
+          "year": -300,
+          "text": "Essor d'El Mirador (vers)",
+          "label": "El Mirador"
+        }
+      ]
+    },
+    {
+      "id": "mesoamerica-zapotecs",
+      "name": "Zapotèques de Monte Albán",
+      "start": -500,
+      "end": 850,
+      "approximate": true,
+      "text": "Sur une montagne aplanie d'Oaxaca, l'une des premières villes et des premières écritures d'Amérique.",
+      "dates": [
+        {
+          "year": -500,
+          "text": "Fondation de Monte Albán (vers)",
+          "label": "Monte Albán"
+        }
+      ]
+    },
+    {
+      "id": "mesoamerica-teotihuacan",
+      "name": "Teotihuacan",
+      "start": -100,
+      "end": 600,
+      "approximate": true,
+      "text": "Ville de plus de 100 000 habitants près de Mexico, aux grandes pyramides, dont on ignore la langue.",
+      "dates": [
+        {
+          "year": 378,
+          "text": "Teotihuacan intervient à Tikal"
+        }
+      ]
+    },
+    {
+      "id": "mesoamerica-classic-maya",
+      "name": "Mayas classiques",
+      "start": 250,
+      "end": 900,
+      "approximate": true,
+      "text": "Cités-États rivales, seule écriture d'Amérique largement déchiffrée, calendriers et astronomie.",
+      "dates": [
+        {
+          "year": 683,
+          "text": "Mort du roi Pakal de Palenque",
+          "label": "Pakal"
+        },
+        {
+          "year": 800,
+          "text": "Abandon progressif des cités du sud (IXe siècle)"
+        }
+      ]
+    },
+    {
+      "id": "mesoamerica-isthmus",
+      "name": "Chefferies de l'isthme",
+      "start": 700,
+      "end": 1550,
+      "approximate": true,
+      "text": "Au Costa Rica et au Panama, orfèvres et sculpteurs plus proches de la Colombie que du Mexique. On leur doit les sphères de pierre du Diquís.",
+      "dates": []
+    },
+    {
+      "id": "mesoamerica-toltecs",
+      "name": "Toltèques et Mayas du Yucatán",
+      "start": 900,
+      "end": 1450,
+      "approximate": true,
+      "text": "Tula, Chichén Itzá, puis Mayapán.",
+      "dates": [
+        {
+          "year": 987,
+          "text": "Chichén Itzá domine le Yucatán (vers)"
+        }
+      ]
+    },
+    {
+      "id": "mesoamerica-aztecs",
+      "name": "Aztèques (Mexicas)",
+      "start": 1325,
+      "end": 1521,
+      "text": "Tenochtitlan, sur son lac, domine le centre du Mexique par l'alliance et le tribut.",
+      "dates": [
+        {
+          "year": 1325,
+          "text": "Fondation de Tenochtitlan (date traditionnelle)",
+          "label": "Tenochtitlan"
+        },
+        {
+          "year": 1428,
+          "text": "Triple Alliance"
+        },
+        {
+          "year": 1521,
+          "text": "Chute de Tenochtitlan"
+        }
+      ]
+    },
+    {
+      "id": "mesoamerica-new-spain",
+      "name": "Nouvelle-Espagne",
+      "start": 1521,
+      "end": 1821,
+      "foreignRule": true,
+      "text": "Catastrophe démographique, évangélisation et mines d'argent. Mexico relie l'Europe à l'Asie par Acapulco et Manille.",
+      "dates": [
+        {
+          "year": 1535,
+          "text": "Premier vice-roi à Mexico"
+        },
+        {
+          "year": 1565,
+          "text": "Première liaison régulière avec Manille"
+        },
+        {
+          "year": 1697,
+          "text": "Chute de Nojpetén, dernière cité maya indépendante",
+          "label": "Nojpetén"
+        },
+        {
+          "year": 1810,
+          "text": "Hidalgo appelle à l'indépendance"
+        }
+      ]
+    },
+    {
+      "id": "mesoamerica-republics",
+      "name": "Républiques",
+      "start": 1821,
+      "end": null,
+      "text": "Indépendances, interventions des États-Unis, révolutions et guerres civiles, renouveau des mouvements autochtones.",
+      "dates": [
+        {
+          "year": 1821,
+          "text": "Indépendance du Mexique et de l'Amérique centrale",
+          "label": "Indépendance"
+        },
+        {
+          "year": 1910,
+          "text": "Révolution mexicaine",
+          "label": "Révolution"
+        },
+        {
+          "year": 1914,
+          "text": "Ouverture du canal de Panama"
+        },
+        {
+          "year": 1954,
+          "text": "Coup d'État au Guatemala, soutenu par la CIA"
+        },
+        {
+          "year": 1979,
+          "text": "Révolution sandiniste au Nicaragua"
+        },
+        {
+          "year": 1994,
+          "text": "Soulèvement zapatiste au Chiapas"
+        }
+      ]
+    }
+  ]
+}

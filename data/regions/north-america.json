@@ -1,0 +1,280 @@
+{
+  "id": "north-america",
+  "name": "Amérique du Nord",
+  "color": "#2b6ca3",
+  "before": "Peuplement depuis au moins 15 000 ans, et peut-être plus de 21 000 d'après les empreintes de White Sands. La ligne réunit les États-Unis et le sud du Canada.",
+  "eras": [
+    {
+      "id": "north-america-archaic",
+      "name": "Archaïque et Poverty Point",
+      "start": -3000,
+      "end": -1000,
+      "approximate": true,
+      "text": "Chasseurs-cueilleurs bâtisseurs : les levées de terre de Poverty Point, en Louisiane, attirent des échanges à longue distance.",
+      "dates": [
+        {
+          "year": -1600,
+          "text": "Grands travaux de Poverty Point (vers)",
+          "label": "Poverty Point"
+        }
+      ]
+    },
+    {
+      "id": "north-america-northwest-coast",
+      "name": "Côte nord-ouest",
+      "start": -1000,
+      "end": 1850,
+      "approximate": true,
+      "text": "Haïdas, Tlingits et leurs voisins vivent du saumon dans de grands villages de bois, avec une noblesse, des mâts sculptés et le potlatch.",
+      "dates": [
+        {
+          "year": 1774,
+          "text": "Premiers échanges avec des navires européens"
+        }
+      ]
+    },
+    {
+      "id": "north-america-hopewell",
+      "name": "Adena et Hopewell",
+      "start": -500,
+      "end": 500,
+      "approximate": true,
+      "text": "Tertres géométriques de l'Ohio et réseaux d'échange des Rocheuses au golfe du Mexique.",
+      "dates": []
+    },
+    {
+      "id": "north-america-pueblos",
+      "name": "Pueblos ancestraux",
+      "start": 1,
+      "end": 1300,
+      "approximate": true,
+      "text": "Agriculteurs du Sud-Ouest, bâtisseurs de Chaco Canyon et de Mesa Verde. Leurs descendants y vivent toujours.",
+      "dates": [
+        {
+          "year": 1050,
+          "text": "Apogée de Chaco Canyon (vers)",
+          "label": "Chaco"
+        },
+        {
+          "year": 1276,
+          "text": "Grande sécheresse, puis départ de Mesa Verde"
+        }
+      ]
+    },
+    {
+      "id": "north-america-mississippians",
+      "name": "Mississippiens et Cahokia",
+      "start": 900,
+      "end": 1600,
+      "approximate": true,
+      "text": "Près de l'actuel Saint-Louis, Cahokia compte peut-être 10 000 à 20 000 habitants vers 1100.",
+      "dates": [
+        {
+          "year": 1050,
+          "text": "Essor soudain de Cahokia (vers)",
+          "label": "Cahokia"
+        },
+        {
+          "year": 1350,
+          "text": "Cahokia est abandonnée (vers)"
+        }
+      ]
+    },
+    {
+      "id": "north-america-haudenosaunee",
+      "name": "Confédération haudenosaunee",
+      "start": 1450,
+      "end": 1784,
+      "approximate": true,
+      "text": "Cinq puis six nations iroquoises unies par une Grande Loi de paix, arbitres entre Français et Britanniques.",
+      "debated": "La fondation est datée de 1142 par une lecture de la tradition orale, du XVe ou du XVIe siècle par beaucoup d'historiens. La confédération existe toujours.",
+      "dates": [
+        {
+          "year": 1722,
+          "text": "Les Tuscarora deviennent la sixième nation (vers)"
+        },
+        {
+          "year": 1779,
+          "text": "Une armée américaine détruit leurs villages"
+        }
+      ]
+    },
+    {
+      "id": "north-america-colonies",
+      "name": "Colonies espagnoles et anglaises",
+      "start": 1565,
+      "end": 1776,
+      "foreignRule": true,
+      "text": "Espagnols, Néerlandais et Anglais s'implantent. Épidémies et guerres frappent les nations autochtones.",
+      "dates": [
+        {
+          "year": 1565,
+          "text": "Les Espagnols fondent Saint Augustine"
+        },
+        {
+          "year": 1607,
+          "text": "Fondation de Jamestown"
+        },
+        {
+          "year": 1619,
+          "text": "Premiers Africains captifs en Virginie anglaise",
+          "label": "1619"
+        }
+      ]
+    },
+    {
+      "id": "north-america-new-france",
+      "name": "Nouvelle-France",
+      "start": 1608,
+      "end": 1763,
+      "foreignRule": true,
+      "text": "Du Saint-Laurent à la Louisiane, une colonie peu peuplée, fondée sur la fourrure et des alliances autochtones.",
+      "dates": [
+        {
+          "year": 1608,
+          "text": "Champlain fonde Québec",
+          "label": "Québec"
+        },
+        {
+          "year": 1701,
+          "text": "Grande Paix de Montréal avec une quarantaine de nations"
+        },
+        {
+          "year": 1755,
+          "text": "Déportation des Acadiens"
+        }
+      ]
+    },
+    {
+      "id": "north-america-plains",
+      "name": "Nations cavalières des Plaines",
+      "start": 1680,
+      "end": 1890,
+      "approximate": true,
+      "text": "Avec le cheval, Comanches et Lakotas bâtissent de vraies puissances, jusqu'aux guerres contre les États-Unis.",
+      "dates": [
+        {
+          "year": 1680,
+          "text": "Révolte des Pueblos contre l'Espagne",
+          "label": "Révolte pueblo"
+        },
+        {
+          "year": 1876,
+          "text": "Victoire de Little Bighorn"
+        },
+        {
+          "year": 1890,
+          "text": "Massacre de Wounded Knee"
+        }
+      ]
+    },
+    {
+      "id": "north-america-canada",
+      "name": "Canada",
+      "start": 1763,
+      "end": null,
+      "text": "Colonies britanniques, puis fédération bilingue. Les peuples autochtones y subissent réserves et pensionnats, puis regagnent des droits.",
+      "dates": [
+        {
+          "year": 1763,
+          "text": "La France cède la Nouvelle-France"
+        },
+        {
+          "year": 1867,
+          "text": "Confédération canadienne",
+          "label": "Canada"
+        },
+        {
+          "year": 1885,
+          "text": "Écrasement de la résistance métisse de Louis Riel"
+        },
+        {
+          "year": 1995,
+          "text": "Le Québec refuse de peu la souveraineté"
+        },
+        {
+          "year": 2008,
+          "text": "Excuses officielles pour les pensionnats autochtones"
+        }
+      ]
+    },
+    {
+      "id": "north-america-expansion",
+      "name": "Indépendance, expansion, esclavage",
+      "start": 1776,
+      "end": 1865,
+      "text": "Une république fondée sur la liberté, qui s'étend aux dépens des autochtones et du Mexique et repose en partie sur l'esclavage.",
+      "dates": [
+        {
+          "year": 1776,
+          "text": "Déclaration d'indépendance",
+          "label": "1776"
+        },
+        {
+          "year": 1830,
+          "text": "Indian Removal Act, puis Piste des larmes"
+        },
+        {
+          "year": 1848,
+          "text": "Le Mexique cède la moitié de son territoire"
+        },
+        {
+          "year": 1861,
+          "text": "Guerre de Sécession"
+        }
+      ]
+    },
+    {
+      "id": "north-america-industry",
+      "name": "Industrie et ségrégation",
+      "start": 1865,
+      "end": 1945,
+      "text": "Première économie du monde, grande immigration, lois raciales dans le Sud.",
+      "dates": [
+        {
+          "year": 1865,
+          "text": "Abolition de l'esclavage",
+          "label": "Abolition"
+        },
+        {
+          "year": 1896,
+          "text": "La Cour suprême valide la ségrégation"
+        },
+        {
+          "year": 1924,
+          "text": "Citoyenneté accordée aux Amérindiens"
+        },
+        {
+          "year": 1929,
+          "text": "Krach de Wall Street"
+        }
+      ]
+    },
+    {
+      "id": "north-america-contemporary",
+      "name": "Superpuissance",
+      "start": 1945,
+      "end": null,
+      "text": "Guerre froide, droits civiques, conquête spatiale, domination culturelle et numérique.",
+      "dates": [
+        {
+          "year": 1964,
+          "text": "Loi sur les droits civiques",
+          "label": "Droits civiques"
+        },
+        {
+          "year": 1969,
+          "text": "Premiers pas sur la Lune"
+        },
+        {
+          "year": 2001,
+          "text": "Attentats du 11 septembre"
+        },
+        {
+          "year": 2008,
+          "text": "Élection de Barack Obama"
+        }
+      ]
+    }
+  ]
+}

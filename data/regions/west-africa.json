@@ -1,0 +1,227 @@
+{
+  "id": "west-africa",
+  "name": "Afrique de l'Ouest",
+  "color": "#4d7a12",
+  "before": "Au Mali, à Ounjougou, une poterie a plus de 11 000 ans. Elle compte parmi les plus anciennes d'Afrique.",
+  "eras": [
+    {
+      "id": "west-africa-tichitt",
+      "name": "Tichitt",
+      "start": -2000,
+      "end": -300,
+      "approximate": true,
+      "text": "Villages de pierre en Mauritanie : culture du mil et élevage, au bord d'un Sahara qui s'assèche.",
+      "dates": []
+    },
+    {
+      "id": "west-africa-nok",
+      "name": "Nok",
+      "start": -1000,
+      "end": 300,
+      "approximate": true,
+      "text": "Au Nigeria actuel : terres cuites expressives et l'une des plus anciennes métallurgies du fer d'Afrique.",
+      "debated": "Les dates varient beaucoup : de 1500 à 500 av. J.-C. pour le début selon les études.",
+      "dates": [
+        {
+          "year": -500,
+          "text": "Fourneaux à fer de la culture Nok (vers)",
+          "label": "Fer"
+        }
+      ]
+    },
+    {
+      "id": "west-africa-djenne",
+      "name": "Djenné-Djeno",
+      "start": -250,
+      "end": 1400,
+      "approximate": true,
+      "text": "Ville du delta intérieur du Niger, née du commerce local bien avant les routes arabes.",
+      "dates": []
+    },
+    {
+      "id": "west-africa-ghana",
+      "name": "Ghana (Wagadou)",
+      "start": 300,
+      "end": 1240,
+      "approximate": true,
+      "text": "Empire soninké, maître de l'or échangé contre le sel du Sahara.",
+      "debated": "Sa naissance est située entre le IVe et le VIIIe siècle, et la conquête almoravide de 1076 est contestée.",
+      "dates": [
+        {
+          "year": 1068,
+          "text": "Al-Bakri décrit la cour du Ghana",
+          "label": "Al-Bakri"
+        }
+      ]
+    },
+    {
+      "id": "west-africa-kanem",
+      "name": "Kanem-Bornou",
+      "start": 850,
+      "end": 1900,
+      "approximate": true,
+      "text": "Autour du lac Tchad, une des plus longues dynasties d'Afrique, les Sayfawa.",
+      "dates": [
+        {
+          "year": 1380,
+          "text": "La cour quitte le Kanem pour le Bornou (vers)"
+        },
+        {
+          "year": 1571,
+          "text": "Début du règne d'Idris Alawma (vers)"
+        }
+      ]
+    },
+    {
+      "id": "west-africa-ife",
+      "name": "Ifé et Bénin",
+      "start": 1100,
+      "end": 1897,
+      "approximate": true,
+      "text": "Cités de la forêt, célèbres pour leurs têtes de laiton et leurs plaques de palais.",
+      "dates": [
+        {
+          "year": 1300,
+          "text": "Apogée de l'art d'Ifé (vers)",
+          "label": "Ifé"
+        },
+        {
+          "year": 1440,
+          "text": "Ewuare agrandit le Bénin (vers)"
+        },
+        {
+          "year": 1897,
+          "text": "Les Britanniques pillent Benin City"
+        }
+      ]
+    },
+    {
+      "id": "west-africa-mali",
+      "name": "Mali",
+      "start": 1235,
+      "end": 1610,
+      "approximate": true,
+      "text": "Fondé par Soundiata Keïta. Tombouctou et Djenné deviennent des villes de savoir.",
+      "dates": [
+        {
+          "year": 1235,
+          "text": "Victoire de Soundiata à Kirina (vers)",
+          "label": "Soundiata"
+        },
+        {
+          "year": 1324,
+          "text": "Pèlerinage de Mansa Moussa à La Mecque",
+          "label": "Mansa Moussa"
+        },
+        {
+          "year": 1352,
+          "text": "Voyage d'Ibn Battuta au Mali"
+        }
+      ]
+    },
+    {
+      "id": "west-africa-songhai",
+      "name": "Songhaï",
+      "start": 1464,
+      "end": 1591,
+      "text": "Depuis Gao, le plus vaste empire ouest-africain, doté d'une administration et d'une flotte sur le Niger.",
+      "dates": [
+        {
+          "year": 1468,
+          "text": "Sonni Ali prend Tombouctou"
+        },
+        {
+          "year": 1493,
+          "text": "Askia Mohammed prend le pouvoir",
+          "label": "Askia"
+        },
+        {
+          "year": 1591,
+          "text": "Défaite de Tondibi face au Maroc"
+        }
+      ]
+    },
+    {
+      "id": "west-africa-coastal-kingdoms",
+      "name": "Oyo, Dahomey, Ashanti",
+      "start": 1600,
+      "end": 1901,
+      "approximate": true,
+      "text": "Royaumes puissants, dont la richesse et les guerres sont liées à la traite atlantique, puis à l'huile de palme.",
+      "dates": [
+        {
+          "year": 1701,
+          "text": "L'Ashanti d'Osei Tutu s'émancipe",
+          "label": "Ashanti"
+        },
+        {
+          "year": 1818,
+          "text": "Début du règne de Ghézo au Dahomey"
+        }
+      ]
+    },
+    {
+      "id": "west-africa-sokoto",
+      "name": "Sokoto et États jihadistes",
+      "start": 1804,
+      "end": 1903,
+      "text": "Des lettrés peuls fondent de nouveaux États islamiques. Le califat de Sokoto est l'un des plus grands États d'Afrique.",
+      "dates": [
+        {
+          "year": 1804,
+          "text": "Usman dan Fodio lance son mouvement",
+          "label": "Sokoto"
+        }
+      ]
+    },
+    {
+      "id": "west-africa-colonial",
+      "name": "Colonisation",
+      "start": 1885,
+      "end": 1960,
+      "foreignRule": true,
+      "text": "Partage entre Français, Britanniques, Allemands et Portugais : travail forcé et cultures d'exportation.",
+      "dates": [
+        {
+          "year": 1895,
+          "text": "Création de l'Afrique-Occidentale française"
+        },
+        {
+          "year": 1944,
+          "text": "Massacre de tirailleurs à Thiaroye"
+        }
+      ]
+    },
+    {
+      "id": "west-africa-contemporary",
+      "name": "États indépendants",
+      "start": 1957,
+      "end": null,
+      "text": "Indépendances portées par Nkrumah, Senghor ou Sékou Touré, puis intégration régionale et crises sahéliennes.",
+      "dates": [
+        {
+          "year": 1957,
+          "text": "Indépendance du Ghana",
+          "label": "Ghana"
+        },
+        {
+          "year": 1960,
+          "text": "L'« année de l'Afrique »",
+          "label": "1960"
+        },
+        {
+          "year": 1967,
+          "text": "Guerre du Biafra, jusqu'en 1970"
+        },
+        {
+          "year": 1975,
+          "text": "Création de la CEDEAO"
+        },
+        {
+          "year": 2023,
+          "text": "Coup d'État au Niger, après le Mali et le Burkina Faso"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": "central-africa",
+  "name": "Afrique centrale",
+  "color": "#a67000",
+  "before": "L'os d'Ishango, entaillé de séries de traits il y a environ 20 000 ans, vient des rives du lac Édouard, au Congo. Il est conservé à Bruxelles.",
+  "eras": [
+    {
+      "id": "central-africa-forest-peoples",
+      "name": "Peuples de la forêt",
+      "start": -3000,
+      "end": 500,
+      "approximate": true,
+      "text": "Chasseurs-cueilleurs du bassin du Congo, dont les Baka, les Mbuti et les Twa sont les héritiers.",
+      "dates": []
+    },
+    {
+      "id": "central-africa-bantu-expansion",
+      "name": "Expansion bantoue",
+      "start": -2000,
+      "end": 500,
+      "approximate": true,
+      "text": "Depuis le Cameroun, des langues, l'agriculture et plus tard le fer se diffusent de proche en proche vers le sud et l'est.",
+      "debated": "Il s'agit d'une longue série de migrations et d'échanges. Son rythme et ses routes sont discutés.",
+      "dates": [
+        {
+          "year": -500,
+          "text": "Le fer est travaillé au Cameroun et au Gabon (vers)",
+          "label": "Fer"
+        }
+      ]
+    },
+    {
+      "id": "central-africa-upemba",
+      "name": "Upemba",
+      "start": 400,
+      "end": 1400,
+      "approximate": true,
+      "text": "Autour des lacs du Katanga, des tombes riches en fer, en cuivre et en ivoire annoncent les royaumes luba.",
+      "dates": [
+        {
+          "year": 900,
+          "text": "Tombes richement dotées de Sanga (vers)",
+          "label": "Sanga"
+        }
+      ]
+    },
+    {
+      "id": "central-africa-kongo",
+      "name": "Kongo",
+      "start": 1390,
+      "end": 1857,
+      "approximate": true,
+      "text": "Royaume centralisé qui adopte le christianisme et écrit au pape, puis que la traite et les guerres désagrègent.",
+      "dates": [
+        {
+          "year": 1483,
+          "text": "Arrivée des Portugais"
+        },
+        {
+          "year": 1491,
+          "text": "Baptême du roi du Kongo",
+          "label": "Baptême"
+        },
+        {
+          "year": 1665,
+          "text": "Défaite de Mbwila face aux Portugais"
+        },
+        {
+          "year": 1706,
+          "text": "Kimpa Vita, prophétesse, est brûlée"
+        }
+      ]
+    },
+    {
+      "id": "central-africa-chad",
+      "name": "Baguirmi et Ouaddaï",
+      "start": 1522,
+      "end": 1911,
+      "approximate": true,
+      "text": "Au sud et à l'est du lac Tchad, sultanats musulmans pris entre Bornou et Darfour.",
+      "dates": [
+        {
+          "year": 1522,
+          "text": "Fondation du Baguirmi (vers)",
+          "label": "Baguirmi"
+        },
+        {
+          "year": 1635,
+          "text": "Le Ouaddaï devient un sultanat (vers)"
+        },
+        {
+          "year": 1893,
+          "text": "Rabah ravage la région"
+        }
+      ]
+    },
+    {
+      "id": "central-africa-trading-posts",
+      "name": "Ndongo et Angola portugais",
+      "start": 1575,
+      "end": 1885,
+      "foreignRule": true,
+      "text": "Luanda devient l'un des plus grands ports de la traite. Le Ndongo et le Matamba résistent.",
+      "dates": [
+        {
+          "year": 1575,
+          "text": "Les Portugais s'installent à Luanda (vers)"
+        },
+        {
+          "year": 1624,
+          "text": "Njinga devient reine du Ndongo",
+          "label": "Njinga"
+        },
+        {
+          "year": 1671,
+          "text": "Chute du Ndongo"
+        }
+      ]
+    },
+    {
+      "id": "central-africa-luba",
+      "name": "Luba, Lunda et Kuba",
+      "start": 1585,
+      "end": 1889,
+      "approximate": true,
+      "text": "Royaumes de la savane, unis par une même idée de la royauté sacrée et de grands réseaux commerciaux.",
+      "debated": "Selon les sources, le royaume luba naît vers 1300, à la fin du XVIe siècle ou seulement au XVIIIe. La date de 1585 est une convention.",
+      "dates": [
+        {
+          "year": 1625,
+          "text": "Essor du royaume kuba (vers)"
+        }
+      ]
+    },
+    {
+      "id": "central-africa-colonial",
+      "name": "Colonisation",
+      "start": 1885,
+      "end": 1975,
+      "foreignRule": true,
+      "text": "État indépendant du Congo, propriété de Léopold II, puis Congo belge ; colonies françaises, portugaises, espagnole et allemande.",
+      "dates": [
+        {
+          "year": 1885,
+          "text": "Léopold II souverain du Congo ; travail forcé et famines y font des morts par millions selon de nombreuses estimations",
+          "label": "Congo"
+        },
+        {
+          "year": 1908,
+          "text": "Le Congo devient belge"
+        },
+        {
+          "year": 1921,
+          "text": "Chantier meurtrier du chemin de fer Congo-Océan"
+        }
+      ]
+    },
+    {
+      "id": "central-africa-contemporary",
+      "name": "États indépendants",
+      "start": 1960,
+      "end": null,
+      "text": "Indépendances, guerres prolongées par la guerre froide, puis convoitises minières.",
+      "dates": [
+        {
+          "year": 1960,
+          "text": "Indépendance du Congo et des colonies françaises"
+        },
+        {
+          "year": 1961,
+          "text": "Assassinat de Patrice Lumumba",
+          "label": "Lumumba"
+        },
+        {
+          "year": 1965,
+          "text": "Mobutu prend le pouvoir au Congo"
+        },
+        {
+          "year": 1975,
+          "text": "Indépendance de l'Angola, puis guerre civile"
+        },
+        {
+          "year": 1998,
+          "text": "Deuxième guerre du Congo, la plus meurtrière du continent"
+        }
+      ]
+    }
+  ]
+}

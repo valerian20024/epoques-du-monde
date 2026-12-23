@@ -1,0 +1,151 @@
+{
+  "id": "brazil",
+  "name": "Brésil et Amazonie",
+  "shortName": "Brésil",
+  "color": "#a67000",
+  "before": "À Taperinha, près de l'Amazone, une céramique d'environ 5000 av. J.-C. est l'une des plus anciennes du continent.",
+  "eras": [
+    {
+      "id": "brazil-sambaquis",
+      "name": "Sambaquis",
+      "start": -3000,
+      "end": 500,
+      "approximate": true,
+      "text": "Sur le littoral, des pêcheurs élèvent d'énormes collines de coquillages, à la fois lieux de vie et cimetières.",
+      "dates": []
+    },
+    {
+      "id": "brazil-terra-preta",
+      "name": "Terre noire d'Amazonie",
+      "start": -500,
+      "end": 1500,
+      "approximate": true,
+      "text": "Des villages denses créent des sols fertiles, la terra preta. La forêt « vierge » est en partie un jardin.",
+      "debated": "L'intention est discutée : sol fabriqué volontairement, ou simple résultat des déchets accumulés ?",
+      "dates": []
+    },
+    {
+      "id": "brazil-marajoara",
+      "name": "Marajoara",
+      "start": 400,
+      "end": 1300,
+      "approximate": true,
+      "text": "Dans l'île de Marajó, à l'embouchure de l'Amazone, tertres habités et urnes funéraires somptueuses.",
+      "dates": []
+    },
+    {
+      "id": "brazil-santarem",
+      "name": "Santarém et Haut-Xingu",
+      "start": 1000,
+      "end": 1600,
+      "approximate": true,
+      "text": "Sociétés régionales de l'Amazone et villages reliés par des routes, digues et places au sud de la forêt.",
+      "dates": []
+    },
+    {
+      "id": "brazil-tupi",
+      "name": "Tupis de la côte",
+      "start": 800,
+      "end": 1650,
+      "approximate": true,
+      "text": "Peuples parents qui occupent presque tout le littoral à l'arrivée des Portugais.",
+      "dates": [
+        {
+          "year": 1567,
+          "text": "Défaite de la confédération des Tamoios"
+        }
+      ]
+    },
+    {
+      "id": "brazil-portuguese-rule",
+      "name": "Brésil portugais",
+      "start": 1500,
+      "end": 1822,
+      "foreignRule": true,
+      "text": "Sucre, puis or et diamants, produits par des millions de captifs africains et par l'asservissement d'Amérindiens.",
+      "dates": [
+        {
+          "year": 1500,
+          "text": "Cabral accoste",
+          "label": "Cabral"
+        },
+        {
+          "year": 1549,
+          "text": "Salvador, première capitale"
+        },
+        {
+          "year": 1630,
+          "text": "Les Néerlandais prennent Recife, jusqu'en 1654"
+        },
+        {
+          "year": 1808,
+          "text": "La cour portugaise s'installe à Rio"
+        }
+      ]
+    },
+    {
+      "id": "brazil-palmares",
+      "name": "Quilombo de Palmares",
+      "start": 1605,
+      "end": 1695,
+      "approximate": true,
+      "text": "Une confédération de villages d'esclaves en fuite, qui résiste près d'un siècle.",
+      "dates": [
+        {
+          "year": 1695,
+          "text": "Mort de Zumbi",
+          "label": "Zumbi"
+        }
+      ]
+    },
+    {
+      "id": "brazil-empire",
+      "name": "Empire du Brésil",
+      "start": 1822,
+      "end": 1889,
+      "text": "Indépendance proclamée par l'héritier du trône portugais. L'esclavage se maintient plus longtemps que partout ailleurs en Amérique.",
+      "dates": [
+        {
+          "year": 1822,
+          "text": "Indépendance",
+          "label": "Empire"
+        },
+        {
+          "year": 1888,
+          "text": "Abolition de l'esclavage",
+          "label": "Abolition"
+        }
+      ]
+    },
+    {
+      "id": "brazil-republic",
+      "name": "République",
+      "start": 1889,
+      "end": null,
+      "text": "Café, industrie, dictature militaire, puis démocratie. L'Amazonie devient un enjeu mondial.",
+      "dates": [
+        {
+          "year": 1930,
+          "text": "Getúlio Vargas prend le pouvoir"
+        },
+        {
+          "year": 1960,
+          "text": "Inauguration de Brasília",
+          "label": "Brasília"
+        },
+        {
+          "year": 1964,
+          "text": "Coup d'État militaire"
+        },
+        {
+          "year": 1988,
+          "text": "Constitution démocratique, droits des peuples autochtones"
+        },
+        {
+          "year": 2003,
+          "text": "Lula président"
+        }
+      ]
+    }
+  ]
+}

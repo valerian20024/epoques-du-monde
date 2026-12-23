@@ -1,0 +1,236 @@
+{
+  "id": "horn-of-africa",
+  "name": "Corne de l'Afrique",
+  "shortName": "Corne",
+  "color": "#2f7d4a",
+  "before": "La région est l'un des berceaux de l'humanité : Lucy y a vécu il y a 3,2 millions d'années. À Laas Geel, des peintures de troupeaux ont environ 5 000 ans.",
+  "eras": [
+    {
+      "id": "horn-of-africa-punt",
+      "name": "Pays de Pount",
+      "start": -2500,
+      "end": -1000,
+      "approximate": true,
+      "text": "Partenaire commercial de l'Égypte, pour l'encens, l'or et l'ébène.",
+      "debated": "Sa localisation exacte est débattue : Érythrée, nord de la Somalie, Djibouti ou côte du Soudan.",
+      "dates": [
+        {
+          "year": -2450,
+          "text": "Expédition égyptienne sous Sahourê (vers)"
+        },
+        {
+          "year": -1470,
+          "text": "Expédition de la reine Hatchepsout (vers)",
+          "label": "Hatchepsout"
+        }
+      ]
+    },
+    {
+      "id": "horn-of-africa-dmt",
+      "name": "D'mt",
+      "start": -800,
+      "end": -400,
+      "approximate": true,
+      "text": "Premier royaume connu des hauts plateaux, autour de Yeha, en lien avec l'Arabie du Sud.",
+      "dates": [
+        {
+          "year": -700,
+          "text": "Temple de Yeha (vers)",
+          "label": "Yeha"
+        }
+      ]
+    },
+    {
+      "id": "horn-of-africa-aksum",
+      "name": "Aksoum",
+      "start": 100,
+      "end": 940,
+      "approximate": true,
+      "text": "Puissance de la mer Rouge, qui frappe monnaie, dresse des stèles géantes et adopte le christianisme au IVe siècle.",
+      "dates": [
+        {
+          "year": 330,
+          "text": "Conversion du roi Ezana (vers)",
+          "label": "Ezana"
+        },
+        {
+          "year": 525,
+          "text": "Le roi Kaleb intervient au Yémen (vers)"
+        },
+        {
+          "year": 615,
+          "text": "Des compagnons de Mahomet y trouvent refuge (vers)"
+        }
+      ]
+    },
+    {
+      "id": "horn-of-africa-zagwe",
+      "name": "Zagwé",
+      "start": 1137,
+      "end": 1270,
+      "approximate": true,
+      "text": "Dynastie chrétienne agaw, à laquelle on attribue les églises taillées dans le roc de Lalibela.",
+      "debated": "Les débuts de la dynastie sont mal datés : du Xe au XIIe siècle selon les historiens.",
+      "dates": [
+        {
+          "year": 1200,
+          "text": "Règne du roi Lalibela (vers)",
+          "label": "Lalibela"
+        }
+      ]
+    },
+    {
+      "id": "horn-of-africa-ajuran",
+      "name": "Mogadiscio et sultanat d'Ajuran",
+      "start": 1250,
+      "end": 1700,
+      "approximate": true,
+      "text": "Cités marchandes somalies de l'océan Indien et sultanat maîtrisant puits et canaux.",
+      "dates": [
+        {
+          "year": 1331,
+          "text": "Ibn Battuta décrit Mogadiscio",
+          "label": "Ibn Battuta"
+        }
+      ]
+    },
+    {
+      "id": "horn-of-africa-solomonic",
+      "name": "Éthiopie salomonide",
+      "start": 1270,
+      "end": 1632,
+      "text": "Une dynastie qui se dit issue de Salomon et de la reine de Saba. Cour itinérante, monastères, manuscrits.",
+      "dates": [
+        {
+          "year": 1270,
+          "text": "Yekuno Amlak prend le trône",
+          "label": "Salomonides"
+        },
+        {
+          "year": 1543,
+          "text": "Victoire sur l'Adal, avec l'aide portugaise"
+        }
+      ]
+    },
+    {
+      "id": "horn-of-africa-adal",
+      "name": "Ifat et Adal",
+      "start": 1285,
+      "end": 1577,
+      "approximate": true,
+      "text": "Sultanats musulmans de Zeila et de Harar, rivaux puis conquérants temporaires de l'Éthiopie chrétienne.",
+      "dates": [
+        {
+          "year": 1415,
+          "text": "L'Adal succède à l'Ifat (vers)"
+        },
+        {
+          "year": 1529,
+          "text": "Ahmad Gragn vainqueur à Shimbra Kuré",
+          "label": "Ahmad Gragn"
+        }
+      ]
+    },
+    {
+      "id": "horn-of-africa-gondar",
+      "name": "Gondar",
+      "start": 1632,
+      "end": 1769,
+      "text": "Capitale fixe aux châteaux de pierre, essor des arts et de l'Église.",
+      "dates": [
+        {
+          "year": 1632,
+          "text": "Fasilides rétablit l'Église éthiopienne",
+          "label": "Fasilides"
+        }
+      ]
+    },
+    {
+      "id": "horn-of-africa-age-of-princes",
+      "name": "Ère des princes",
+      "start": 1769,
+      "end": 1855,
+      "text": "Zemene Mesafint : l'empereur n'est plus qu'un nom, et les seigneurs régionaux gouvernent.",
+      "dates": []
+    },
+    {
+      "id": "horn-of-africa-empire",
+      "name": "Empire éthiopien moderne",
+      "start": 1855,
+      "end": 1974,
+      "text": "Réunification, victoire contre l'Italie, puis long règne de Haïlé Sélassié.",
+      "dates": [
+        {
+          "year": 1855,
+          "text": "Couronnement de Téwodros II"
+        },
+        {
+          "year": 1896,
+          "text": "Adoua : l'Éthiopie bat l'Italie",
+          "label": "Adoua"
+        },
+        {
+          "year": 1936,
+          "text": "Occupation italienne, jusqu'en 1941"
+        },
+        {
+          "year": 1963,
+          "text": "Création de l'OUA à Addis-Abeba"
+        }
+      ]
+    },
+    {
+      "id": "horn-of-africa-colonised-coasts",
+      "name": "Côtes colonisées",
+      "start": 1884,
+      "end": 1977,
+      "foreignRule": true,
+      "text": "Érythrée et Somalie italiennes, Somaliland britannique, Djibouti français.",
+      "dates": [
+        {
+          "year": 1899,
+          "text": "Début de la résistance derviche au Somaliland"
+        },
+        {
+          "year": 1960,
+          "text": "Indépendance et union de la Somalie",
+          "label": "Somalie"
+        },
+        {
+          "year": 1977,
+          "text": "Indépendance de Djibouti"
+        }
+      ]
+    },
+    {
+      "id": "horn-of-africa-contemporary",
+      "name": "Révolutions et nouveaux États",
+      "start": 1974,
+      "end": null,
+      "text": "Régime militaire du Derg, effondrement de l'État somalien, indépendance de l'Érythrée.",
+      "dates": [
+        {
+          "year": 1974,
+          "text": "Chute de Haïlé Sélassié"
+        },
+        {
+          "year": 1984,
+          "text": "Grande famine en Éthiopie"
+        },
+        {
+          "year": 1991,
+          "text": "Chute du Derg et de Siad Barre ; le Somaliland se sépare",
+          "label": "1991"
+        },
+        {
+          "year": 1993,
+          "text": "Indépendance de l'Érythrée"
+        },
+        {
+          "year": 2020,
+          "text": "Guerre du Tigré, jusqu'en 2022"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "id": "andes",
+  "name": "Andes",
+  "color": "#b3333a",
+  "before": "La pomme de terre y est domestiquée il y a plus de 7 000 ans, le lama et l'alpaga il y a environ 6 000 ans.",
+  "eras": [
+    {
+      "id": "andes-caral",
+      "name": "Caral",
+      "start": -3000,
+      "end": -1800,
+      "approximate": true,
+      "text": "Sur la côte du Pérou, des pyramides et des places contemporaines de celles de Gizeh, sans céramique.",
+      "dates": [
+        {
+          "year": -2600,
+          "text": "Grands monuments de Caral (vers)",
+          "label": "Caral"
+        }
+      ]
+    },
+    {
+      "id": "andes-valdivia",
+      "name": "Valdivia",
+      "start": -3000,
+      "end": -1500,
+      "approximate": true,
+      "text": "Sur la côte de l'Équateur, villages de potiers et figurines féminines, parmi les plus anciennes céramiques d'Amérique.",
+      "dates": []
+    },
+    {
+      "id": "andes-chavin",
+      "name": "Chavín",
+      "start": -900,
+      "end": -200,
+      "approximate": true,
+      "text": "Sanctuaire andin dont le style se diffuse des montagnes à la côte.",
+      "dates": []
+    },
+    {
+      "id": "andes-mochica",
+      "name": "Nazca et Mochica",
+      "start": 1,
+      "end": 750,
+      "approximate": true,
+      "text": "Géoglyphes au sud, pyramides d'adobe et céramiques-portraits au nord du Pérou.",
+      "dates": []
+    },
+    {
+      "id": "andes-wari",
+      "name": "Wari et Tiwanaku",
+      "start": 600,
+      "end": 1000,
+      "approximate": true,
+      "text": "Premiers grands États andins, routes et terrasses dont les Incas hériteront.",
+      "dates": []
+    },
+    {
+      "id": "andes-chimu",
+      "name": "Chimú",
+      "start": 900,
+      "end": 1470,
+      "approximate": true,
+      "text": "Royaume côtier dont la capitale, Chan Chan, est l'une des plus grandes villes de terre du monde.",
+      "dates": [
+        {
+          "year": 1470,
+          "text": "Conquête inca (vers)"
+        }
+      ]
+    },
+    {
+      "id": "andes-incas",
+      "name": "Incas",
+      "start": 1438,
+      "end": 1533,
+      "text": "En un siècle, le plus vaste empire d'Amérique, sans écriture alphabétique mais avec des cordelettes à nœuds.",
+      "dates": [
+        {
+          "year": 1438,
+          "text": "Pachacutec commence l'expansion (date traditionnelle)",
+          "label": "Pachacutec"
+        },
+        {
+          "year": 1532,
+          "text": "Capture d'Atahualpa à Cajamarca"
+        }
+      ]
+    },
+    {
+      "id": "andes-spanish-rule",
+      "name": "Vice-royauté du Pérou",
+      "start": 1533,
+      "end": 1824,
+      "foreignRule": true,
+      "text": "L'argent du Potosí alimente l'économie mondiale, au prix du travail forcé des Andins.",
+      "dates": [
+        {
+          "year": 1545,
+          "text": "Découverte de l'argent du Potosí",
+          "label": "Potosí"
+        },
+        {
+          "year": 1572,
+          "text": "Chute de Vilcabamba, dernier refuge inca"
+        },
+        {
+          "year": 1780,
+          "text": "Révolte de Túpac Amaru II"
+        }
+      ]
+    },
+    {
+      "id": "andes-republics",
+      "name": "Pérou, Équateur, Bolivie",
+      "start": 1821,
+      "end": null,
+      "text": "Républiques où la majorité andine reste longtemps exclue, avant de peser dans la vie politique.",
+      "dates": [
+        {
+          "year": 1824,
+          "text": "Bataille d'Ayacucho",
+          "label": "Ayacucho"
+        },
+        {
+          "year": 1879,
+          "text": "Guerre du Pacifique : la Bolivie perd son littoral"
+        },
+        {
+          "year": 1952,
+          "text": "Révolution bolivienne"
+        },
+        {
+          "year": 1980,
+          "text": "Le Sentier lumineux prend les armes au Pérou"
+        },
+        {
+          "year": 2005,
+          "text": "Evo Morales élu en Bolivie"
+        }
+      ]
+    }
+  ]
+}

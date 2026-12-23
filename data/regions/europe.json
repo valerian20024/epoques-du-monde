@@ -1,0 +1,249 @@
+{
+  "id": "europe",
+  "name": "Europe",
+  "color": "#5a4fa3",
+  "before": "Grottes ornées il y a plus de 30 000 ans, agriculture venue d'Anatolie vers 6500 av. J.-C.",
+  "eras": [
+    {
+      "id": "europe-bronze-age",
+      "name": "Mégalithes et âge du bronze",
+      "start": -3000,
+      "end": -800,
+      "approximate": true,
+      "text": "Communautés paysannes sans écriture, reliées par le cuivre, l'étain et l'ambre.",
+      "dates": [
+        {
+          "year": -2500,
+          "text": "Grandes pierres de Stonehenge (vers)",
+          "label": "Stonehenge"
+        }
+      ]
+    },
+    {
+      "id": "europe-aegean",
+      "name": "Crète et Mycènes",
+      "start": -2700,
+      "end": -1100,
+      "approximate": true,
+      "text": "Palais minoens puis mycéniens, premières écritures d'Europe, à l'école de l'Orient et de l'Égypte.",
+      "dates": [
+        {
+          "year": -1600,
+          "text": "Éruption de Santorin (vers)"
+        }
+      ]
+    },
+    {
+      "id": "europe-greece",
+      "name": "Grèce des cités",
+      "start": -800,
+      "end": -146,
+      "text": "Cités, démocratie athénienne et philosophie, dans un monde lié à l'Égypte et à la Perse.",
+      "dates": [
+        {
+          "year": -490,
+          "text": "Bataille de Marathon"
+        },
+        {
+          "year": -399,
+          "text": "Mort de Socrate",
+          "label": "Socrate"
+        },
+        {
+          "year": -323,
+          "text": "Mort d'Alexandre"
+        }
+      ]
+    },
+    {
+      "id": "europe-rome",
+      "name": "Rome",
+      "start": -509,
+      "end": 476,
+      "text": "République puis empire autour de toute la Méditerranée. Son cœur économique est à l'est et en Afrique.",
+      "dates": [
+        {
+          "year": -27,
+          "text": "Auguste premier empereur",
+          "label": "Auguste"
+        },
+        {
+          "year": 313,
+          "text": "Tolérance du christianisme"
+        },
+        {
+          "year": 476,
+          "text": "Fin de l'empire d'Occident"
+        }
+      ]
+    },
+    {
+      "id": "europe-byzantium",
+      "name": "Byzance",
+      "start": 395,
+      "end": 1453,
+      "text": "L'Empire romain continue à Constantinople, en grec, pendant près de mille ans.",
+      "dates": [
+        {
+          "year": 537,
+          "text": "Achèvement de Sainte-Sophie",
+          "label": "Sainte-Sophie"
+        },
+        {
+          "year": 1204,
+          "text": "Les croisés pillent Constantinople"
+        }
+      ]
+    },
+    {
+      "id": "europe-middle-ages",
+      "name": "Moyen Âge occidental",
+      "start": 476,
+      "end": 1492,
+      "text": "Royaumes, Église latine, seigneuries, puis villes et universités.",
+      "debated": "« Moyen Âge » n'a de sens qu'en Europe : il désigne l'entre-deux séparant Rome de la Renaissance.",
+      "dates": [
+        {
+          "year": 800,
+          "text": "Charlemagne empereur",
+          "label": "Charlemagne"
+        },
+        {
+          "year": 1088,
+          "text": "Université de Bologne (date traditionnelle)"
+        },
+        {
+          "year": 1215,
+          "text": "Grande Charte"
+        }
+      ]
+    },
+    {
+      "id": "europe-al-andalus",
+      "name": "Al-Andalus",
+      "start": 711,
+      "end": 1492,
+      "text": "L'Espagne musulmane, foyer de savoirs arabes, juifs et latins.",
+      "dates": [
+        {
+          "year": 711,
+          "text": "Débarquement de Tariq"
+        },
+        {
+          "year": 929,
+          "text": "Califat de Cordoue",
+          "label": "Cordoue"
+        },
+        {
+          "year": 1492,
+          "text": "Chute de Grenade"
+        }
+      ]
+    },
+    {
+      "id": "europe-renaissance",
+      "name": "Renaissance et réformes",
+      "start": 1450,
+      "end": 1648,
+      "text": "Imprimerie, retour aux Anciens souvent transmis par l'arabe, fractures religieuses et premiers empires d'outre-mer.",
+      "dates": [
+        {
+          "year": 1455,
+          "text": "Bible de Gutenberg (vers)",
+          "label": "Gutenberg"
+        },
+        {
+          "year": 1517,
+          "text": "Luther publie ses thèses"
+        },
+        {
+          "year": 1648,
+          "text": "Traités de Westphalie"
+        }
+      ]
+    },
+    {
+      "id": "europe-enlightenment",
+      "name": "Absolutisme et Lumières",
+      "start": 1648,
+      "end": 1789,
+      "text": "États centralisés, révolution scientifique, plantations esclavagistes, critique des pouvoirs.",
+      "dates": [
+        {
+          "year": 1687,
+          "text": "Principia de Newton",
+          "label": "Newton"
+        },
+        {
+          "year": 1751,
+          "text": "Premier volume de l'Encyclopédie"
+        }
+      ]
+    },
+    {
+      "id": "europe-revolutions",
+      "name": "Révolutions, industrie, colonies",
+      "start": 1789,
+      "end": 1914,
+      "text": "Nations, usines et domination coloniale d'une grande partie du monde.",
+      "dates": [
+        {
+          "year": 1789,
+          "text": "Révolution française",
+          "label": "1789"
+        },
+        {
+          "year": 1830,
+          "text": "Indépendance de la Belgique"
+        },
+        {
+          "year": 1848,
+          "text": "Printemps des peuples"
+        }
+      ]
+    },
+    {
+      "id": "europe-world-wars",
+      "name": "Guerres mondiales",
+      "start": 1914,
+      "end": 1945,
+      "text": "Deux guerres, le fascisme, le nazisme et la Shoah.",
+      "dates": [
+        {
+          "year": 1918,
+          "text": "Fin de la Première Guerre mondiale"
+        },
+        {
+          "year": 1933,
+          "text": "Hitler au pouvoir"
+        },
+        {
+          "year": 1942,
+          "text": "La « solution finale » est planifiée à Wannsee"
+        }
+      ]
+    },
+    {
+      "id": "europe-contemporary",
+      "name": "Europe divisée puis unie",
+      "start": 1945,
+      "end": null,
+      "text": "Rideau de fer, fin des empires, construction européenne.",
+      "dates": [
+        {
+          "year": 1957,
+          "text": "Traité de Rome"
+        },
+        {
+          "year": 1989,
+          "text": "Chute du mur de Berlin",
+          "label": "Mur de Berlin"
+        },
+        {
+          "year": 2002,
+          "text": "Pièces et billets en euros"
+        }
+      ]
+    }
+  ]
+}

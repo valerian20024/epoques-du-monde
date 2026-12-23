@@ -1,0 +1,167 @@
+{
+  "id": "cambodia",
+  "name": "Cambodge et Laos",
+  "shortName": "Cambodge",
+  "color": "#8a3ea8",
+  "before": "À Laang Spean, au Cambodge, une grotte garde les traces de chasseurs-cueilleurs vieilles de plusieurs dizaines de milliers d'années.",
+  "eras": [
+    {
+      "id": "cambodia-plain-of-jars",
+      "name": "Plaine des Jarres",
+      "start": -1000,
+      "end": 500,
+      "approximate": true,
+      "text": "Au Laos, des milliers de grandes jarres de pierre liées à des sépultures.",
+      "debated": "Les jarres pourraient avoir été dressées dès 1200 av. J.-C. L'identité de leurs auteurs est inconnue.",
+      "dates": []
+    },
+    {
+      "id": "cambodia-funan",
+      "name": "Funan",
+      "start": 100,
+      "end": 600,
+      "approximate": true,
+      "text": "Dans le delta du Mékong, un réseau de canaux et de ports reliés à l'Inde, à la Chine et même à Rome.",
+      "dates": []
+    },
+    {
+      "id": "cambodia-chenla",
+      "name": "Chenla",
+      "start": 550,
+      "end": 802,
+      "approximate": true,
+      "text": "Principautés khmères de l'intérieur, dont les temples de Sambor Prei Kuk annoncent Angkor.",
+      "dates": [
+        {
+          "year": 616,
+          "text": "Règne d'Isanavarman Ier (vers)"
+        }
+      ]
+    },
+    {
+      "id": "cambodia-angkor",
+      "name": "Angkor",
+      "start": 802,
+      "end": 1431,
+      "text": "Empire hydraulique khmer. Angkor est sans doute la plus vaste ville du monde préindustriel.",
+      "debated": "La chute d'Angkor n'est pas un effondrement soudain : sécheresses, déclin des canaux et guerres avec Ayutthaya s'étalent sur des décennies.",
+      "dates": [
+        {
+          "year": 802,
+          "text": "Jayavarman II, roi universel",
+          "label": "Angkor"
+        },
+        {
+          "year": 1120,
+          "text": "Chantier d'Angkor Vat (vers)",
+          "label": "Angkor Vat"
+        },
+        {
+          "year": 1181,
+          "text": "Règne de Jayavarman VII, bâtisseur du Bayon"
+        },
+        {
+          "year": 1296,
+          "text": "Le Chinois Zhou Daguan décrit la ville"
+        }
+      ]
+    },
+    {
+      "id": "cambodia-lanxang",
+      "name": "Lan Xang",
+      "start": 1353,
+      "end": 1707,
+      "text": "Le « royaume du million d'éléphants » réunit les Lao sous le bouddhisme theravada.",
+      "dates": [
+        {
+          "year": 1353,
+          "text": "Fa Ngum fonde le Lan Xang",
+          "label": "Lan Xang"
+        },
+        {
+          "year": 1638,
+          "text": "Règne de Souligna Vongsa, âge d'or"
+        }
+      ]
+    },
+    {
+      "id": "cambodia-post-angkor",
+      "name": "Cambodge après Angkor",
+      "start": 1431,
+      "end": 1863,
+      "text": "La cour s'installe près de Phnom Penh, prise en étau entre le Siam et le Vietnam.",
+      "dates": [
+        {
+          "year": 1594,
+          "text": "Les Siamois prennent Lovek, la capitale"
+        }
+      ]
+    },
+    {
+      "id": "cambodia-lao-kingdoms",
+      "name": "Royaumes lao divisés",
+      "start": 1707,
+      "end": 1893,
+      "foreignRule": true,
+      "text": "Luang Prabang, Vientiane et Champassak tombent sous la dépendance du Siam.",
+      "dates": [
+        {
+          "year": 1828,
+          "text": "Le Siam rase Vientiane"
+        }
+      ]
+    },
+    {
+      "id": "cambodia-colonial",
+      "name": "Protectorats français",
+      "start": 1863,
+      "end": 1954,
+      "foreignRule": true,
+      "text": "Le Cambodge, puis le Laos entrent dans l'Indochine.",
+      "dates": [
+        {
+          "year": 1863,
+          "text": "Protectorat sur le Cambodge"
+        },
+        {
+          "year": 1893,
+          "text": "Protectorat sur le Laos"
+        },
+        {
+          "year": 1907,
+          "text": "Le Siam rend la région d'Angkor"
+        }
+      ]
+    },
+    {
+      "id": "cambodia-contemporary",
+      "name": "États contemporains",
+      "start": 1953,
+      "end": null,
+      "text": "Guerres, bombardements américains et génocide khmer rouge, puis lente reconstruction.",
+      "dates": [
+        {
+          "year": 1953,
+          "text": "Indépendance du Cambodge et du Laos"
+        },
+        {
+          "year": 1964,
+          "text": "Début des bombardements américains au Laos"
+        },
+        {
+          "year": 1975,
+          "text": "Khmers rouges au pouvoir : environ 1,7 million de morts en moins de quatre ans",
+          "label": "Khmers rouges"
+        },
+        {
+          "year": 1979,
+          "text": "Le Vietnam renverse les Khmers rouges"
+        },
+        {
+          "year": 2025,
+          "text": "Conflit frontalier entre Cambodge et Thaïlande"
+        }
+      ]
+    }
+  ]
+}

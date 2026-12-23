@@ -1,0 +1,258 @@
+{
+  "id": "japan",
+  "name": "Japon",
+  "color": "#b8324a",
+  "before": "La culture Jōmon commence bien avant cette frise, il y a plus de 12 000 ans : elle produit une des plus anciennes poteries du monde.",
+  "eras": [
+    {
+      "id": "japan-jomon",
+      "name": "Jōmon",
+      "start": -3000,
+      "end": -300,
+      "approximate": true,
+      "text": "Chasseurs, pêcheurs et cueilleurs sédentaires, célèbres pour leur poterie à décor cordé.",
+      "debated": "La fin du Jōmon est placée à 300 av. J.-C. dans les tableaux classiques, mais des datations récentes font commencer le Yayoi plusieurs siècles plus tôt.",
+      "dates": []
+    },
+    {
+      "id": "japan-yayoi",
+      "name": "Yayoi",
+      "start": -300,
+      "end": 250,
+      "approximate": true,
+      "text": "Riziculture inondée, bronze et fer arrivent du continent. Des chefferies se forment.",
+      "dates": [
+        {
+          "year": 57,
+          "text": "Un royaume du Japon envoie une ambassade aux Han"
+        },
+        {
+          "year": 239,
+          "text": "Ambassade de la reine Himiko au royaume chinois de Wei",
+          "label": "Himiko"
+        }
+      ]
+    },
+    {
+      "id": "japan-kofun",
+      "name": "Kofun",
+      "start": 250,
+      "end": 538,
+      "approximate": true,
+      "text": "De grands tertres funéraires en forme de trou de serrure marquent la montée du pouvoir du Yamato.",
+      "dates": [
+        {
+          "year": 400,
+          "text": "Construction du tertre géant de Daisen (Ve siècle)"
+        }
+      ]
+    },
+    {
+      "id": "japan-nara",
+      "name": "Asuka et Nara",
+      "start": 538,
+      "end": 794,
+      "text": "Le bouddhisme, l'écriture et un État à la chinoise s'installent. Nara devient la première capitale durable.",
+      "dates": [
+        {
+          "year": 538,
+          "text": "Arrivée officielle du bouddhisme (ou 552)"
+        },
+        {
+          "year": 645,
+          "text": "Réforme de Taika"
+        },
+        {
+          "year": 710,
+          "text": "Nara devient capitale",
+          "label": "Nara"
+        },
+        {
+          "year": 712,
+          "text": "Le Kojiki met par écrit les récits fondateurs"
+        }
+      ]
+    },
+    {
+      "id": "japan-heian",
+      "name": "Heian",
+      "start": 794,
+      "end": 1185,
+      "text": "La cour de Kyōto invente une culture raffinée, en écriture japonaise, souvent portée par des femmes. Les guerriers gagnent du pouvoir en province.",
+      "dates": [
+        {
+          "year": 794,
+          "text": "Fondation de Heian-kyō (Kyōto)",
+          "label": "Kyōto"
+        },
+        {
+          "year": 1008,
+          "text": "Le Dit du Genji de Murasaki Shikibu circule à la cour (vers)",
+          "label": "Genji"
+        }
+      ]
+    },
+    {
+      "id": "japan-kamakura",
+      "name": "Kamakura",
+      "start": 1185,
+      "end": 1333,
+      "text": "Premier gouvernement de guerriers, le shogunat. L'empereur reste à Kyōto sans gouverner. Le zen se diffuse.",
+      "dates": [
+        {
+          "year": 1192,
+          "text": "Yoritomo devient shogun",
+          "label": "Shogunat"
+        },
+        {
+          "year": 1274,
+          "text": "Première tentative d'invasion mongole"
+        },
+        {
+          "year": 1281,
+          "text": "Seconde tentative mongole, dispersée par un typhon"
+        }
+      ]
+    },
+    {
+      "id": "japan-muromachi",
+      "name": "Muromachi et guerres civiles",
+      "start": 1333,
+      "end": 1603,
+      "text": "Shoguns Ashikaga, théâtre nō et cérémonie du thé, puis un siècle de guerres entre seigneurs. Trois chefs réunifient le pays.",
+      "dates": [
+        {
+          "year": 1467,
+          "text": "Guerre d'Ōnin : début de l'époque Sengoku",
+          "label": "Sengoku"
+        },
+        {
+          "year": 1543,
+          "text": "Des Portugais introduisent l'arquebuse"
+        },
+        {
+          "year": 1592,
+          "text": "Hideyoshi envahit la Corée"
+        },
+        {
+          "year": 1600,
+          "text": "Bataille de Sekigahara"
+        }
+      ]
+    },
+    {
+      "id": "japan-ryukyu",
+      "name": "Royaume de Ryūkyū",
+      "start": 1429,
+      "end": 1879,
+      "text": "À Okinawa, un royaume distinct commerce entre la Chine, le Japon et l'Asie du Sud-Est.",
+      "dates": [
+        {
+          "year": 1609,
+          "text": "Le clan Satsuma soumet le royaume"
+        },
+        {
+          "year": 1879,
+          "text": "Annexion par le Japon"
+        }
+      ]
+    },
+    {
+      "id": "japan-edo",
+      "name": "Edo",
+      "start": 1603,
+      "end": 1868,
+      "text": "Paix intérieure de plus de deux siècles sous les Tokugawa, commerce extérieur sévèrement contrôlé, villes prospères, estampes et kabuki.",
+      "dates": [
+        {
+          "year": 1603,
+          "text": "Tokugawa Ieyasu devient shogun",
+          "label": "Tokugawa"
+        },
+        {
+          "year": 1639,
+          "text": "Expulsion des Portugais : pays presque fermé"
+        },
+        {
+          "year": 1853,
+          "text": "Les navires du commodore Perry forcent l'ouverture",
+          "label": "Perry"
+        }
+      ]
+    },
+    {
+      "id": "japan-meiji",
+      "name": "Meiji",
+      "start": 1868,
+      "end": 1912,
+      "text": "En une génération, le Japon s'industrialise et devient à son tour une puissance coloniale.",
+      "dates": [
+        {
+          "year": 1868,
+          "text": "Restauration de Meiji",
+          "label": "Meiji"
+        },
+        {
+          "year": 1889,
+          "text": "Première Constitution"
+        },
+        {
+          "year": 1905,
+          "text": "Victoire sur la Russie"
+        },
+        {
+          "year": 1910,
+          "text": "Annexion de la Corée"
+        }
+      ]
+    },
+    {
+      "id": "japan-empire",
+      "name": "Taishō et empire en guerre",
+      "start": 1912,
+      "end": 1945,
+      "text": "Ouverture démocratique brève, puis militarisme et guerre de conquête en Asie.",
+      "dates": [
+        {
+          "year": 1923,
+          "text": "Grand séisme du Kantō"
+        },
+        {
+          "year": 1931,
+          "text": "Invasion de la Mandchourie"
+        },
+        {
+          "year": 1945,
+          "text": "Hiroshima et Nagasaki, capitulation",
+          "label": "Hiroshima"
+        }
+      ]
+    },
+    {
+      "id": "japan-contemporary",
+      "name": "Japon contemporain",
+      "start": 1945,
+      "end": null,
+      "text": "Occupation américaine jusqu'en 1952, Constitution pacifiste, essor économique, puis croissance lente et vieillissement.",
+      "dates": [
+        {
+          "year": 1947,
+          "text": "Constitution pacifiste"
+        },
+        {
+          "year": 1964,
+          "text": "Jeux olympiques de Tōkyō"
+        },
+        {
+          "year": 1991,
+          "text": "Éclatement de la bulle économique"
+        },
+        {
+          "year": 2011,
+          "text": "Séisme, tsunami et accident de Fukushima",
+          "label": "Fukushima"
+        }
+      ]
+    }
+  ]
+}

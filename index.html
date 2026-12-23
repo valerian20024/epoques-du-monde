@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les époques du monde</title>
+<meta name="description" content="Une frise interactive de l'histoire du monde : trente-deux régions sur une même échelle de temps, chacune avec son propre découpage.">
+<meta property="og:title" content="Les époques du monde">
+<meta property="og:description" content="Trente-deux régions sur une même échelle de temps, chacune avec son propre découpage.">
+<meta property="og:type" content="website">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+
+<p class="alert" id="alert" role="alert" hidden></p>
+<noscript><p class="alert">Cette frise a besoin de JavaScript pour s'afficher.</p></noscript>
+<script>
+  // Opened with a double-click, the browser blocks modules and data files: explain it.
+  if (location.protocol === "file:") {
+    const alert = document.getElementById("alert");
+    alert.innerHTML = "Cette page doit passer par un petit serveur local. Dans le dossier du projet, lancez <code>python3 -m http.server 8000</code>, puis ouvrez <code>http://localhost:8000</code>.";
+    alert.hidden = false;
+  }
+</script>
+
+<header class="band"><div class="content">
+  <h1>Les époques du monde</h1>
+  <p>Trente-deux régions sur une même échelle de temps, réunies en huit zones, chacune avec son propre découpage. Choisissez une année pour voir ce qui se passait partout.</p>
+  <div class="snapshots" id="snapshots" role="group" aria-label="Instantanés"></div>
+  <p id="snapshot-text" aria-live="polite"></p>
+</div></header>
+
+<main>
+<section id="timeline">
+  <div id="map">
+    <div class="map-head">
+      <h2>Où se passe la frise</h2>
+      <p>Chaque région garde sa couleur, de la carte aux époques. Touchez-la pour ouvrir l'époque en cours à l'année choisie.</p>
+      <div id="map-size" role="group" aria-label="Taille de la carte">
+        <button class="button" data-size="out" aria-label="Réduire la carte">−</button>
+        <button class="button" data-size="in" aria-label="Agrandir la carte">+</button>
+        <button class="button" data-size="all">Tout voir</button>
+      </div>
+    </div>
+    <figure id="map-frame" tabindex="0" aria-label="Carte, défilable une fois agrandie">
+      <div id="map-box">
+        <svg id="map-svg" role="group" aria-label="Carte du monde : zones approximatives de chaque région"></svg>
+        <div id="map-labels" aria-hidden="true"></div>
+      </div>
+    </figure>
+    <details>
+      <summary>Comment lire cette carte</summary>
+      <p>Zones vagues, tracées sur les pays actuels : ni frontières, ni étendue réelle des empires. Les surfaces sont respectées. Un seul point peut représenter tout un archipel, et une région masquée par les filtres devient grise.</p>
+      <p>L'Ukraine et la Biélorussie sont rattachées à l'Europe, même si la Rus' de Kiev figure sur la ligne Russie. Taïwan est rattachée à l'Asie du Sud-Est insulaire pour ses premiers peuples ; son histoire récente est évoquée sur la ligne Chine.</p>
+    </details>
+  </div>
+
+  <div class="controls" id="timeline-controls"></div>
+
+  <div id="toolbar">
+    <div class="settings">
+      <output id="year" for="year-slider"></output>
+      <div class="group">
+        <button class="button" data-shift="-100" aria-label="Reculer de 100 ans">−100</button>
+        <button class="button wide" data-shift="-10" aria-label="Reculer de 10 ans">−10</button>
+        <button class="button wide" data-shift="10" aria-label="Avancer de 10 ans">+10</button>
+        <button class="button" data-shift="100" aria-label="Avancer de 100 ans">+100</button>
+      </div>
+      <input id="year-slider" type="range" step="1" aria-label="Année">
+      <div class="group">
+        <button class="button" data-from="-3000" aria-label="Voir toute la frise">Tout</button>
+        <button class="button wide" data-from="500" aria-label="Voir depuis l'an 500">500 →</button>
+        <button class="button wide" data-from="1500" aria-label="Voir depuis 1500">1500 →</button>
+        <button class="button" data-zoom="out" aria-label="Dézoomer">−</button>
+        <button class="button" data-zoom="in" aria-label="Zoomer">+</button>
+      </div>
+    </div>
+    <div id="ruler"><div id="ruler-ticks"></div></div>
+  </div>
+  <div id="timeline-scroll" tabindex="0" role="group" aria-label="Frise des époques, défilement horizontal"><div id="timeline-track"></div></div>
+
+  <p class="help">Faites glisser la règle pour changer d'année, touchez une époque pour ouvrir sa fiche. Les losanges sont des dates clés.</p>
+  <p class="help"><i></i>Domination ou tutelle d'une puissance extérieure, au moins sur une partie de la région. Les dynasties conquérantes installées sur place (Yuan, Qing, Moghols, al-Andalus) ne sont pas hachurées.</p>
+</section>
+
+<section id="world" class="band"><div class="content">
+  <h2>Le monde en <span id="world-year"></span></h2>
+  <p class="subtitle">L'époque en cours dans chaque région, et la date clé la plus proche.</p>
+  <div id="world-cards"></div>
+</div></section>
+
+<section id="discoveries" class="band"><div class="content">
+  <h2>Mes découvertes</h2>
+  <p class="total" id="discoveries-total"></p>
+  <p class="subtitle">Marquez une époque « découverte » dans sa fiche. Le suivi reste sur cet appareil ; enregistrez-le dans un fichier pour le retrouver ailleurs.</p>
+  <div id="discoveries-list"></div>
+  <div class="backup">
+    <button class="button" id="export">Enregistrer dans un fichier</button>
+    <button class="button" id="import">Reprendre depuis un fichier</button>
+    <input type="file" id="import-file" accept="application/json,.json" aria-label="Fichier de découvertes" hidden>
+  </div>
+  <p class="message" id="discoveries-message" role="status"></p>
+</div></section>
+
+<section id="chronology" class="band"><div class="content">
+  <h2>Chronologie détaillée</h2>
+  <p class="subtitle">Les tranches sont de simples repères chiffrés. Les filtres de région valent aussi ici.</p>
+  <div class="controls" id="chronology-controls"></div>
+  <nav id="spans" aria-label="Aller à une tranche"></nav>
+  <div class="span-head"><h3>Avant 3000 av. J.-C.</h3></div>
+  <div class="before" id="before"></div>
+  <div id="chronology-list"></div>
+</div></section>
+</main>
+
+<aside id="sheet" class="sheet-text" role="dialog" aria-label="Fiche" tabindex="-1" hidden></aside>
+
+<footer class="band"><div class="content">
+  <p>« vers » signale une date approximative. Beaucoup de débuts et de fins d'époque sont des conventions d'historiens, surtout avant l'an 1000 et là où les sources écrites manquent.</p>
+  <p>Les textes ont été rédigés avec l'aide de Claude, une IA. La plupart des grands cadres chronologiques ont été comparés aux sources ci-dessous ; les dates clés n'ont pas encore été vérifiées une à une.</p>
+  <p>Carte dessinée d'après Natural Earth (domaine public), projection Equal Earth.</p>
+  <p>Sources comparées : <span id="sources"></span>.</p>
+</div></footer>
+
+</body>
+</html>

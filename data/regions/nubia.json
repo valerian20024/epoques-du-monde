@@ -1,0 +1,208 @@
+{
+  "id": "nubia",
+  "name": "Nubie et Soudan",
+  "shortName": "Nubie",
+  "color": "#c2410c",
+  "before": "Des pêcheurs et potiers vivent près de l'actuelle Khartoum dès environ 6000 av. J.-C. Vers 3500, la Basse-Nubie commerce déjà avec l'Égypte d'avant les pharaons.",
+  "eras": [
+    {
+      "id": "nubia-a-group",
+      "name": "Groupe A et pré-Kerma",
+      "start": -3000,
+      "end": -2500,
+      "approximate": true,
+      "text": "Chefferies du Nil nubien, entre échanges et conflits avec l'Égypte naissante.",
+      "dates": []
+    },
+    {
+      "id": "nubia-kerma",
+      "name": "Kerma",
+      "start": -2500,
+      "end": -1500,
+      "approximate": true,
+      "text": "Première grande ville connue au sud de l'Égypte, autour d'un temple massif de brique. Le royaume rivalise avec l'Égypte.",
+      "dates": [
+        {
+          "year": -1650,
+          "text": "Kerma à son apogée (vers)",
+          "label": "Kerma"
+        }
+      ]
+    },
+    {
+      "id": "nubia-egyptian-rule",
+      "name": "Domination égyptienne",
+      "start": -1500,
+      "end": -1070,
+      "approximate": true,
+      "foreignRule": true,
+      "text": "L'Égypte du Nouvel Empire annexe la Nubie pour son or et y bâtit des temples, dont ceux d'Abou Simbel.",
+      "dates": [
+        {
+          "year": -1250,
+          "text": "Temples d'Abou Simbel (vers)",
+          "label": "Abou Simbel"
+        }
+      ]
+    },
+    {
+      "id": "nubia-napata",
+      "name": "Koush : Napata",
+      "start": -785,
+      "end": -300,
+      "approximate": true,
+      "text": "Un royaume koushite renaît. Ses souverains conquièrent l'Égypte et y règnent comme pharaons, la XXVe dynastie.",
+      "dates": [
+        {
+          "year": -747,
+          "text": "Règne de Piânkhy, conquérant de l'Égypte (vers)",
+          "label": "Pharaons koushites"
+        },
+        {
+          "year": -663,
+          "text": "Les Assyriens prennent Thèbes, les Koushites se replient (vers)"
+        }
+      ]
+    },
+    {
+      "id": "nubia-meroe",
+      "name": "Koush : Méroé",
+      "start": -300,
+      "end": 350,
+      "approximate": true,
+      "text": "Capitale déplacée au sud, fer, pyramides et écriture propre, encore mal comprise. Plusieurs reines y gouvernent.",
+      "dates": [
+        {
+          "year": -150,
+          "text": "Écriture méroïtique (IIe siècle av. J.-C.)"
+        },
+        {
+          "year": -21,
+          "text": "Traité avec Rome, après une guerre",
+          "label": "Méroé et Rome"
+        },
+        {
+          "year": 350,
+          "text": "Attaque d'Aksoum, fin du royaume (vers)"
+        }
+      ]
+    },
+    {
+      "id": "nubia-christian-kingdoms",
+      "name": "Royaumes chrétiens",
+      "start": 540,
+      "end": 1504,
+      "approximate": true,
+      "text": "Nobadia, Makuria et Alodia : mille ans de Nubie chrétienne, avec églises peintes et textes en vieux nubien.",
+      "dates": [
+        {
+          "year": 543,
+          "text": "Premières conversions (vers)"
+        },
+        {
+          "year": 652,
+          "text": "Traité de paix avec l'Égypte musulmane, le baqt",
+          "label": "Baqt"
+        },
+        {
+          "year": 1317,
+          "text": "Une salle du trône de Dongola devient mosquée"
+        }
+      ]
+    },
+    {
+      "id": "nubia-funj",
+      "name": "Funj et Darfour",
+      "start": 1504,
+      "end": 1821,
+      "text": "Le sultanat de Sennar domine le Nil, celui du Darfour l'ouest. L'islam se diffuse par les maîtres soufis.",
+      "dates": [
+        {
+          "year": 1504,
+          "text": "Fondation de Sennar",
+          "label": "Sennar"
+        },
+        {
+          "year": 1650,
+          "text": "Essor du sultanat du Darfour (vers)"
+        }
+      ]
+    },
+    {
+      "id": "nubia-turco-egyptian",
+      "name": "Soudan turco-égyptien",
+      "start": 1821,
+      "end": 1885,
+      "foreignRule": true,
+      "text": "L'Égypte de Méhémet Ali conquiert le pays, lève l'impôt et organise la traite des captifs.",
+      "dates": [
+        {
+          "year": 1821,
+          "text": "Conquête égyptienne"
+        }
+      ]
+    },
+    {
+      "id": "nubia-mahdi",
+      "name": "État mahdiste",
+      "start": 1881,
+      "end": 1899,
+      "text": "Muhammad Ahmad, proclamé Mahdi, chasse les Égyptiens et fonde un État religieux.",
+      "dates": [
+        {
+          "year": 1885,
+          "text": "Prise de Khartoum",
+          "label": "Mahdi"
+        },
+        {
+          "year": 1898,
+          "text": "Défaite d'Omdurman face aux Britanniques"
+        }
+      ]
+    },
+    {
+      "id": "nubia-condominium",
+      "name": "Condominium anglo-égyptien",
+      "start": 1899,
+      "end": 1956,
+      "foreignRule": true,
+      "text": "Administration britannique de fait, qui gouverne séparément le Nord et le Sud.",
+      "dates": [
+        {
+          "year": 1916,
+          "text": "Annexion du Darfour"
+        }
+      ]
+    },
+    {
+      "id": "nubia-contemporary",
+      "name": "Soudan et Soudan du Sud",
+      "start": 1956,
+      "end": null,
+      "text": "Coups d'État et longues guerres civiles, jusqu'à la séparation du Sud.",
+      "dates": [
+        {
+          "year": 1956,
+          "text": "Indépendance du Soudan"
+        },
+        {
+          "year": 2003,
+          "text": "Guerre du Darfour"
+        },
+        {
+          "year": 2011,
+          "text": "Indépendance du Soudan du Sud",
+          "label": "Soudan du Sud"
+        },
+        {
+          "year": 2019,
+          "text": "Un soulèvement mène à la chute d'Omar el-Béchir"
+        },
+        {
+          "year": 2023,
+          "text": "Guerre entre l'armée et les paramilitaires"
+        }
+      ]
+    }
+  ]
+}

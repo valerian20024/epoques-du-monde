@@ -1,0 +1,422 @@
+[
+  {
+    "id": "austronesian-expansion",
+    "name": "Expansion austronésienne",
+    "start": -2200,
+    "end": 1250,
+    "regions": [
+      "maritime-southeast-asia",
+      "vietnam",
+      "pacific",
+      "madagascar"
+    ],
+    "text": "Des marins de langues parentes, partis de Taïwan, peuplent les îles sur plus de la moitié du tour du globe, de Madagascar à l'île de Pâques. C'est la plus vaste migration maritime avant les temps modernes."
+  },
+  {
+    "id": "end-of-the-bronze-age",
+    "name": "Fin de l'âge du bronze",
+    "start": -1200,
+    "end": -1150,
+    "regions": [
+      "middle-east",
+      "europe"
+    ],
+    "text": "Palais mycéniens, Empire hittite et cités du Levant s'effondrent en quelques décennies. Sécheresses, séismes, migrations et ruptures du commerce sont invoqués ensemble."
+  },
+  {
+    "id": "spread-of-buddhism",
+    "name": "Diffusion du bouddhisme",
+    "start": -250,
+    "end": 800,
+    "regions": [
+      "india",
+      "central-asia",
+      "china",
+      "korea",
+      "japan",
+      "vietnam",
+      "cambodia",
+      "siam",
+      "burma",
+      "maritime-southeast-asia"
+    ],
+    "text": "Né dans la plaine du Gange, il gagne l'Asie par les marchands et les moines, sans conquête : au nord par les oasis d'Asie centrale, au sud par la mer. Il recule ensuite dans son pays d'origine."
+  },
+  {
+    "id": "silk-roads",
+    "name": "Routes de la soie",
+    "start": -130,
+    "end": 1450,
+    "regions": [
+      "caucasus",
+      "china",
+      "korea",
+      "india",
+      "central-asia",
+      "middle-east",
+      "russia",
+      "europe"
+    ],
+    "text": "À partir des Han, soie, chevaux, religions, techniques et maladies circulent par relais entre la Chine et la Méditerranée. Personne, ou presque, ne fait la route entière."
+  },
+  {
+    "id": "cold-and-plague",
+    "name": "Froid et peste",
+    "start": 536,
+    "end": 549,
+    "regions": [
+      "middle-east",
+      "europe",
+      "maghreb",
+      "china"
+    ],
+    "text": "Des éruptions volcaniques refroidissent l'hémisphère nord dès 536, avec gels et disettes signalés jusqu'en Chine. La peste dite de Justinien frappe la Méditerranée en 541."
+  },
+  {
+    "id": "expansion-of-islam",
+    "name": "Expansion de l'islam",
+    "start": 632,
+    "end": 750,
+    "regions": [
+      "caucasus",
+      "middle-east",
+      "maghreb",
+      "europe",
+      "india",
+      "central-asia"
+    ],
+    "text": "En un siècle, le califat s'étend de l'Espagne à l'Indus. La conversion des populations est bien plus lente que la conquête."
+  },
+  {
+    "id": "indian-ocean-trade",
+    "name": "Commerce de l'océan Indien",
+    "start": 700,
+    "end": 1500,
+    "regions": [
+      "maritime-southeast-asia",
+      "burma",
+      "vietnam",
+      "east-africa",
+      "madagascar",
+      "southern-africa",
+      "horn-of-africa",
+      "middle-east",
+      "india",
+      "siam",
+      "china"
+    ],
+    "text": "Portés par la mousson, marchands arabes, persans, indiens, malais et swahilis relient l'Afrique à la Chine. L'or du Grand Zimbabwe et la porcelaine chinoise se croisent à Kilwa, sans qu'aucun empire contrôle l'ensemble."
+  },
+  {
+    "id": "mongol-conquests",
+    "name": "Conquêtes mongoles",
+    "start": 1206,
+    "end": 1293,
+    "regions": [
+      "caucasus",
+      "vietnam",
+      "burma",
+      "maritime-southeast-asia",
+      "central-asia",
+      "china",
+      "korea",
+      "russia",
+      "middle-east",
+      "europe",
+      "japan"
+    ],
+    "text": "Gengis Khan et ses héritiers créent le plus vaste empire terrestre d'un seul tenant. Destructions immenses, puis routes rouvertes d'un bout à l'autre de l'Eurasie. Le Japon repousse deux débarquements, en 1274 et 1281, le Vietnam et Java résistent aussi."
+  },
+  {
+    "id": "black-death",
+    "name": "Peste noire",
+    "start": 1346,
+    "end": 1353,
+    "regions": [
+      "caucasus",
+      "central-asia",
+      "middle-east",
+      "russia",
+      "europe",
+      "maghreb"
+    ],
+    "text": "Probablement partie d'Asie centrale, elle tue entre un tiers et la moitié des habitants de régions entières, au Caire comme à Florence ou à Tunis."
+  },
+  {
+    "id": "columbian-exchange",
+    "name": "Échange colombien",
+    "start": 1492,
+    "end": 1600,
+    "regions": [
+      "maritime-southeast-asia",
+      "north-america",
+      "mesoamerica",
+      "caribbean",
+      "andes",
+      "colombia-venezuela",
+      "brazil",
+      "southern-cone",
+      "europe",
+      "west-africa",
+      "central-africa",
+      "southern-africa",
+      "east-africa",
+      "china"
+    ],
+    "text": "Maïs, manioc et pomme de terre gagnent le reste du monde ; variole et rougeole ravagent les Amériques. En Afrique et en Chine, les plantes américaines transforment l'agriculture."
+  },
+  {
+    "id": "atlantic-slave-trade",
+    "name": "Traite atlantique",
+    "start": 1501,
+    "end": 1867,
+    "regions": [
+      "west-africa",
+      "central-africa",
+      "southern-africa",
+      "madagascar",
+      "north-america",
+      "mesoamerica",
+      "caribbean",
+      "colombia-venezuela",
+      "brazil",
+      "europe"
+    ],
+    "text": "Environ 12,5 millions d'Africains sont embarqués de force vers les Amériques, et près de 2 millions meurent en mer. Le Brésil et les Caraïbes en reçoivent la très grande majorité."
+  },
+  {
+    "id": "american-independences",
+    "name": "Indépendances américaines",
+    "start": 1776,
+    "end": 1830,
+    "regions": [
+      "north-america",
+      "caribbean",
+      "mesoamerica",
+      "andes",
+      "colombia-venezuela",
+      "brazil",
+      "southern-cone"
+    ],
+    "text": "États-Unis en 1776, Haïti en 1804, Amérique espagnole de 1810 à 1825, Brésil en 1822. Haïti est la seule à abolir l'esclavage en naissant, et les autochtones y perdent souvent des protections."
+  },
+  {
+    "id": "tambora-eruption",
+    "name": "Éruption du Tambora",
+    "start": 1815,
+    "end": 1816,
+    "regions": [
+      "maritime-southeast-asia",
+      "europe",
+      "north-america",
+      "china",
+      "india"
+    ],
+    "text": "La plus puissante éruption de l'histoire récente dévaste l'île de Sumbawa, en Indonésie, et prive l'année suivante d'été : récoltes perdues en Europe, en Nouvelle-Angleterre et au Yunnan, mousson perturbée en Inde."
+  },
+  {
+    "id": "forced-openings-in-asia",
+    "name": "Ouvertures forcées en Asie",
+    "start": 1839,
+    "end": 1860,
+    "regions": [
+      "burma",
+      "vietnam",
+      "china",
+      "japan",
+      "siam"
+    ],
+    "text": "Guerres de l'opium en Chine, navires de Perry au Japon, traité Bowring au Siam, conquêtes en Birmanie et au Vietnam : des issues très différentes sous une même pression."
+  },
+  {
+    "id": "partition-of-africa",
+    "name": "Partage de l'Afrique",
+    "start": 1884,
+    "end": 1914,
+    "regions": [
+      "west-africa",
+      "central-africa",
+      "southern-africa",
+      "east-africa",
+      "nubia",
+      "madagascar",
+      "horn-of-africa",
+      "maghreb",
+      "europe"
+    ],
+    "text": "La conférence de Berlin (1884-1885) fixe des règles entre Européens, sans aucun Africain. En trente ans, presque tout le continent est colonisé, sauf surtout l'Éthiopie et le Liberia."
+  },
+  {
+    "id": "first-world-war",
+    "name": "Première Guerre mondiale",
+    "start": 1914,
+    "end": 1918,
+    "regions": [
+      "pacific",
+      "caucasus",
+      "vietnam",
+      "europe",
+      "middle-east",
+      "russia",
+      "north-america",
+      "west-africa",
+      "maghreb",
+      "india",
+      "australia",
+      "japan",
+      "siam",
+      "china",
+      "horn-of-africa",
+      "central-asia",
+      "central-africa",
+      "southern-africa",
+      "east-africa",
+      "nubia",
+      "madagascar"
+    ],
+    "text": "Des soldats et travailleurs indiens, maghrébins, ouest-africains, chinois et australiens y participent. En Afrique orientale, les combats et le portage forcé tuent surtout des Africains. Même le Siam envoie un corps en Europe."
+  },
+  {
+    "id": "second-world-war",
+    "name": "Seconde Guerre mondiale",
+    "start": 1937,
+    "end": 1945,
+    "regions": [
+      "pacific",
+      "maritime-southeast-asia",
+      "vietnam",
+      "cambodia",
+      "burma",
+      "caucasus",
+      "china",
+      "japan",
+      "siam",
+      "india",
+      "russia",
+      "middle-east",
+      "horn-of-africa",
+      "europe",
+      "maghreb",
+      "west-africa",
+      "north-america",
+      "arctic",
+      "brazil",
+      "australia",
+      "korea",
+      "central-asia",
+      "central-africa",
+      "southern-africa",
+      "east-africa",
+      "nubia",
+      "madagascar"
+    ],
+    "text": "Elle commence en 1937 vue de Chine, en 1939 vue d'Europe, en 1941 vue des États-Unis et d'Union soviétique."
+  },
+  {
+    "id": "decolonisation",
+    "name": "Décolonisations",
+    "start": 1945,
+    "end": 1977,
+    "regions": [
+      "maritime-southeast-asia",
+      "vietnam",
+      "cambodia",
+      "burma",
+      "pacific",
+      "india",
+      "middle-east",
+      "maghreb",
+      "west-africa",
+      "central-africa",
+      "southern-africa",
+      "east-africa",
+      "nubia",
+      "madagascar",
+      "horn-of-africa",
+      "europe"
+    ],
+    "text": "En trente ans, l'Asie du Sud, l'Asie du Sud-Est et l'essentiel de l'Afrique deviennent indépendants, par la négociation ou par la guerre."
+  },
+  {
+    "id": "cold-war",
+    "name": "Guerre froide",
+    "start": 1947,
+    "end": 1991,
+    "regions": [
+      "pacific",
+      "maritime-southeast-asia",
+      "vietnam",
+      "cambodia",
+      "burma",
+      "caucasus",
+      "russia",
+      "north-america",
+      "europe",
+      "china",
+      "japan",
+      "siam",
+      "india",
+      "middle-east",
+      "horn-of-africa",
+      "west-africa",
+      "mesoamerica",
+      "caribbean",
+      "andes",
+      "colombia-venezuela",
+      "brazil",
+      "southern-cone",
+      "arctic",
+      "maghreb",
+      "australia",
+      "korea",
+      "central-asia",
+      "central-africa",
+      "southern-africa",
+      "east-africa",
+      "nubia",
+      "madagascar"
+    ],
+    "text": "Paix armée en Europe, mais guerres très chaudes ailleurs : Corée, Vietnam, Angola, Afghanistan, Corne de l'Afrique, Amérique centrale."
+  },
+  {
+    "id": "covid-19-pandemic",
+    "name": "Pandémie de Covid-19",
+    "start": 2020,
+    "end": 2022,
+    "regions": [
+      "pacific",
+      "maritime-southeast-asia",
+      "vietnam",
+      "cambodia",
+      "burma",
+      "caucasus",
+      "australia",
+      "japan",
+      "china",
+      "siam",
+      "india",
+      "russia",
+      "middle-east",
+      "horn-of-africa",
+      "europe",
+      "maghreb",
+      "west-africa",
+      "mesoamerica",
+      "caribbean",
+      "andes",
+      "colombia-venezuela",
+      "brazil",
+      "southern-cone",
+      "arctic",
+      "north-america",
+      "korea",
+      "central-asia",
+      "central-africa",
+      "southern-africa",
+      "east-africa",
+      "nubia",
+      "madagascar"
+    ],
+    "text": "Premier événement vécu presque au même moment par toute la planète, avec un accès aux vaccins très inégal."
+  }
+]

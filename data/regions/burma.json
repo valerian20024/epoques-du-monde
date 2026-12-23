@@ -1,0 +1,167 @@
+{
+  "id": "burma",
+  "name": "Birmanie",
+  "color": "#3d6fc4",
+  "before": "Des peintures de la grotte de Padah-Lin, dans l'est du pays, ont plusieurs milliers d'années.",
+  "eras": [
+    {
+      "id": "burma-bronze-age",
+      "name": "Âges du bronze et du fer",
+      "start": -1000,
+      "end": -200,
+      "approximate": true,
+      "text": "Villages de riziculteurs et de métallurgistes dans les vallées du Chindwin et de la Samon.",
+      "dates": []
+    },
+    {
+      "id": "burma-pyu",
+      "name": "Cités pyu",
+      "start": -200,
+      "end": 1050,
+      "approximate": true,
+      "text": "Villes ceintes de murs et irriguées, parmi les premières cités bouddhistes de la région.",
+      "dates": [
+        {
+          "year": 832,
+          "text": "Le royaume de Nanzhao ravage les cités pyu",
+          "label": "Pyu"
+        }
+      ]
+    },
+    {
+      "id": "burma-pagan",
+      "name": "Pagan",
+      "start": 849,
+      "end": 1287,
+      "approximate": true,
+      "text": "Premier royaume à unifier la vallée de l'Irrawaddy. Ses rois couvrent la plaine de milliers de temples.",
+      "dates": [
+        {
+          "year": 1044,
+          "text": "Avènement d'Anawrahta",
+          "label": "Pagan"
+        },
+        {
+          "year": 1287,
+          "text": "Chute du royaume lors des invasions mongoles"
+        }
+      ]
+    },
+    {
+      "id": "burma-ava",
+      "name": "Ava, Pégou et États shan",
+      "start": 1287,
+      "end": 1555,
+      "text": "Royaumes birman, môn et shan rivaux, mais grande époque littéraire et commerciale.",
+      "dates": [
+        {
+          "year": 1364,
+          "text": "Fondation d'Ava (vers)",
+          "label": "Ava"
+        }
+      ]
+    },
+    {
+      "id": "burma-arakan",
+      "name": "Arakan",
+      "start": 1429,
+      "end": 1785,
+      "text": "À Mrauk U, un royaume maritime bouddhiste, ouvert sur le Bengale musulman et les Portugais.",
+      "dates": [
+        {
+          "year": 1785,
+          "text": "Conquête birmane"
+        }
+      ]
+    },
+    {
+      "id": "burma-toungoo",
+      "name": "Dynastie Toungou",
+      "start": 1510,
+      "end": 1752,
+      "text": "Au XVIe siècle, l'un des plus vastes empires d'Asie du Sud-Est, de l'Inde au Laos.",
+      "dates": [
+        {
+          "year": 1551,
+          "text": "Règne de Bayinnaung, conquérant",
+          "label": "Bayinnaung"
+        },
+        {
+          "year": 1569,
+          "text": "Prise d'Ayutthaya"
+        }
+      ]
+    },
+    {
+      "id": "burma-konbaung",
+      "name": "Dynastie Konbaung",
+      "start": 1752,
+      "end": 1885,
+      "text": "Dernière dynastie : elle détruit Ayutthaya, repousse les Qing, puis perd trois guerres contre les Britanniques.",
+      "dates": [
+        {
+          "year": 1767,
+          "text": "Destruction d'Ayutthaya"
+        },
+        {
+          "year": 1857,
+          "text": "Fondation de Mandalay",
+          "label": "Mandalay"
+        }
+      ]
+    },
+    {
+      "id": "burma-british-rule",
+      "name": "Birmanie britannique",
+      "start": 1826,
+      "end": 1948,
+      "foreignRule": true,
+      "text": "Annexée par étapes et rattachée à l'Inde. Riz, teck et pétrole, forte immigration indienne.",
+      "dates": [
+        {
+          "year": 1885,
+          "text": "Prise de Mandalay, exil du dernier roi",
+          "label": "Fin de la royauté"
+        },
+        {
+          "year": 1942,
+          "text": "Occupation japonaise"
+        },
+        {
+          "year": 1947,
+          "text": "Assassinat d'Aung San"
+        }
+      ]
+    },
+    {
+      "id": "burma-contemporary",
+      "name": "Birmanie indépendante",
+      "start": 1948,
+      "end": null,
+      "text": "Conflits avec les minorités et longues dictatures militaires, interrompues par une brève ouverture.",
+      "dates": [
+        {
+          "year": 1948,
+          "text": "Indépendance"
+        },
+        {
+          "year": 1962,
+          "text": "Coup d'État de Ne Win"
+        },
+        {
+          "year": 1988,
+          "text": "Soulèvement écrasé, Aung San Suu Kyi",
+          "label": "1988"
+        },
+        {
+          "year": 2017,
+          "text": "Exode forcé des Rohingyas"
+        },
+        {
+          "year": 2021,
+          "text": "Coup d'État, puis guerre civile"
+        }
+      ]
+    }
+  ]
+}

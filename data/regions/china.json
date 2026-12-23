@@ -1,0 +1,272 @@
+{
+  "id": "china",
+  "name": "Chine",
+  "color": "#a3271f",
+  "before": "Des villages cultivent le millet au nord et le riz au sud depuis environ 9 000 ans.",
+  "eras": [
+    {
+      "id": "china-longshan",
+      "name": "Longshan et Erlitou",
+      "start": -3000,
+      "end": -1600,
+      "approximate": true,
+      "text": "Cités de terre damée, jades, premiers bronzes. La tradition y place la dynastie Xia.",
+      "debated": "L'existence de la dynastie Xia est débattue : aucun texte de l'époque ne la nomme.",
+      "dates": [
+        {
+          "year": -1750,
+          "text": "Essor d'Erlitou, premier grand centre palatial (vers)",
+          "label": "Erlitou"
+        }
+      ]
+    },
+    {
+      "id": "china-shang",
+      "name": "Shang",
+      "start": -1600,
+      "end": -1046,
+      "approximate": true,
+      "text": "Royaume du bronze. Les os oraculaires d'Anyang portent les plus anciens textes chinois connus.",
+      "dates": [
+        {
+          "year": -1250,
+          "text": "Premières inscriptions sur os d'Anyang (vers)",
+          "label": "Écriture"
+        }
+      ]
+    },
+    {
+      "id": "china-zhou",
+      "name": "Zhou",
+      "start": -1046,
+      "end": -221,
+      "text": "Le Mandat du Ciel justifie le pouvoir. Le royaume se morcelle, et les guerres stimulent Confucius, le taoïsme et les légistes.",
+      "dates": [
+        {
+          "year": -771,
+          "text": "La capitale passe à l'est, à Luoyang"
+        },
+        {
+          "year": -551,
+          "text": "Naissance de Confucius (date traditionnelle)",
+          "label": "Confucius"
+        },
+        {
+          "year": -475,
+          "text": "Début des Royaumes combattants (vers)"
+        }
+      ]
+    },
+    {
+      "id": "china-han",
+      "name": "Qin et Han",
+      "start": -221,
+      "end": 220,
+      "text": "Le premier empereur unifie écriture, poids et routes. Les Han étendent l'empire vers l'Asie centrale.",
+      "dates": [
+        {
+          "year": -221,
+          "text": "Unification par Qin Shi Huang",
+          "label": "Empire"
+        },
+        {
+          "year": -138,
+          "text": "Zhang Qian part explorer l'Ouest"
+        },
+        {
+          "year": 105,
+          "text": "Cai Lun perfectionne le papier (date traditionnelle)",
+          "label": "Papier"
+        }
+      ]
+    },
+    {
+      "id": "china-division",
+      "name": "Trois Royaumes et dynasties du Nord et du Sud",
+      "start": 220,
+      "end": 581,
+      "text": "Quatre siècles de division. Le bouddhisme s'enracine et les populations glissent vers le sud.",
+      "dates": [
+        {
+          "year": 311,
+          "text": "Prise de Luoyang par les Xiongnu"
+        },
+        {
+          "year": 439,
+          "text": "Les Wei du Nord unifient le nord"
+        }
+      ]
+    },
+    {
+      "id": "china-tang",
+      "name": "Sui et Tang",
+      "start": 581,
+      "end": 907,
+      "text": "Empire cosmopolite. Chang'an est l'une des plus grandes villes du monde, et la poésie atteint un sommet.",
+      "dates": [
+        {
+          "year": 605,
+          "text": "Travaux du Grand Canal"
+        },
+        {
+          "year": 690,
+          "text": "Wu Zetian devient impératrice régnante",
+          "label": "Wu Zetian"
+        },
+        {
+          "year": 751,
+          "text": "Défaite de Talas face aux Abbassides"
+        },
+        {
+          "year": 755,
+          "text": "Révolte d'An Lushan"
+        }
+      ]
+    },
+    {
+      "id": "china-song",
+      "name": "Cinq Dynasties et Song",
+      "start": 907,
+      "end": 1279,
+      "text": "Révolution commerciale : grandes villes, papier-monnaie, imprimerie, boussole, poudre. Le nord passe aux Jurchen en 1127.",
+      "dates": [
+        {
+          "year": 960,
+          "text": "Fondation des Song"
+        },
+        {
+          "year": 1024,
+          "text": "Premier papier-monnaie émis par un État",
+          "label": "Papier-monnaie"
+        },
+        {
+          "year": 1040,
+          "text": "Bi Sheng invente les caractères mobiles (vers)"
+        },
+        {
+          "year": 1127,
+          "text": "Chute de Kaifeng"
+        }
+      ]
+    },
+    {
+      "id": "china-yuan",
+      "name": "Yuan (Mongols)",
+      "start": 1271,
+      "end": 1368,
+      "text": "Kubilai Khan règne depuis l'actuelle Pékin sur une Chine reliée à toute l'Eurasie.",
+      "dates": [
+        {
+          "year": 1271,
+          "text": "Kubilai proclame les Yuan",
+          "label": "Kubilai"
+        },
+        {
+          "year": 1279,
+          "text": "Fin des Song du Sud"
+        }
+      ]
+    },
+    {
+      "id": "china-ming",
+      "name": "Ming",
+      "start": 1368,
+      "end": 1644,
+      "text": "Retour d'une dynastie chinoise : Cité interdite, porcelaine, Grande Muraille de brique, argent venu du Japon et d'Amérique.",
+      "dates": [
+        {
+          "year": 1405,
+          "text": "Première expédition maritime de Zheng He",
+          "label": "Zheng He"
+        },
+        {
+          "year": 1421,
+          "text": "Pékin devient la capitale"
+        },
+        {
+          "year": 1557,
+          "text": "Les Portugais s'installent à Macao"
+        }
+      ]
+    },
+    {
+      "id": "china-qing",
+      "name": "Qing (Mandchous)",
+      "start": 1644,
+      "end": 1912,
+      "text": "L'empire atteint sa plus grande étendue au XVIIIe siècle, puis subit guerres de l'opium, traités inégaux et révoltes géantes.",
+      "dates": [
+        {
+          "year": 1644,
+          "text": "Les Mandchous prennent Pékin"
+        },
+        {
+          "year": 1842,
+          "text": "Traité de Nankin après la première guerre de l'opium",
+          "label": "Opium"
+        },
+        {
+          "year": 1850,
+          "text": "Début de la révolte des Taiping, des dizaines de millions de morts",
+          "label": "Taiping"
+        },
+        {
+          "year": 1900,
+          "text": "Révolte des Boxeurs"
+        }
+      ]
+    },
+    {
+      "id": "china-republic",
+      "name": "République",
+      "start": 1912,
+      "end": 1949,
+      "text": "Seigneurs de la guerre, nationalistes et communistes s'affrontent. L'invasion japonaise fait des millions de victimes.",
+      "dates": [
+        {
+          "year": 1919,
+          "text": "Mouvement du 4 mai"
+        },
+        {
+          "year": 1934,
+          "text": "Début de la Longue Marche"
+        },
+        {
+          "year": 1937,
+          "text": "Invasion japonaise, massacre de Nankin"
+        }
+      ]
+    },
+    {
+      "id": "china-peoples-republic",
+      "name": "République populaire",
+      "start": 1949,
+      "end": null,
+      "text": "Révolution maoïste et ses famines, puis réformes et ascension économique. Taïwan suit un chemin séparé.",
+      "dates": [
+        {
+          "year": 1949,
+          "text": "Proclamation de la République populaire",
+          "label": "Mao"
+        },
+        {
+          "year": 1958,
+          "text": "Grand Bond en avant, suivi d'une immense famine"
+        },
+        {
+          "year": 1966,
+          "text": "Révolution culturelle"
+        },
+        {
+          "year": 1978,
+          "text": "Réformes de Deng Xiaoping",
+          "label": "Réformes"
+        },
+        {
+          "year": 1989,
+          "text": "Répression de Tian'anmen"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "id": "siam",
+  "name": "Siam (Thaïlande)",
+  "shortName": "Siam",
+  "color": "#8a6a00",
+  "before": "Des chasseurs-cueilleurs y vivent depuis des dizaines de milliers d'années.",
+  "eras": [
+    {
+      "id": "siam-banchiang",
+      "name": "Villages et Ban Chiang",
+      "start": -2000,
+      "end": -500,
+      "approximate": true,
+      "text": "Riziculteurs du nord-est, poterie peinte et travail du bronze.",
+      "debated": "L'âge du bronze de Ban Chiang a été annoncé très ancien, puis fortement rajeuni. Le débat reste ouvert.",
+      "dates": [
+        {
+          "year": -1000,
+          "text": "Bronze attesté à Ban Chiang (vers)"
+        }
+      ]
+    },
+    {
+      "id": "siam-iron-age",
+      "name": "Âge du fer et routes maritimes",
+      "start": -500,
+      "end": 550,
+      "approximate": true,
+      "text": "Le fer se diffuse et les ports de l'isthme relient l'Inde et la Chine. Des idées indiennes s'implantent.",
+      "dates": []
+    },
+    {
+      "id": "siam-dvaravati",
+      "name": "Dvaravati (Môns)",
+      "start": 550,
+      "end": 1050,
+      "approximate": true,
+      "text": "Cités de langue môn, bouddhistes, dans la plaine centrale. Plutôt une culture commune qu'un royaume unique.",
+      "dates": []
+    },
+    {
+      "id": "siam-srivijaya",
+      "name": "Srivijaya au sud",
+      "start": 650,
+      "end": 1250,
+      "approximate": true,
+      "foreignRule": true,
+      "text": "La péninsule vit dans l'orbite de cette puissance maritime de Sumatra.",
+      "dates": [
+        {
+          "year": 775,
+          "text": "Inscription de Ligor, dans la péninsule"
+        }
+      ]
+    },
+    {
+      "id": "siam-khmer-rule",
+      "name": "Domination khmère",
+      "start": 1000,
+      "end": 1238,
+      "approximate": true,
+      "foreignRule": true,
+      "text": "Angkor contrôle l'est et le centre, avec Lopburi pour relais. Phimai et Phanom Rung en gardent les temples.",
+      "dates": []
+    },
+    {
+      "id": "siam-sukhothai",
+      "name": "Sukhothaï",
+      "start": 1238,
+      "end": 1438,
+      "text": "Royaume thaï que l'histoire nationale prend pour berceau : bouddhisme theravada et écriture thaïe.",
+      "dates": [
+        {
+          "year": 1238,
+          "text": "Indépendance face aux Khmers (date traditionnelle)",
+          "label": "Sukhothaï"
+        },
+        {
+          "year": 1292,
+          "text": "Stèle attribuée au roi Ramkhamhaeng"
+        }
+      ]
+    },
+    {
+      "id": "siam-lanna",
+      "name": "Lan Na",
+      "start": 1292,
+      "end": 1775,
+      "text": "Royaume du nord autour de Chiang Mai, longtemps rival d'Ayutthaya, puis sous tutelle birmane.",
+      "dates": [
+        {
+          "year": 1296,
+          "text": "Fondation de Chiang Mai"
+        },
+        {
+          "year": 1558,
+          "text": "Conquête birmane"
+        }
+      ]
+    },
+    {
+      "id": "siam-ayutthaya",
+      "name": "Ayutthaya",
+      "start": 1351,
+      "end": 1767,
+      "text": "Grande capitale marchande, ouverte aux Chinois, aux Persans, aux Japonais et aux Européens.",
+      "dates": [
+        {
+          "year": 1351,
+          "text": "Fondation d'Ayutthaya",
+          "label": "Ayutthaya"
+        },
+        {
+          "year": 1431,
+          "text": "Prise d'Angkor"
+        },
+        {
+          "year": 1569,
+          "text": "Première chute devant les Birmans"
+        },
+        {
+          "year": 1688,
+          "text": "Révolution de palais : les Français sont expulsés"
+        },
+        {
+          "year": 1767,
+          "text": "Destruction par les Birmans"
+        }
+      ]
+    },
+    {
+      "id": "siam-thonburi",
+      "name": "Thonburi",
+      "start": 1767,
+      "end": 1782,
+      "text": "Le général Taksin réunifie le pays depuis une nouvelle capitale.",
+      "dates": [
+        {
+          "year": 1767,
+          "text": "Taksin prend le pouvoir"
+        }
+      ]
+    },
+    {
+      "id": "siam-bangkok",
+      "name": "Bangkok, monarchie absolue",
+      "start": 1782,
+      "end": 1932,
+      "text": "La dynastie Chakri modernise l'État et cède des territoires, mais garde l'indépendance entre colonies britanniques et françaises.",
+      "dates": [
+        {
+          "year": 1782,
+          "text": "Rama Ier fonde Bangkok",
+          "label": "Bangkok"
+        },
+        {
+          "year": 1855,
+          "text": "Traité Bowring avec la Grande-Bretagne"
+        },
+        {
+          "year": 1893,
+          "text": "Crise avec la France : perte de la rive gauche du Mékong"
+        },
+        {
+          "year": 1905,
+          "text": "Abolition de l'esclavage"
+        }
+      ]
+    },
+    {
+      "id": "siam-contemporary",
+      "name": "Monarchie constitutionnelle",
+      "start": 1932,
+      "end": null,
+      "text": "Le pays alterne gouvernements civils et coups d'État militaires, avec une forte croissance.",
+      "dates": [
+        {
+          "year": 1932,
+          "text": "Fin de la monarchie absolue",
+          "label": "1932"
+        },
+        {
+          "year": 1939,
+          "text": "Le Siam devient la Thaïlande"
+        },
+        {
+          "year": 1973,
+          "text": "Soulèvement étudiant"
+        },
+        {
+          "year": 1997,
+          "text": "Crise financière asiatique, partie de Bangkok"
+        },
+        {
+          "year": 2014,
+          "text": "Coup d'État militaire"
+        }
+      ]
+    }
+  ]
+}

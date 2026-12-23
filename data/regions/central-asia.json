@@ -1,0 +1,295 @@
+{
+  "id": "central-asia",
+  "name": "Asie centrale et Mongolie",
+  "shortName": "Asie centrale",
+  "color": "#b8377e",
+  "before": "À Botai, dans l'actuel Kazakhstan, on exploite le cheval dès environ 3500 av. J.-C. La ligne réunit la steppe, les oasis et l'Afghanistan.",
+  "eras": [
+    {
+      "id": "central-asia-oxus",
+      "name": "Oxus et Andronovo",
+      "start": -2300,
+      "end": -900,
+      "approximate": true,
+      "text": "Au sud, des villes fortifiées et une orfèvrerie raffinée ; au nord, des pasteurs et métallurgistes de la steppe.",
+      "debated": "La phase urbaine de l'Oxus est datée de 2400-1950 ou de 2250-1700 av. J.-C. selon les équipes.",
+      "dates": [
+        {
+          "year": -2000,
+          "text": "Apogée de Gonur, dans le Turkménistan actuel (vers)",
+          "label": "Gonur"
+        }
+      ]
+    },
+    {
+      "id": "central-asia-bactria",
+      "name": "Saces, Bactriens et Sogdiens",
+      "start": -900,
+      "end": -130,
+      "approximate": true,
+      "text": "Cavaliers saces et oasis cultivées, sous les Perses, puis sous Alexandre et des rois grecs de Bactriane.",
+      "dates": [
+        {
+          "year": -329,
+          "text": "Alexandre prend Samarcande"
+        },
+        {
+          "year": -250,
+          "text": "Royaume gréco-bactrien (vers)",
+          "label": "Bactriane"
+        }
+      ]
+    },
+    {
+      "id": "central-asia-xiongnu",
+      "name": "Xiongnu",
+      "start": -209,
+      "end": 93,
+      "text": "Premier grand empire nomade de Mongolie, qui traite d'égal à égal avec les Han.",
+      "dates": [
+        {
+          "year": -209,
+          "text": "Modu fonde l'empire xiongnu",
+          "label": "Modu"
+        },
+        {
+          "year": -200,
+          "text": "L'empereur Han est encerclé"
+        }
+      ]
+    },
+    {
+      "id": "central-asia-kushans",
+      "name": "Kouchans, Ruanruan, Hephtalites",
+      "start": -130,
+      "end": 552,
+      "approximate": true,
+      "text": "Empires de la steppe et du carrefour afghan. Le bouddhisme gagne la Chine par ces routes, et les Sogdiens font le commerce.",
+      "dates": [
+        {
+          "year": 127,
+          "text": "Règne de Kanishka (vers)",
+          "label": "Kanishka"
+        },
+        {
+          "year": 402,
+          "text": "Les Ruanruan dominent la Mongolie"
+        }
+      ]
+    },
+    {
+      "id": "central-asia-turks",
+      "name": "Türks et Ouïghours",
+      "start": 552,
+      "end": 840,
+      "text": "Deux empires successifs, de la Mongolie à la mer d'Aral, et les premiers textes en langue turque.",
+      "dates": [
+        {
+          "year": 552,
+          "text": "Bumin fonde l'empire türk",
+          "label": "Türks"
+        },
+        {
+          "year": 732,
+          "text": "Stèles de l'Orkhon"
+        },
+        {
+          "year": 744,
+          "text": "Empire ouïghour"
+        },
+        {
+          "year": 840,
+          "text": "Les Kirghizes détruisent la capitale ouïghoure"
+        }
+      ]
+    },
+    {
+      "id": "central-asia-tibet",
+      "name": "Empire tibétain",
+      "start": 618,
+      "end": 842,
+      "approximate": true,
+      "text": "Depuis Lhassa, une grande puissance rivalise avec les Tang et contrôle un temps les oasis du Tarim.",
+      "dates": [
+        {
+          "year": 763,
+          "text": "Les Tibétains prennent brièvement Chang'an"
+        },
+        {
+          "year": 779,
+          "text": "Fondation du monastère de Samye (vers)"
+        }
+      ]
+    },
+    {
+      "id": "central-asia-samanids",
+      "name": "Samanides, Qarakhanides, Khwarezm",
+      "start": 819,
+      "end": 1220,
+      "text": "Boukhara et Samarcande, capitales savantes de l'islam. Al-Biruni et Avicenne en viennent.",
+      "dates": [
+        {
+          "year": 980,
+          "text": "Naissance d'Avicenne près de Boukhara",
+          "label": "Avicenne"
+        },
+        {
+          "year": 1077,
+          "text": "Dictionnaire des langues turques de Kashgari (vers)"
+        }
+      ]
+    },
+    {
+      "id": "central-asia-mongols",
+      "name": "Empire mongol et Djaghataï",
+      "start": 1206,
+      "end": 1370,
+      "text": "Gengis Khan unit la steppe. Karakorum reçoit des envoyés de toute l'Eurasie, puis l'empire se divise en khanats.",
+      "dates": [
+        {
+          "year": 1206,
+          "text": "Temüjin proclamé Gengis Khan",
+          "label": "Gengis Khan"
+        },
+        {
+          "year": 1220,
+          "text": "Prise de Samarcande"
+        },
+        {
+          "year": 1235,
+          "text": "Fondation de Karakorum"
+        }
+      ]
+    },
+    {
+      "id": "central-asia-timurids",
+      "name": "Timourides",
+      "start": 1370,
+      "end": 1507,
+      "text": "Tamerlan ravage, bâtit et déporte des artisans. Ses descendants font de Samarcande et d'Hérat des foyers de science et d'art.",
+      "dates": [
+        {
+          "year": 1405,
+          "text": "Mort de Tamerlan",
+          "label": "Tamerlan"
+        },
+        {
+          "year": 1420,
+          "text": "Médersa d'Ulugh Beg à Samarcande, puis observatoire",
+          "label": "Ulugh Beg"
+        }
+      ]
+    },
+    {
+      "id": "central-asia-dzungars",
+      "name": "Khans mongols et Dzoungars",
+      "start": 1368,
+      "end": 1758,
+      "text": "Mongolie divisée, conversion au bouddhisme tibétain, puis dernier empire nomade, celui des Dzoungars.",
+      "dates": [
+        {
+          "year": 1578,
+          "text": "Altan Khan confère le titre de dalaï-lama",
+          "label": "Dalaï-lama"
+        },
+        {
+          "year": 1757,
+          "text": "Les Qing anéantissent les Dzoungars (vers)"
+        }
+      ]
+    },
+    {
+      "id": "central-asia-khanates",
+      "name": "Khanats ouzbeks et kazakhs",
+      "start": 1500,
+      "end": 1876,
+      "text": "Boukhara, Khiva et Kokand dans les oasis, trois hordes kazakhes dans la steppe.",
+      "dates": [
+        {
+          "year": 1500,
+          "text": "Les Ouzbeks de Shaybani prennent Boukhara",
+          "label": "Ouzbeks"
+        },
+        {
+          "year": 1709,
+          "text": "Fondation du khanat de Kokand (vers)"
+        }
+      ]
+    },
+    {
+      "id": "central-asia-afghanistan",
+      "name": "Afghanistan",
+      "start": 1747,
+      "end": null,
+      "text": "État fondé par Ahmad Shah Durrani, convoité par les empires et jamais durablement soumis.",
+      "dates": [
+        {
+          "year": 1747,
+          "text": "Empire durrani",
+          "label": "Durrani"
+        },
+        {
+          "year": 1842,
+          "text": "Désastre britannique dans la retraite de Kaboul"
+        },
+        {
+          "year": 1979,
+          "text": "Invasion soviétique"
+        },
+        {
+          "year": 2001,
+          "text": "Intervention américaine"
+        },
+        {
+          "year": 2021,
+          "text": "Retour des talibans"
+        }
+      ]
+    },
+    {
+      "id": "central-asia-empires",
+      "name": "Entre Qing, Russie et URSS",
+      "start": 1758,
+      "end": 1991,
+      "foreignRule": true,
+      "text": "La Mongolie passe sous les Qing, le Turkestan sous les tsars, puis presque tout sous l'influence soviétique.",
+      "dates": [
+        {
+          "year": 1865,
+          "text": "Les Russes prennent Tachkent",
+          "label": "Tachkent"
+        },
+        {
+          "year": 1911,
+          "text": "La Mongolie proclame son indépendance"
+        },
+        {
+          "year": 1916,
+          "text": "Grande révolte contre la conscription russe"
+        },
+        {
+          "year": 1931,
+          "text": "Famine kazakhe, plus d'un million de morts"
+        }
+      ]
+    },
+    {
+      "id": "central-asia-contemporary",
+      "name": "États contemporains",
+      "start": 1990,
+      "end": null,
+      "text": "Cinq républiques issues de l'URSS et une Mongolie devenue démocratique, entre Moscou et Pékin.",
+      "dates": [
+        {
+          "year": 1990,
+          "text": "Révolution démocratique en Mongolie"
+        },
+        {
+          "year": 1991,
+          "text": "Indépendance des cinq républiques",
+          "label": "1991"
+        }
+      ]
+    }
+  ]
+}

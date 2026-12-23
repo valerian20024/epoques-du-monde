@@ -1,0 +1,172 @@
+{
+  "id": "caribbean",
+  "name": "Caraïbes et Guyanes",
+  "shortName": "Caraïbes",
+  "color": "#c2540a",
+  "before": "Des îles sont habitées dès 5000 à 4000 av. J.-C., par des navigateurs venus du continent.",
+  "eras": [
+    {
+      "id": "caribbean-archaic",
+      "name": "Premiers insulaires",
+      "start": -3000,
+      "end": -500,
+      "approximate": true,
+      "text": "Pêcheurs et cueilleurs, qui cultivent déjà quelques plantes, de Cuba à Trinité.",
+      "debated": "Le rythme et les routes du peuplement des îles sont encore débattus.",
+      "dates": []
+    },
+    {
+      "id": "caribbean-saladoid",
+      "name": "Potiers de l'Orénoque",
+      "start": -500,
+      "end": 600,
+      "approximate": true,
+      "text": "Des agriculteurs venus d'Amérique du Sud apportent manioc et céramique peinte, d'île en île.",
+      "dates": []
+    },
+    {
+      "id": "caribbean-tainos",
+      "name": "Taïnos",
+      "start": 600,
+      "end": 1520,
+      "approximate": true,
+      "text": "Aux Grandes Antilles, chefferies, jeux de balle et culture du manioc. Hamac, barbecue et ouragan viennent de leur langue.",
+      "debated": "Une large part des Taïnos meurt en quelques décennies, mais des familles des îles se réclament toujours d'eux.",
+      "dates": [
+        {
+          "year": 1492,
+          "text": "Christophe Colomb débarque aux Bahamas",
+          "label": "Colomb"
+        },
+        {
+          "year": 1512,
+          "text": "Exécution du chef Hatuey à Cuba"
+        }
+      ]
+    },
+    {
+      "id": "caribbean-kalinagos",
+      "name": "Kalinagos",
+      "start": 1200,
+      "end": 1797,
+      "approximate": true,
+      "text": "Dans les Petites Antilles, marins et guerriers qui tiennent tête aux Européens pendant deux siècles.",
+      "dates": [
+        {
+          "year": 1660,
+          "text": "Un traité leur réserve la Dominique et Saint-Vincent"
+        },
+        {
+          "year": 1797,
+          "text": "Déportation des Garifunas de Saint-Vincent",
+          "label": "Garifunas"
+        }
+      ]
+    },
+    {
+      "id": "caribbean-spanish-rule",
+      "name": "Antilles espagnoles",
+      "start": 1493,
+      "end": 1898,
+      "foreignRule": true,
+      "text": "Hispaniola, Cuba et Porto Rico : premières colonies d'Amérique, puis relais des flottes de l'argent.",
+      "dates": [
+        {
+          "year": 1868,
+          "text": "Première guerre d'indépendance de Cuba"
+        },
+        {
+          "year": 1886,
+          "text": "Abolition de l'esclavage à Cuba"
+        }
+      ]
+    },
+    {
+      "id": "caribbean-sugar-islands",
+      "name": "Îles à sucre et Guyanes",
+      "start": 1625,
+      "end": 1962,
+      "foreignRule": true,
+      "text": "Français, Anglais et Néerlandais bâtissent des sociétés de plantation, où la majorité est esclave. Des Marrons fondent des communautés libres.",
+      "dates": [
+        {
+          "year": 1655,
+          "text": "L'Angleterre prend la Jamaïque"
+        },
+        {
+          "year": 1685,
+          "text": "Code noir français"
+        },
+        {
+          "year": 1760,
+          "text": "Traité entre Néerlandais et Marrons du Suriname"
+        },
+        {
+          "year": 1834,
+          "text": "Abolition britannique, suivie d'engagés venus d'Inde",
+          "label": "Abolition"
+        },
+        {
+          "year": 1848,
+          "text": "Abolition française"
+        }
+      ]
+    },
+    {
+      "id": "caribbean-haiti",
+      "name": "Haïti",
+      "start": 1791,
+      "end": null,
+      "text": "Seule révolte d'esclaves à avoir fondé un État. La France lui impose ensuite une lourde dette.",
+      "dates": [
+        {
+          "year": 1791,
+          "text": "Soulèvement de Saint-Domingue"
+        },
+        {
+          "year": 1804,
+          "text": "Indépendance d'Haïti",
+          "label": "Haïti"
+        },
+        {
+          "year": 1825,
+          "text": "Dette exigée par la France"
+        },
+        {
+          "year": 1915,
+          "text": "Occupation américaine, jusqu'en 1934"
+        },
+        {
+          "year": 2010,
+          "text": "Séisme de Port-au-Prince"
+        }
+      ]
+    },
+    {
+      "id": "caribbean-contemporary",
+      "name": "Cuba et États caribéens",
+      "start": 1902,
+      "end": null,
+      "text": "Cuba passe de la tutelle américaine à la révolution. Les îles britanniques deviennent indépendantes à partir de 1962 ; d'autres restent liées à l'Europe ou aux États-Unis.",
+      "dates": [
+        {
+          "year": 1959,
+          "text": "Révolution cubaine",
+          "label": "Cuba"
+        },
+        {
+          "year": 1962,
+          "text": "Indépendances de la Jamaïque et de Trinité-et-Tobago"
+        },
+        {
+          "year": 1973,
+          "text": "Création de la CARICOM"
+        },
+        {
+          "year": 1975,
+          "text": "Indépendance du Suriname"
+        }
+      ]
+    }
+  ]
+}

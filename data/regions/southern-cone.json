@@ -1,0 +1,173 @@
+{
+  "id": "southern-cone",
+  "name": "Cône Sud",
+  "color": "#5a4fb0",
+  "before": "À Monte Verde, au Chili, un campement a environ 14 500 ans. Les mains peintes de Patagonie en ont jusqu'à 9 000.",
+  "eras": [
+    {
+      "id": "southern-cone-patagonia",
+      "name": "Peuples de Patagonie",
+      "start": -3000,
+      "end": 1885,
+      "approximate": true,
+      "text": "Tehuelches des steppes, Selknams et Yagans de la Terre de Feu, adaptés à l'extrême sud habité.",
+      "dates": [
+        {
+          "year": 1520,
+          "text": "Passage de Magellan"
+        }
+      ]
+    },
+    {
+      "id": "southern-cone-mapuche",
+      "name": "Mapuches",
+      "start": -500,
+      "end": 1883,
+      "approximate": true,
+      "text": "Dans le sud du Chili puis en Argentine, ils résistent aux Incas, puis à l'Espagne pendant plus de deux siècles.",
+      "dates": [
+        {
+          "year": 1553,
+          "text": "Lautaro bat les Espagnols à Tucapel",
+          "label": "Lautaro"
+        },
+        {
+          "year": 1641,
+          "text": "Traité de Quillín : l'Espagne reconnaît une frontière"
+        },
+        {
+          "year": 1883,
+          "text": "Fin de l'indépendance mapuche"
+        }
+      ]
+    },
+    {
+      "id": "southern-cone-diaguita",
+      "name": "Diaguitas et Nord-Ouest",
+      "start": 600,
+      "end": 1536,
+      "approximate": true,
+      "text": "Agriculteurs, potiers et métallurgistes des vallées sèches, liés au monde andin.",
+      "dates": [
+        {
+          "year": 1470,
+          "text": "Annexion par les Incas (vers)"
+        }
+      ]
+    },
+    {
+      "id": "southern-cone-guarani",
+      "name": "Guaranis",
+      "start": 500,
+      "end": 1609,
+      "approximate": true,
+      "text": "Cultivateurs des forêts du Paraná et du Paraguay, dont la langue reste officielle au Paraguay.",
+      "dates": []
+    },
+    {
+      "id": "southern-cone-spanish-rule",
+      "name": "Chili et Río de la Plata espagnols",
+      "start": 1536,
+      "end": 1818,
+      "foreignRule": true,
+      "text": "Marges pauvres de l'empire, enrichies par l'élevage et la contrebande.",
+      "dates": [
+        {
+          "year": 1541,
+          "text": "Fondation de Santiago"
+        },
+        {
+          "year": 1580,
+          "text": "Seconde fondation de Buenos Aires",
+          "label": "Buenos Aires"
+        },
+        {
+          "year": 1776,
+          "text": "Vice-royauté du Río de la Plata"
+        },
+        {
+          "year": 1810,
+          "text": "Révolution de Mai à Buenos Aires"
+        }
+      ]
+    },
+    {
+      "id": "southern-cone-jesuit-missions",
+      "name": "Missions jésuites guaranies",
+      "start": 1609,
+      "end": 1767,
+      "text": "Une trentaine de villages guaranis administrés par des jésuites, à l'abri relatif des chasseurs d'esclaves.",
+      "dates": [
+        {
+          "year": 1754,
+          "text": "Guerre guaranie contre l'Espagne et le Portugal"
+        },
+        {
+          "year": 1767,
+          "text": "Expulsion des jésuites",
+          "label": "Fin des missions"
+        }
+      ]
+    },
+    {
+      "id": "southern-cone-nations",
+      "name": "Nations et immigration",
+      "start": 1816,
+      "end": 1930,
+      "text": "Jeunes États, conquête des terres autochtones et arrivée de millions d'Européens.",
+      "dates": [
+        {
+          "year": 1816,
+          "text": "Indépendance de l'Argentine",
+          "label": "Indépendances"
+        },
+        {
+          "year": 1828,
+          "text": "Naissance de l'Uruguay"
+        },
+        {
+          "year": 1864,
+          "text": "Guerre de la Triple Alliance, qui ravage le Paraguay"
+        },
+        {
+          "year": 1879,
+          "text": "« Conquête du désert » en Patagonie"
+        }
+      ]
+    },
+    {
+      "id": "southern-cone-contemporary",
+      "name": "Populismes, dictatures, démocraties",
+      "start": 1930,
+      "end": null,
+      "text": "Perón en Argentine, puis des dictatures coordonnées dans les années 1970, avant le retour des urnes.",
+      "dates": [
+        {
+          "year": 1932,
+          "text": "Guerre du Chaco entre Bolivie et Paraguay"
+        },
+        {
+          "year": 1946,
+          "text": "Perón président"
+        },
+        {
+          "year": 1973,
+          "text": "Coup d'État de Pinochet contre Allende",
+          "label": "Pinochet"
+        },
+        {
+          "year": 1976,
+          "text": "Dictature en Argentine"
+        },
+        {
+          "year": 1983,
+          "text": "Retour de la démocratie en Argentine"
+        },
+        {
+          "year": 2001,
+          "text": "Effondrement économique argentin"
+        }
+      ]
+    }
+  ]
+}

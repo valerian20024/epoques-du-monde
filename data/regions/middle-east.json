@@ -1,0 +1,326 @@
+{
+  "id": "middle-east",
+  "name": "Moyen-Orient et Égypte",
+  "shortName": "Moyen-Orient",
+  "color": "#7d5a1e",
+  "before": "L'agriculture y naît il y a environ 11 000 ans, l'écriture vers 3300 av. J.-C. Le nom « Moyen-Orient » lui-même est un point de vue européen.",
+  "eras": [
+    {
+      "id": "middle-east-egypt",
+      "name": "Égypte pharaonique",
+      "start": -3000,
+      "end": -332,
+      "approximate": true,
+      "text": "Trente dynasties le long du Nil, avec des périodes de division et des souverains libyens, nubiens et perses.",
+      "dates": [
+        {
+          "year": -2560,
+          "text": "Grande pyramide de Gizeh (vers)",
+          "label": "Gizeh"
+        },
+        {
+          "year": -1350,
+          "text": "Règne d'Akhenaton (vers)"
+        },
+        {
+          "year": -1259,
+          "text": "Traité de paix entre Ramsès II et les Hittites"
+        }
+      ]
+    },
+    {
+      "id": "middle-east-mesopotamia",
+      "name": "Mésopotamie",
+      "start": -3000,
+      "end": -539,
+      "approximate": true,
+      "text": "Sumer, Akkad, Babylone, Assyrie : cités, écriture cunéiforme, lois, astronomie.",
+      "dates": [
+        {
+          "year": -2334,
+          "text": "Sargon fonde l'empire d'Akkad (vers)"
+        },
+        {
+          "year": -1750,
+          "text": "Code de Hammurabi (vers)",
+          "label": "Hammurabi"
+        },
+        {
+          "year": -612,
+          "text": "Chute de Ninive"
+        }
+      ]
+    },
+    {
+      "id": "middle-east-achaemenids",
+      "name": "Perse achéménide",
+      "start": -550,
+      "end": -330,
+      "text": "Plus vaste empire de son temps, de l'Égée à l'Indus, qui gouverne en laissant leurs coutumes aux peuples.",
+      "dates": [
+        {
+          "year": -539,
+          "text": "Cyrus prend Babylone",
+          "label": "Cyrus"
+        },
+        {
+          "year": -331,
+          "text": "Alexandre vainqueur à Gaugamèles"
+        }
+      ]
+    },
+    {
+      "id": "middle-east-hellenistic",
+      "name": "Royaumes hellénistiques",
+      "start": -330,
+      "end": -30,
+      "text": "Séleucides en Asie, Ptolémées en Égypte. Alexandrie devient un centre savant.",
+      "dates": [
+        {
+          "year": -167,
+          "text": "Révolte des Maccabées en Judée"
+        },
+        {
+          "year": -30,
+          "text": "Mort de Cléopâtre"
+        }
+      ]
+    },
+    {
+      "id": "middle-east-parthians",
+      "name": "Parthes et Sassanides",
+      "start": -247,
+      "end": 651,
+      "text": "Deux empires iraniens successifs tiennent tête à Rome pendant sept siècles.",
+      "dates": [
+        {
+          "year": -53,
+          "text": "Les Parthes écrasent Crassus à Carrhes"
+        },
+        {
+          "year": 224,
+          "text": "Avènement des Sassanides",
+          "label": "Sassanides"
+        },
+        {
+          "year": 260,
+          "text": "L'empereur romain Valérien est capturé"
+        }
+      ]
+    },
+    {
+      "id": "middle-east-roman-rule",
+      "name": "Levant et Égypte romains",
+      "start": -64,
+      "end": 642,
+      "foreignRule": true,
+      "text": "Provinces de Rome puis de Byzance. Le judaïsme rabbinique et le christianisme s'y forment.",
+      "dates": [
+        {
+          "year": 30,
+          "text": "Crucifixion de Jésus (vers)"
+        },
+        {
+          "year": 70,
+          "text": "Destruction du Temple de Jérusalem"
+        },
+        {
+          "year": 325,
+          "text": "Concile de Nicée"
+        }
+      ]
+    },
+    {
+      "id": "middle-east-caliphates",
+      "name": "Premiers temps de l'islam et califats",
+      "start": 622,
+      "end": 1258,
+      "text": "Des premiers califes aux Abbassides de Bagdad : l'arabe devient langue de science, du droit et du commerce.",
+      "dates": [
+        {
+          "year": 622,
+          "text": "Hégire : début du calendrier musulman",
+          "label": "Hégire"
+        },
+        {
+          "year": 750,
+          "text": "Les Abbassides renversent les Omeyyades"
+        },
+        {
+          "year": 762,
+          "text": "Fondation de Bagdad",
+          "label": "Bagdad"
+        },
+        {
+          "year": 830,
+          "text": "Al-Khwarizmi écrit son traité d'algèbre (vers)"
+        }
+      ]
+    },
+    {
+      "id": "middle-east-fatimids",
+      "name": "Fatimides, Seldjoukides, Ayyoubides",
+      "start": 969,
+      "end": 1250,
+      "text": "Le Caire rivalise avec Bagdad, les Turcs seldjoukides dominent l'Asie et des croisés s'implantent sur la côte.",
+      "dates": [
+        {
+          "year": 969,
+          "text": "Fondation du Caire",
+          "label": "Le Caire"
+        },
+        {
+          "year": 1099,
+          "text": "Les croisés prennent Jérusalem"
+        },
+        {
+          "year": 1187,
+          "text": "Saladin reprend Jérusalem",
+          "label": "Saladin"
+        }
+      ]
+    },
+    {
+      "id": "middle-east-mamluks",
+      "name": "Mamelouks",
+      "start": 1250,
+      "end": 1517,
+      "text": "Des soldats d'origine servile gouvernent l'Égypte et la Syrie et arrêtent les Mongols.",
+      "dates": [
+        {
+          "year": 1260,
+          "text": "Victoire d'Ayn Jalut sur les Mongols",
+          "label": "Ayn Jalut"
+        }
+      ]
+    },
+    {
+      "id": "middle-east-mongols",
+      "name": "Ilkhanides et Timourides",
+      "start": 1256,
+      "end": 1501,
+      "text": "L'Iran sous des dynasties mongoles puis turco-mongoles, bientôt persanisées : miniatures, observatoires, Samarcande.",
+      "dates": [
+        {
+          "year": 1258,
+          "text": "Les Mongols détruisent Bagdad",
+          "label": "Chute de Bagdad"
+        },
+        {
+          "year": 1370,
+          "text": "Tamerlan prend le pouvoir"
+        }
+      ]
+    },
+    {
+      "id": "middle-east-ottomans",
+      "name": "Empire ottoman",
+      "start": 1299,
+      "end": 1922,
+      "approximate": true,
+      "text": "Né en Anatolie, il gouverne le monde arabe, les Balkans et l'Anatolie pendant des siècles.",
+      "dates": [
+        {
+          "year": 1453,
+          "text": "Prise de Constantinople",
+          "label": "Constantinople"
+        },
+        {
+          "year": 1517,
+          "text": "Conquête de l'Égypte"
+        },
+        {
+          "year": 1839,
+          "text": "Réformes des Tanzimat"
+        },
+        {
+          "year": 1915,
+          "text": "Génocide des Arméniens"
+        }
+      ]
+    },
+    {
+      "id": "middle-east-iran",
+      "name": "Iran safavide et qajar",
+      "start": 1501,
+      "end": 1925,
+      "text": "Le chiisme devient religion d'État. Ispahan rayonne, puis l'Iran subit la pression russe et britannique.",
+      "dates": [
+        {
+          "year": 1501,
+          "text": "Avènement des Safavides",
+          "label": "Safavides"
+        },
+        {
+          "year": 1598,
+          "text": "Ispahan capitale d'Abbas Ier"
+        },
+        {
+          "year": 1906,
+          "text": "Révolution constitutionnelle"
+        }
+      ]
+    },
+    {
+      "id": "middle-east-mandates",
+      "name": "Mandats et protectorats",
+      "start": 1882,
+      "end": 1956,
+      "foreignRule": true,
+      "text": "L'Égypte passe sous contrôle britannique, puis Britanniques et Français se partagent les provinces arabes ottomanes.",
+      "dates": [
+        {
+          "year": 1882,
+          "text": "Occupation britannique de l'Égypte"
+        },
+        {
+          "year": 1916,
+          "text": "Accords Sykes-Picot"
+        },
+        {
+          "year": 1932,
+          "text": "Indépendance de l'Irak"
+        }
+      ]
+    },
+    {
+      "id": "middle-east-contemporary",
+      "name": "États contemporains",
+      "start": 1945,
+      "end": null,
+      "text": "Indépendances, pétrole, conflit israélo-palestinien, révolutions et guerres.",
+      "dates": [
+        {
+          "year": 1948,
+          "text": "Création d'Israël, première guerre, exode palestinien (Nakba)",
+          "label": "1948"
+        },
+        {
+          "year": 1956,
+          "text": "Nationalisation du canal de Suez"
+        },
+        {
+          "year": 1979,
+          "text": "Révolution iranienne",
+          "label": "Iran"
+        },
+        {
+          "year": 2003,
+          "text": "Invasion américaine de l'Irak"
+        },
+        {
+          "year": 2011,
+          "text": "Printemps arabes"
+        },
+        {
+          "year": 2023,
+          "text": "Attaque du Hamas en Israël, puis guerre à Gaza"
+        },
+        {
+          "year": 2024,
+          "text": "Chute de Bachar al-Assad en Syrie"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "id": "maritime-southeast-asia",
+  "name": "Asie du Sud-Est insulaire",
+  "shortName": "Insulinde",
+  "color": "#0d7d5f",
+  "before": "À Sulawesi, des peintures rupestres d'au moins 50 000 ans comptent parmi les plus anciennes du monde. La ligne réunit Indonésie, Malaisie, Singapour, Philippines, Brunei et Timor, avec les premiers peuples de Taïwan.",
+  "eras": [
+    {
+      "id": "maritime-southeast-asia-austronesians",
+      "name": "Navigateurs austronésiens",
+      "start": -2200,
+      "end": -200,
+      "approximate": true,
+      "text": "Partis de Taïwan, des agriculteurs et marins gagnent les Philippines, puis Bornéo, Sulawesi et Java.",
+      "debated": "L'origine taïwanaise est largement admise pour les langues. La part des migrations et celle des échanges restent discutées.",
+      "dates": [
+        {
+          "year": -2000,
+          "text": "Installation au nord des Philippines (vers)",
+          "label": "Austronésiens"
+        }
+      ]
+    },
+    {
+      "id": "maritime-southeast-asia-first-kingdoms",
+      "name": "Premiers royaumes",
+      "start": -200,
+      "end": 650,
+      "approximate": true,
+      "text": "Tambours de bronze, ports à épices, puis rois portant des noms sanskrits à Bornéo et à Java.",
+      "dates": [
+        {
+          "year": 400,
+          "text": "Inscriptions sanskrites de Kutai, à Bornéo (vers)",
+          "label": "Kutai"
+        }
+      ]
+    },
+    {
+      "id": "maritime-southeast-asia-srivijaya",
+      "name": "Srivijaya",
+      "start": 650,
+      "end": 1250,
+      "approximate": true,
+      "text": "Depuis Palembang, une puissance navale et bouddhiste tient le détroit de Malacca.",
+      "dates": [
+        {
+          "year": 671,
+          "text": "Le moine chinois Yijing y séjourne",
+          "label": "Srivijaya"
+        },
+        {
+          "year": 1025,
+          "text": "Raid des Chola"
+        }
+      ]
+    },
+    {
+      "id": "maritime-southeast-asia-mataram",
+      "name": "Java centrale",
+      "start": 732,
+      "end": 1016,
+      "approximate": true,
+      "text": "Dynasties bouddhiste et hindoue, qui élèvent deux des plus grands monuments d'Asie, Borobudur et Prambanan.",
+      "dates": [
+        {
+          "year": 800,
+          "text": "Construction de Borobudur (vers)",
+          "label": "Borobudur"
+        },
+        {
+          "year": 856,
+          "text": "Temples de Prambanan (vers)"
+        }
+      ]
+    },
+    {
+      "id": "maritime-southeast-asia-barangays",
+      "name": "Chefferies des Philippines",
+      "start": 900,
+      "end": 1565,
+      "approximate": true,
+      "text": "Communautés maritimes, les barangays, en relation avec la Chine, Java et Brunei.",
+      "dates": [
+        {
+          "year": 900,
+          "text": "Plaque de cuivre de Laguna, premier texte daté des Philippines"
+        },
+        {
+          "year": 1521,
+          "text": "Lapu-Lapu et ses hommes tuent Magellan à Mactan",
+          "label": "Lapu-Lapu"
+        }
+      ]
+    },
+    {
+      "id": "maritime-southeast-asia-majapahit",
+      "name": "Majapahit",
+      "start": 1293,
+      "end": 1520,
+      "approximate": true,
+      "text": "Depuis l'est de Java, il reçoit le tribut d'une grande partie de l'archipel.",
+      "dates": [
+        {
+          "year": 1293,
+          "text": "Une expédition mongole est repoussée",
+          "label": "Majapahit"
+        },
+        {
+          "year": 1350,
+          "text": "Règne de Hayam Wuruk, apogée"
+        }
+      ]
+    },
+    {
+      "id": "maritime-southeast-asia-malacca",
+      "name": "Malacca",
+      "start": 1400,
+      "end": 1511,
+      "approximate": true,
+      "text": "Sultanat et grand carrefour du monde, par où l'islam et la langue malaise se diffusent.",
+      "dates": [
+        {
+          "year": 1511,
+          "text": "Prise par les Portugais"
+        }
+      ]
+    },
+    {
+      "id": "maritime-southeast-asia-sultanates",
+      "name": "Sultanats",
+      "start": 1500,
+      "end": 1900,
+      "approximate": true,
+      "text": "Aceh, Mataram, Brunei, Sulu, Makassar : des États musulmans prospères résistent longtemps aux Européens.",
+      "dates": [
+        {
+          "year": 1613,
+          "text": "Règne du sultan Agung de Mataram"
+        },
+        {
+          "year": 1873,
+          "text": "Guerre d'Aceh contre les Néerlandais"
+        }
+      ]
+    },
+    {
+      "id": "maritime-southeast-asia-colonial-philippines",
+      "name": "Philippines espagnoles puis américaines",
+      "start": 1565,
+      "end": 1946,
+      "foreignRule": true,
+      "text": "Le galion de Manille relie l'Asie au Mexique pendant deux siècles et demi.",
+      "dates": [
+        {
+          "year": 1571,
+          "text": "Manille capitale espagnole",
+          "label": "Manille"
+        },
+        {
+          "year": 1896,
+          "text": "Révolution philippine"
+        },
+        {
+          "year": 1898,
+          "text": "Les États-Unis prennent l'archipel"
+        }
+      ]
+    },
+    {
+      "id": "maritime-southeast-asia-colonial",
+      "name": "Indes néerlandaises et Malaisie britannique",
+      "start": 1602,
+      "end": 1963,
+      "foreignRule": true,
+      "text": "La Compagnie néerlandaise s'empare des épices par la force, puis l'État colonial impose ses cultures. Les Britanniques tiennent la Malaisie.",
+      "dates": [
+        {
+          "year": 1621,
+          "text": "Massacre des habitants des îles Banda"
+        },
+        {
+          "year": 1819,
+          "text": "Raffles fonde le Singapour britannique",
+          "label": "Singapour"
+        },
+        {
+          "year": 1830,
+          "text": "Système de cultures forcées à Java"
+        }
+      ]
+    },
+    {
+      "id": "maritime-southeast-asia-contemporary",
+      "name": "États indépendants",
+      "start": 1945,
+      "end": null,
+      "text": "Indonésie, Philippines, Malaisie et Singapour suivent des voies très différentes, avec une forte croissance.",
+      "dates": [
+        {
+          "year": 1945,
+          "text": "L'Indonésie proclame son indépendance",
+          "label": "Indonésie"
+        },
+        {
+          "year": 1957,
+          "text": "Indépendance de la Malaisie"
+        },
+        {
+          "year": 1965,
+          "text": "Séparation de Singapour ; massacres de masse en Indonésie"
+        },
+        {
+          "year": 1986,
+          "text": "Chute de Marcos aux Philippines"
+        },
+        {
+          "year": 1998,
+          "text": "Chute de Suharto en Indonésie"
+        },
+        {
+          "year": 2002,
+          "text": "Indépendance du Timor oriental"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "id": "pacific",
+  "name": "Polynésie et Pacifique",
+  "shortName": "Pacifique",
+  "color": "#1d6fa5",
+  "before": "La Nouvelle-Guinée est peuplée depuis environ 50 000 ans, et l'on y cultive taro et banane depuis environ 7 000 ans : l'agriculture y est née sur place.",
+  "eras": [
+    {
+      "id": "pacific-new-guinea",
+      "name": "Horticulteurs de Nouvelle-Guinée",
+      "start": -3000,
+      "end": 1884,
+      "approximate": true,
+      "text": "Des centaines de langues et de sociétés sans roi, reliées par de grands cycles d'échanges cérémoniels.",
+      "dates": []
+    },
+    {
+      "id": "pacific-lapita",
+      "name": "Lapita",
+      "start": -1350,
+      "end": -500,
+      "approximate": true,
+      "text": "Des navigateurs à la poterie décorée atteignent des îles que personne n'avait jamais habitées.",
+      "dates": [
+        {
+          "year": -850,
+          "text": "Arrivée aux Tonga et aux Samoa (vers)",
+          "label": "Tonga"
+        }
+      ]
+    },
+    {
+      "id": "pacific-polynesian-homeland",
+      "name": "Berceau polynésien",
+      "start": -500,
+      "end": 1000,
+      "approximate": true,
+      "text": "Aux Tonga et aux Samoa se forment la langue et la culture polynésiennes, pendant une longue pause des voyages.",
+      "dates": []
+    },
+    {
+      "id": "pacific-tonga",
+      "name": "Empire maritime des Tonga",
+      "start": 950,
+      "end": 1845,
+      "approximate": true,
+      "text": "Les Tu'i Tonga reçoivent des tributs d'îles éloignées.",
+      "dates": [
+        {
+          "year": 1200,
+          "text": "Trilithe de Ha'amonga (vers)"
+        }
+      ]
+    },
+    {
+      "id": "pacific-eastern-voyages",
+      "name": "Grands voyages vers l'est",
+      "start": 1000,
+      "end": 1300,
+      "approximate": true,
+      "text": "En quelques générations, des pirogues doubles atteignent Tahiti, Hawaï, l'île de Pâques et la Nouvelle-Zélande.",
+      "debated": "Des datations plus anciennes ont longtemps circulé. Les plus fiables placent ces peuplements entre 1000 et 1300, un peu plus tôt aux îles Cook.",
+      "dates": [
+        {
+          "year": 1050,
+          "text": "Peuplement des îles de la Société (vers)"
+        },
+        {
+          "year": 1250,
+          "text": "Peuplement de la Nouvelle-Zélande (vers)",
+          "label": "Nouvelle-Zélande"
+        }
+      ]
+    },
+    {
+      "id": "pacific-nanmadol",
+      "name": "Nan Madol",
+      "start": 1180,
+      "end": 1628,
+      "approximate": true,
+      "text": "À Pohnpei, en Micronésie, une centaine d'îlots artificiels de basalte servent de capitale.",
+      "dates": []
+    },
+    {
+      "id": "pacific-hawaii",
+      "name": "Chefferies de Hawaï",
+      "start": 1200,
+      "end": 1795,
+      "approximate": true,
+      "text": "Société très hiérarchisée, bassins à poissons et champs irrigués.",
+      "dates": [
+        {
+          "year": 1778,
+          "text": "Arrivée de James Cook"
+        }
+      ]
+    },
+    {
+      "id": "pacific-kingdom",
+      "name": "Royaume de Hawaï",
+      "start": 1795,
+      "end": 1898,
+      "text": "Kamehameha unit l'archipel. Le royaume est reconnu par les puissances et vite alphabétisé.",
+      "dates": [
+        {
+          "year": 1795,
+          "text": "Kamehameha Ier unit presque tout l'archipel",
+          "label": "Kamehameha"
+        },
+        {
+          "year": 1893,
+          "text": "La reine Liliuokalani renversée par des planteurs"
+        },
+        {
+          "year": 1898,
+          "text": "Annexion par les États-Unis"
+        }
+      ]
+    },
+    {
+      "id": "pacific-rapanui",
+      "name": "Rapa Nui",
+      "start": 1200,
+      "end": 1888,
+      "approximate": true,
+      "text": "Sur l'île de Pâques, une petite société sculpte près de mille moaï.",
+      "debated": "L'idée d'un suicide écologique est très contestée : esclavage et maladies venues d'ailleurs ont été les plus destructeurs.",
+      "dates": [
+        {
+          "year": 1722,
+          "text": "Premier navire européen"
+        },
+        {
+          "year": 1862,
+          "text": "Raids esclavagistes péruviens"
+        },
+        {
+          "year": 1888,
+          "text": "Annexion par le Chili"
+        }
+      ]
+    },
+    {
+      "id": "pacific-maori",
+      "name": "Aotearoa des Maoris",
+      "start": 1250,
+      "end": 1840,
+      "approximate": true,
+      "text": "Tribus de guerriers, de jardiniers et de sculpteurs, réparties en villages fortifiés.",
+      "dates": [
+        {
+          "year": 1642,
+          "text": "Passage d'Abel Tasman"
+        },
+        {
+          "year": 1769,
+          "text": "Arrivée de James Cook"
+        }
+      ]
+    },
+    {
+      "id": "pacific-colonial",
+      "name": "Colonisation",
+      "start": 1840,
+      "end": 1980,
+      "foreignRule": true,
+      "text": "Les puissances se partagent tous les archipels. Le Pacifique devient champ de bataille, puis terrain d'essais nucléaires.",
+      "dates": [
+        {
+          "year": 1840,
+          "text": "Traité de Waitangi en Nouvelle-Zélande",
+          "label": "Waitangi"
+        },
+        {
+          "year": 1842,
+          "text": "Protectorat français à Tahiti"
+        },
+        {
+          "year": 1946,
+          "text": "Essais américains à Bikini"
+        },
+        {
+          "year": 1959,
+          "text": "Hawaï devient un État américain"
+        },
+        {
+          "year": 1966,
+          "text": "Essais français à Mururoa"
+        }
+      ]
+    },
+    {
+      "id": "pacific-contemporary",
+      "name": "États insulaires et renouveau",
+      "start": 1962,
+      "end": null,
+      "text": "Indépendances, retour des langues et de la navigation traditionnelle, menace de la montée des eaux.",
+      "dates": [
+        {
+          "year": 1962,
+          "text": "Indépendance des Samoa"
+        },
+        {
+          "year": 1975,
+          "text": "Indépendance de la Papouasie-Nouvelle-Guinée ; tribunal de Waitangi"
+        },
+        {
+          "year": 1976,
+          "text": "La pirogue Hōkūleʻa relie Hawaï à Tahiti sans instruments",
+          "label": "Hōkūleʻa"
+        },
+        {
+          "year": 2018,
+          "text": "Premier de trois référendums en Nouvelle-Calédonie"
+        }
+      ]
+    }
+  ]
+}

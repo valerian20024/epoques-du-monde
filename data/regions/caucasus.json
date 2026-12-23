@@ -1,0 +1,208 @@
+{
+  "id": "caucasus",
+  "name": "Caucase",
+  "color": "#b5420a",
+  "before": "En Géorgie, à Dmanissi, vivaient il y a 1,8 million d'années les plus anciens humains connus hors d'Afrique. On y fait du vin depuis environ 6000 av. J.-C.",
+  "eras": [
+    {
+      "id": "caucasus-kura-araxes",
+      "name": "Kouro-Araxe et Trialeti",
+      "start": -3000,
+      "end": -1500,
+      "approximate": true,
+      "text": "Villages de montagne et métallurgistes, dont la poterie noire se répand jusqu'au Levant, puis riches tombes à chars.",
+      "dates": []
+    },
+    {
+      "id": "caucasus-colchis",
+      "name": "Colchide",
+      "start": -1500,
+      "end": -100,
+      "approximate": true,
+      "text": "Sur la mer Noire, bronze et or abondants. Les Grecs y situent la Toison d'or.",
+      "dates": []
+    },
+    {
+      "id": "caucasus-urartu",
+      "name": "Ourartou",
+      "start": -860,
+      "end": -585,
+      "approximate": true,
+      "text": "Royaume de forteresses autour du lac de Van, rival de l'Assyrie.",
+      "dates": [
+        {
+          "year": -782,
+          "text": "Fondation d'Erebuni, l'actuelle Erevan",
+          "label": "Erevan"
+        }
+      ]
+    },
+    {
+      "id": "caucasus-antiquity",
+      "name": "Arménie et Ibérie antiques",
+      "start": -331,
+      "end": 428,
+      "text": "Royaumes pris entre Rome et la Perse, parmi les premiers à devenir officiellement chrétiens.",
+      "dates": [
+        {
+          "year": -95,
+          "text": "Règne de Tigrane le Grand"
+        },
+        {
+          "year": 301,
+          "text": "L'Arménie adopte le christianisme (date traditionnelle)",
+          "label": "Arménie chrétienne"
+        },
+        {
+          "year": 405,
+          "text": "Alphabet arménien (vers)"
+        }
+      ]
+    },
+    {
+      "id": "caucasus-albania",
+      "name": "Albanie du Caucase",
+      "start": -200,
+      "end": 705,
+      "approximate": true,
+      "text": "Royaume chrétien de l'actuel Azerbaïdjan, sans lien avec l'Albanie des Balkans.",
+      "dates": []
+    },
+    {
+      "id": "caucasus-empires",
+      "name": "Entre Perses, Byzance et califat",
+      "start": 428,
+      "end": 884,
+      "foreignRule": true,
+      "text": "Partages et révoltes. Tbilissi devient un émirat.",
+      "dates": [
+        {
+          "year": 451,
+          "text": "Bataille d'Avaraïr, pour la foi arménienne"
+        }
+      ]
+    },
+    {
+      "id": "caucasus-shirvan",
+      "name": "Chirvan et Gandja",
+      "start": 861,
+      "end": 1538,
+      "approximate": true,
+      "text": "Des cours musulmanes et persanophones de l'est du Caucase, patrie du poète Nizami.",
+      "dates": [
+        {
+          "year": 1141,
+          "text": "Naissance de Nizami à Gandja (vers)",
+          "label": "Nizami"
+        }
+      ]
+    },
+    {
+      "id": "caucasus-bagratids",
+      "name": "Arménie bagratide",
+      "start": 884,
+      "end": 1045,
+      "text": "Royaume prospère, dont la capitale est surnommée la ville aux mille et une églises.",
+      "dates": [
+        {
+          "year": 961,
+          "text": "Ani devient capitale",
+          "label": "Ani"
+        }
+      ]
+    },
+    {
+      "id": "caucasus-georgia",
+      "name": "Royaume de Géorgie",
+      "start": 1008,
+      "end": 1490,
+      "text": "À son âge d'or, il domine presque tout le Caucase.",
+      "dates": [
+        {
+          "year": 1122,
+          "text": "David le Bâtisseur prend Tbilissi"
+        },
+        {
+          "year": 1184,
+          "text": "Avènement de la reine Tamar",
+          "label": "Tamar"
+        },
+        {
+          "year": 1386,
+          "text": "Première invasion de Tamerlan"
+        }
+      ]
+    },
+    {
+      "id": "caucasus-persians",
+      "name": "Entre Safavides et Ottomans",
+      "start": 1500,
+      "end": 1801,
+      "foreignRule": true,
+      "text": "Le Caucase est partagé : l'est aux Persans, l'ouest aux Ottomans, avec des principautés vassales.",
+      "dates": [
+        {
+          "year": 1555,
+          "text": "Paix d'Amasya, qui partage la région"
+        },
+        {
+          "year": 1783,
+          "text": "La Géorgie orientale demande la protection russe"
+        }
+      ]
+    },
+    {
+      "id": "caucasus-russian-rule",
+      "name": "Empire russe et URSS",
+      "start": 1801,
+      "end": 1991,
+      "foreignRule": true,
+      "text": "Annexion par étapes, pétrole de Bakou, brèves indépendances de 1918 à 1921, puis républiques soviétiques.",
+      "dates": [
+        {
+          "year": 1801,
+          "text": "Annexion de la Géorgie orientale",
+          "label": "Annexion russe"
+        },
+        {
+          "year": 1864,
+          "text": "Expulsion massive des Circassiens"
+        },
+        {
+          "year": 1918,
+          "text": "Trois républiques indépendantes"
+        },
+        {
+          "year": 1988,
+          "text": "Début du conflit du Haut-Karabakh"
+        }
+      ]
+    },
+    {
+      "id": "caucasus-contemporary",
+      "name": "Géorgie, Arménie, Azerbaïdjan",
+      "start": 1991,
+      "end": null,
+      "text": "Indépendances, guerres territoriales et influence russe contestée.",
+      "dates": [
+        {
+          "year": 1991,
+          "text": "Indépendance des trois États",
+          "label": "1991"
+        },
+        {
+          "year": 2008,
+          "text": "Guerre entre la Russie et la Géorgie"
+        },
+        {
+          "year": 2020,
+          "text": "Deuxième guerre du Haut-Karabakh"
+        },
+        {
+          "year": 2023,
+          "text": "L'Azerbaïdjan reprend le Haut-Karabakh, exode des Arméniens"
+        }
+      ]
+    }
+  ]
+}

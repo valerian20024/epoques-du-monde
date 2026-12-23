@@ -1,0 +1,135 @@
+{
+  "id": "colombia-venezuela",
+  "name": "Colombie et Venezuela",
+  "color": "#2e7d4f",
+  "before": "À San Jacinto, sur la côte colombienne, une poterie de 5000 à 4000 av. J.-C. compte parmi les plus anciennes d'Amérique.",
+  "eras": [
+    {
+      "id": "colombia-venezuela-villages",
+      "name": "Premiers villages",
+      "start": -3000,
+      "end": -200,
+      "approximate": true,
+      "text": "Pêcheurs du littoral, cultivateurs de manioc de l'Orénoque et de maïs dans les montagnes.",
+      "dates": []
+    },
+    {
+      "id": "colombia-venezuela-sanagustin",
+      "name": "San Agustín et Tierradentro",
+      "start": -200,
+      "end": 900,
+      "approximate": true,
+      "text": "Dans le haut Magdalena, centaines de statues de pierre et tombes souterraines peintes.",
+      "dates": []
+    },
+    {
+      "id": "colombia-venezuela-goldsmiths",
+      "name": "Orfèvres quimbayas et zenús",
+      "start": 1,
+      "end": 1550,
+      "approximate": true,
+      "text": "Maîtres de la fonte à la cire perdue. Les Zenús creusent aussi un immense réseau de canaux.",
+      "dates": []
+    },
+    {
+      "id": "colombia-venezuela-muiscas",
+      "name": "Muiscas et Taironas",
+      "start": 1000,
+      "end": 1550,
+      "approximate": true,
+      "text": "Chefferies des hauts plateaux, d'où vient la légende de l'Eldorado, et villes de pierre de la Sierra Nevada.",
+      "dates": [
+        {
+          "year": 1200,
+          "text": "Apogée de la Ciudad Perdida des Taironas (vers)",
+          "label": "Ciudad Perdida"
+        }
+      ]
+    },
+    {
+      "id": "colombia-venezuela-new-granada",
+      "name": "Nouvelle-Grenade et Venezuela",
+      "start": 1499,
+      "end": 1819,
+      "foreignRule": true,
+      "text": "Carthagène devient un grand port de l'or et de la traite. Des esclaves en fuite fondent des villages libres.",
+      "dates": [
+        {
+          "year": 1538,
+          "text": "Fondation de Bogotá",
+          "label": "Bogotá"
+        },
+        {
+          "year": 1717,
+          "text": "Vice-royauté de Nouvelle-Grenade"
+        },
+        {
+          "year": 1781,
+          "text": "Révolte des Comuneros"
+        }
+      ]
+    },
+    {
+      "id": "colombia-venezuela-gran-colombia",
+      "name": "Grande Colombie",
+      "start": 1819,
+      "end": 1831,
+      "text": "Rêve d'union de Bolívar : Colombie, Venezuela, Équateur et Panama dans un même État.",
+      "dates": [
+        {
+          "year": 1819,
+          "text": "Victoire de Boyacá",
+          "label": "Bolívar"
+        },
+        {
+          "year": 1830,
+          "text": "Mort de Bolívar"
+        }
+      ]
+    },
+    {
+      "id": "colombia-venezuela-colombia",
+      "name": "Colombie",
+      "start": 1831,
+      "end": null,
+      "text": "Guerres entre libéraux et conservateurs, puis long conflit entre État, guérillas et paramilitaires.",
+      "dates": [
+        {
+          "year": 1903,
+          "text": "Séparation du Panama, appuyée par Washington"
+        },
+        {
+          "year": 1948,
+          "text": "Assassinat de Gaitán, début de la Violencia"
+        },
+        {
+          "year": 2016,
+          "text": "Accord de paix avec les FARC",
+          "label": "Accord de paix"
+        }
+      ]
+    },
+    {
+      "id": "colombia-venezuela-venezuela",
+      "name": "Venezuela",
+      "start": 1830,
+      "end": null,
+      "text": "Le pétrole transforme le pays au XXe siècle. Son effondrement économique pousse ensuite des millions d'habitants au départ.",
+      "dates": [
+        {
+          "year": 1922,
+          "text": "Jaillissement du puits Barroso, essor pétrolier"
+        },
+        {
+          "year": 1999,
+          "text": "Hugo Chávez président",
+          "label": "Chávez"
+        },
+        {
+          "year": 2026,
+          "text": "Nicolás Maduro capturé lors d'une opération militaire américaine"
+        }
+      ]
+    }
+  ]
+}

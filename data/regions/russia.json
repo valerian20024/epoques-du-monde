@@ -1,0 +1,228 @@
+{
+  "id": "russia",
+  "name": "Russie",
+  "color": "#3f5fb0",
+  "before": "Chasseurs de mammouths, puis pêcheurs et potiers : la Sibérie et la plaine russe sont habitées depuis plus de 30 000 ans.",
+  "eras": [
+    {
+      "id": "russia-steppe-peoples",
+      "name": "Peuples de la steppe et de la forêt",
+      "start": -3000,
+      "end": -800,
+      "approximate": true,
+      "text": "Pasteurs yamnaya, dont les migrations touchent l'Europe et l'Asie, puis premiers chars à roues à rayons dans l'Oural.",
+      "dates": [
+        {
+          "year": -2000,
+          "text": "Chars de la culture de Sintashta (vers)",
+          "label": "Chars"
+        }
+      ]
+    },
+    {
+      "id": "russia-scythians",
+      "name": "Scythes",
+      "start": -800,
+      "end": -200,
+      "approximate": true,
+      "text": "Cavaliers nomades de la mer Noire à l'Altaï, célèbres pour leur orfèvrerie et leurs tombes gelées.",
+      "dates": [
+        {
+          "year": -513,
+          "text": "Échec du Perse Darius contre les Scythes (vers)"
+        }
+      ]
+    },
+    {
+      "id": "russia-sarmatians",
+      "name": "Sarmates, Huns, Avars",
+      "start": -200,
+      "end": 650,
+      "approximate": true,
+      "text": "La steppe reste une grande route de peuples. Les Slaves s'étendent dans la zone forestière.",
+      "dates": [
+        {
+          "year": 375,
+          "text": "Les Huns franchissent le Don (vers)"
+        }
+      ]
+    },
+    {
+      "id": "russia-khazars",
+      "name": "Khazars et Bulgares de la Volga",
+      "start": 650,
+      "end": 969,
+      "approximate": true,
+      "text": "Carrefour commercial entre Byzance, le califat et le Nord. L'élite khazare adopte le judaïsme.",
+      "dates": [
+        {
+          "year": 922,
+          "text": "Voyage d'Ibn Fadlan sur la Volga"
+        }
+      ]
+    },
+    {
+      "id": "russia-kyivan-rus",
+      "name": "Rus' de Kiev",
+      "start": 862,
+      "end": 1240,
+      "text": "Principautés slaves et varègues, chrétiennes de rite byzantin.",
+      "debated": "Cet héritage est commun à l'Ukraine, à la Biélorussie et à la Russie, et chacune en fait un récit différent.",
+      "dates": [
+        {
+          "year": 862,
+          "text": "Arrivée de Riourik (récit traditionnel)"
+        },
+        {
+          "year": 988,
+          "text": "Baptême de Vladimir",
+          "label": "Baptême"
+        },
+        {
+          "year": 1240,
+          "text": "Les Mongols prennent Kiev"
+        }
+      ]
+    },
+    {
+      "id": "russia-novgorod",
+      "name": "République de Novgorod",
+      "start": 1136,
+      "end": 1478,
+      "text": "Cité marchande gouvernée par une assemblée, liée à la Hanse, qui échappe au saccage mongol.",
+      "dates": [
+        {
+          "year": 1242,
+          "text": "Alexandre Nevski vainqueur sur le lac Peïpous"
+        },
+        {
+          "year": 1478,
+          "text": "Moscou annexe Novgorod"
+        }
+      ]
+    },
+    {
+      "id": "russia-golden-horde",
+      "name": "Sous la Horde d'Or",
+      "start": 1240,
+      "end": 1480,
+      "foreignRule": true,
+      "text": "Les princes russes paient tribut aux khans mongols. Moscou grandit en collectant cet impôt.",
+      "dates": [
+        {
+          "year": 1380,
+          "text": "Victoire de Koulikovo"
+        },
+        {
+          "year": 1480,
+          "text": "Fin du tribut, face-à-face de l'Ougra",
+          "label": "Fin du tribut"
+        }
+      ]
+    },
+    {
+      "id": "russia-muscovy",
+      "name": "Moscovie et tsarat",
+      "start": 1480,
+      "end": 1721,
+      "text": "État centralisé, servage renforcé, expansion jusqu'au Pacifique au détriment des peuples de Sibérie.",
+      "dates": [
+        {
+          "year": 1547,
+          "text": "Ivan IV premier tsar",
+          "label": "Ivan IV"
+        },
+        {
+          "year": 1582,
+          "text": "Iermak attaque le khanat de Sibir"
+        },
+        {
+          "year": 1613,
+          "text": "Avènement des Romanov"
+        },
+        {
+          "year": 1639,
+          "text": "Des cosaques atteignent le Pacifique"
+        },
+        {
+          "year": 1703,
+          "text": "Fondation de Saint-Pétersbourg"
+        }
+      ]
+    },
+    {
+      "id": "russia-empire",
+      "name": "Empire russe",
+      "start": 1721,
+      "end": 1917,
+      "text": "De Pierre le Grand à Nicolas II : grande puissance, littérature immense, société bloquée.",
+      "dates": [
+        {
+          "year": 1812,
+          "text": "Échec de Napoléon"
+        },
+        {
+          "year": 1861,
+          "text": "Abolition du servage",
+          "label": "Fin du servage"
+        },
+        {
+          "year": 1905,
+          "text": "Première révolution"
+        }
+      ]
+    },
+    {
+      "id": "russia-ussr",
+      "name": "Révolution et URSS",
+      "start": 1917,
+      "end": 1991,
+      "text": "Premier État communiste : industrialisation forcée, terreur, victoire de 1945, puissance nucléaire et spatiale.",
+      "dates": [
+        {
+          "year": 1917,
+          "text": "Révolutions de février et d'octobre",
+          "label": "1917"
+        },
+        {
+          "year": 1932,
+          "text": "Famines soviétiques, dont l'Holodomor en Ukraine"
+        },
+        {
+          "year": 1941,
+          "text": "Invasion allemande"
+        },
+        {
+          "year": 1957,
+          "text": "Spoutnik, premier satellite"
+        },
+        {
+          "year": 1986,
+          "text": "Catastrophe de Tchernobyl"
+        }
+      ]
+    },
+    {
+      "id": "russia-contemporary",
+      "name": "Fédération de Russie",
+      "start": 1991,
+      "end": null,
+      "text": "Transition brutale, puis pouvoir concentré autour de Vladimir Poutine.",
+      "dates": [
+        {
+          "year": 1991,
+          "text": "Dissolution de l'URSS",
+          "label": "Fin de l'URSS"
+        },
+        {
+          "year": 2014,
+          "text": "Annexion de la Crimée"
+        },
+        {
+          "year": 2022,
+          "text": "Invasion à grande échelle de l'Ukraine"
+        }
+      ]
+    }
+  ]
+}

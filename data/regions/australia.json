@@ -1,0 +1,148 @@
+{
+  "id": "australia",
+  "name": "Australie",
+  "color": "#b4532a",
+  "before": "Présence humaine depuis au moins 50 000 ans, peut-être 65 000 selon les fouilles de l'abri de Madjedbebe : les plus anciennes cultures continues du monde.",
+  "eras": [
+    {
+      "id": "australia-aboriginal-nations",
+      "name": "Nations aborigènes",
+      "start": -3000,
+      "end": 1788,
+      "approximate": true,
+      "text": "Plusieurs centaines de nations, environ 250 langues, un savoir transmis par le récit, l'art et les pistes chantées. Les paysages sont entretenus par le feu et, à Budj Bim, des canaux de pierre servent à élever l'anguille.",
+      "debated": "Une seule longue barre ne veut pas dire que rien ne change : l'histoire de ce continent se lit surtout par l'archéologie et la tradition orale, moins découpées en dates.",
+      "dates": [
+        {
+          "year": 1606,
+          "text": "Le navire néerlandais Duyfken aborde le cap York : premier débarquement européen attesté"
+        },
+        {
+          "year": 1770,
+          "text": "James Cook revendique la côte est pour la Grande-Bretagne",
+          "label": "Cook"
+        }
+      ]
+    },
+    {
+      "id": "australia-new-tools",
+      "name": "Nouveaux outils et dingo",
+      "start": -1500,
+      "end": 500,
+      "approximate": true,
+      "text": "Les petits outils taillés se répandent, le dingo arrive par la mer d'Asie du Sud-Est et les réseaux d'échange s'étendent sur des centaines de kilomètres.",
+      "dates": [
+        {
+          "year": -1500,
+          "text": "Le dingo est présent sur le continent (vers)",
+          "label": "Dingo"
+        }
+      ]
+    },
+    {
+      "id": "australia-makassar",
+      "name": "Échanges avec Makassar",
+      "start": 1700,
+      "end": 1907,
+      "approximate": true,
+      "text": "Chaque année, des pêcheurs venus de Sulawesi récoltent l'holothurie sur la côte nord, pour le marché chinois. Mots, pirogues et métal circulent avec les Yolngu, bien avant la colonie britannique.",
+      "debated": "Le début est discuté : vers 1720-1750 d'après les textes, dès les années 1630-1640 d'après certaines datations au carbone 14.",
+      "dates": [
+        {
+          "year": 1803,
+          "text": "L'explorateur Flinders rencontre la flotte makassar de Pobasso"
+        },
+        {
+          "year": 1907,
+          "text": "Dernier voyage, après le refus des licences par l'Australie-Méridionale"
+        }
+      ]
+    },
+    {
+      "id": "australia-colonies",
+      "name": "Colonies britanniques",
+      "start": 1788,
+      "end": 1901,
+      "foreignRule": true,
+      "text": "Colonie pénitentiaire, puis colonies de peuplement fondées sur l'élevage et l'or. Les terres sont prises sans traité, comme si elles n'appartenaient à personne.",
+      "dates": [
+        {
+          "year": 1788,
+          "text": "La Première Flotte débarque à Sydney",
+          "label": "Première Flotte"
+        },
+        {
+          "year": 1851,
+          "text": "Ruée vers l'or"
+        }
+      ]
+    },
+    {
+      "id": "australia-frontier-wars",
+      "name": "Guerres de frontière",
+      "start": 1788,
+      "end": 1934,
+      "approximate": true,
+      "text": "Résistances aborigènes, massacres et épidémies accompagnent l'avancée des colons. La population autochtone s'effondre.",
+      "dates": [
+        {
+          "year": 1838,
+          "text": "Massacre de Myall Creek, l'un des rares à être jugé"
+        },
+        {
+          "year": 1928,
+          "text": "Massacre de Coniston"
+        }
+      ]
+    },
+    {
+      "id": "australia-federation",
+      "name": "Fédération et « Australie blanche »",
+      "start": 1901,
+      "end": 1967,
+      "text": "Les six colonies s'unissent. L'immigration non européenne est restreinte et des enfants aborigènes sont enlevés à leurs familles, les « générations volées ».",
+      "dates": [
+        {
+          "year": 1901,
+          "text": "Naissance du Commonwealth d'Australie",
+          "label": "Fédération"
+        },
+        {
+          "year": 1915,
+          "text": "Débarquement de Gallipoli"
+        }
+      ]
+    },
+    {
+      "id": "australia-contemporary",
+      "name": "Reconnaissance et société plurielle",
+      "start": 1967,
+      "end": null,
+      "text": "Les droits autochtones avancent par référendum, par les tribunaux et par la loi, tandis que l'immigration s'ouvre à l'Asie.",
+      "dates": [
+        {
+          "year": 1967,
+          "text": "Référendum : les Aborigènes comptés dans le recensement",
+          "label": "Référendum"
+        },
+        {
+          "year": 1973,
+          "text": "Fin de la politique de l'« Australie blanche »"
+        },
+        {
+          "year": 1992,
+          "text": "Arrêt Mabo : la terre n'était pas vacante",
+          "label": "Mabo"
+        },
+        {
+          "year": 2008,
+          "text": "Excuses officielles aux générations volées"
+        },
+        {
+          "year": 2023,
+          "text": "Le référendum sur une Voix autochtone au Parlement est rejeté"
+        }
+      ]
+    }
+  ]
+}

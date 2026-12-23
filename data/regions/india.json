@@ -1,0 +1,257 @@
+{
+  "id": "india",
+  "name": "Inde",
+  "color": "#c2650c",
+  "before": "À Mehrgarh, dans l'actuel Pakistan, on cultive et on élève depuis environ 7000 av. J.-C. La ligne couvre tout le sous-continent.",
+  "eras": [
+    {
+      "id": "india-indus",
+      "name": "Civilisation de l'Indus",
+      "start": -3000,
+      "end": -1500,
+      "approximate": true,
+      "text": "Harappa et Mohenjo-daro : villes en damier, égouts, poids normalisés et une écriture toujours non déchiffrée.",
+      "dates": [
+        {
+          "year": -2600,
+          "text": "Début de la phase urbaine (vers)",
+          "label": "Mohenjo-daro"
+        },
+        {
+          "year": -1900,
+          "text": "Les grandes villes se vident (vers)"
+        }
+      ]
+    },
+    {
+      "id": "india-vedic",
+      "name": "Époque védique",
+      "start": -1500,
+      "end": -600,
+      "approximate": true,
+      "text": "Composition orale des Veda en sanskrit ; formation des castes et des royaumes de la plaine du Gange.",
+      "dates": [
+        {
+          "year": -1200,
+          "text": "Le Rig-Veda prend forme (vers)",
+          "label": "Veda"
+        }
+      ]
+    },
+    {
+      "id": "india-kingdoms",
+      "name": "Royaumes du Gange",
+      "start": -600,
+      "end": -321,
+      "approximate": true,
+      "text": "Seize grands États, des villes et des penseurs errants : le Bouddha et Mahavira.",
+      "dates": [
+        {
+          "year": -450,
+          "text": "Enseignement du Bouddha (Ve siècle, dates discutées)",
+          "label": "Bouddha"
+        },
+        {
+          "year": -326,
+          "text": "Alexandre atteint l'Indus et repart"
+        }
+      ]
+    },
+    {
+      "id": "india-maurya",
+      "name": "Maurya",
+      "start": -321,
+      "end": -185,
+      "text": "Premier empire à couvrir presque tout le sous-continent. Ashoka renonce à la conquête et soutient le bouddhisme.",
+      "dates": [
+        {
+          "year": -261,
+          "text": "Guerre du Kalinga, conversion d'Ashoka (vers)",
+          "label": "Ashoka"
+        }
+      ]
+    },
+    {
+      "id": "india-kushans",
+      "name": "Kouchans, Satavahana, Sangam",
+      "start": -185,
+      "end": 320,
+      "approximate": true,
+      "text": "Royaumes prospères reliés à Rome et à la Chine. Art du Gandhara au nord, poésie tamoule au sud.",
+      "dates": [
+        {
+          "year": 78,
+          "text": "Début de l'ère Shaka"
+        }
+      ]
+    },
+    {
+      "id": "india-gupta",
+      "name": "Gupta",
+      "start": 320,
+      "end": 550,
+      "approximate": true,
+      "text": "Âge classique du nord : sanskrit, mathématiques, sculpture.",
+      "dates": [
+        {
+          "year": 499,
+          "text": "Aryabhata écrit son traité d'astronomie",
+          "label": "Aryabhata"
+        }
+      ]
+    },
+    {
+      "id": "india-chola",
+      "name": "Royaumes régionaux et Chola",
+      "start": 550,
+      "end": 1279,
+      "text": "Pallava, Pala, Rashtrakuta, puis les Chola, puissance navale du sud qui construit Tanjore.",
+      "dates": [
+        {
+          "year": 628,
+          "text": "Brahmagupta donne des règles de calcul avec le zéro",
+          "label": "Zéro"
+        },
+        {
+          "year": 1010,
+          "text": "Achèvement du grand temple de Tanjore"
+        },
+        {
+          "year": 1025,
+          "text": "Raid naval des Chola contre Srivijaya"
+        }
+      ]
+    },
+    {
+      "id": "india-delhi",
+      "name": "Sultanat de Delhi",
+      "start": 1206,
+      "end": 1526,
+      "text": "Dynasties turques et afghanes au nord. Une culture indo-persane se forme.",
+      "dates": [
+        {
+          "year": 1206,
+          "text": "Fondation du sultanat",
+          "label": "Delhi"
+        },
+        {
+          "year": 1398,
+          "text": "Tamerlan met Delhi à sac"
+        }
+      ]
+    },
+    {
+      "id": "india-vijayanagara",
+      "name": "Vijayanagara",
+      "start": 1336,
+      "end": 1646,
+      "text": "Grand empire hindou du sud, dont la capitale émerveille les voyageurs.",
+      "dates": [
+        {
+          "year": 1498,
+          "text": "Vasco de Gama atteint Calicut, sur la côte voisine"
+        },
+        {
+          "year": 1565,
+          "text": "Défaite de Talikota et sac de la capitale"
+        }
+      ]
+    },
+    {
+      "id": "india-mughals",
+      "name": "Moghols",
+      "start": 1526,
+      "end": 1857,
+      "text": "Empire riche et peuplé, d'Akbar le tolérant au Taj Mahal. Affaibli après 1707, il ne survit plus que de nom.",
+      "dates": [
+        {
+          "year": 1526,
+          "text": "Babur vainqueur à Panipat",
+          "label": "Moghols"
+        },
+        {
+          "year": 1556,
+          "text": "Début du règne d'Akbar"
+        },
+        {
+          "year": 1632,
+          "text": "Début du chantier du Taj Mahal"
+        },
+        {
+          "year": 1707,
+          "text": "Mort d'Aurangzeb"
+        }
+      ]
+    },
+    {
+      "id": "india-marathas",
+      "name": "Marathes",
+      "start": 1674,
+      "end": 1818,
+      "text": "Née autour de Shivaji, une confédération qui domine une grande partie du XVIIIe siècle indien.",
+      "dates": [
+        {
+          "year": 1674,
+          "text": "Couronnement de Shivaji"
+        },
+        {
+          "year": 1761,
+          "text": "Défaite de Panipat face aux Afghans"
+        }
+      ]
+    },
+    {
+      "id": "india-british-rule",
+      "name": "Domination britannique",
+      "start": 1757,
+      "end": 1947,
+      "foreignRule": true,
+      "text": "Une compagnie marchande, puis la Couronne à partir de 1858. Économie réorientée, famines, mouvement national.",
+      "dates": [
+        {
+          "year": 1757,
+          "text": "Bataille de Plassey",
+          "label": "Plassey"
+        },
+        {
+          "year": 1857,
+          "text": "Grande révolte"
+        },
+        {
+          "year": 1930,
+          "text": "Marche du sel de Gandhi"
+        },
+        {
+          "year": 1943,
+          "text": "Famine du Bengale"
+        }
+      ]
+    },
+    {
+      "id": "india-contemporary",
+      "name": "Inde, Pakistan, Bangladesh",
+      "start": 1947,
+      "end": null,
+      "text": "Indépendance et partition, avec des millions de déplacés. L'Inde devient la plus grande démocratie par la population.",
+      "dates": [
+        {
+          "year": 1947,
+          "text": "Indépendance et partition",
+          "label": "Partition"
+        },
+        {
+          "year": 1950,
+          "text": "Constitution de l'Inde"
+        },
+        {
+          "year": 1971,
+          "text": "Naissance du Bangladesh"
+        },
+        {
+          "year": 1991,
+          "text": "Réformes économiques"
+        }
+      ]
+    }
+  ]
+}

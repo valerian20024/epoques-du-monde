@@ -1,0 +1,188 @@
+{
+  "id": "east-africa",
+  "name": "Afrique orientale",
+  "color": "#2f6db5",
+  "before": "Près du lac Turkana, les plus anciens outils de pierre connus ont environ 3,3 millions d'années. La ligne réunit la côte swahilie et les Grands Lacs.",
+  "eras": [
+    {
+      "id": "east-africa-pastoralists",
+      "name": "Premiers éleveurs",
+      "start": -3000,
+      "end": -500,
+      "approximate": true,
+      "text": "Des pasteurs venus du nord s'installent près du lac Turkana et y dressent des cimetières à piliers de pierre.",
+      "dates": [
+        {
+          "year": -3000,
+          "text": "Cimetières à piliers du lac Turkana (vers)"
+        }
+      ]
+    },
+    {
+      "id": "east-africa-urewe",
+      "name": "Urewe et premiers forgerons",
+      "start": -500,
+      "end": 800,
+      "approximate": true,
+      "text": "Autour du lac Victoria, agriculture, fer et céramique fine accompagnent les langues bantoues.",
+      "dates": [
+        {
+          "year": 60,
+          "text": "Un guide grec décrit le port de Rhapta (vers)",
+          "label": "Rhapta"
+        }
+      ]
+    },
+    {
+      "id": "east-africa-swahili",
+      "name": "Cités swahilies",
+      "start": 600,
+      "end": 1505,
+      "approximate": true,
+      "text": "Mombasa, Kilwa, Zanzibar ou les Comores : villes africaines et musulmanes, qui échangent or et ivoire contre tissus et porcelaines.",
+      "dates": [
+        {
+          "year": 1331,
+          "text": "Ibn Battuta visite Kilwa",
+          "label": "Kilwa"
+        },
+        {
+          "year": 1415,
+          "text": "Malindi envoie une girafe à l'empereur de Chine"
+        },
+        {
+          "year": 1498,
+          "text": "Passage de Vasco de Gama"
+        }
+      ]
+    },
+    {
+      "id": "east-africa-kitara",
+      "name": "Ntusi et Bigo",
+      "start": 1000,
+      "end": 1500,
+      "approximate": true,
+      "text": "En Ouganda, de grands villages d'éleveurs et des kilomètres de fossés annoncent les royaumes des Grands Lacs.",
+      "debated": "La tradition y voit l'empire du Kitara et ses rois-dieux, les Chwezi. Les archéologues ne confirment pas ce lien.",
+      "dates": []
+    },
+    {
+      "id": "east-africa-great-lakes",
+      "name": "Bunyoro, Buganda, Rwanda, Burundi",
+      "start": 1500,
+      "end": 1900,
+      "approximate": true,
+      "text": "Royaumes densément peuplés, à l'administration et aux armées très organisées.",
+      "debated": "Les dates anciennes sont tirées de listes orales de rois et restent des estimations.",
+      "dates": [
+        {
+          "year": 1700,
+          "text": "Le Rwanda et le Burundi se font face (vers)"
+        },
+        {
+          "year": 1800,
+          "text": "Le Buganda dépasse le Bunyoro (vers)",
+          "label": "Buganda"
+        },
+        {
+          "year": 1862,
+          "text": "L'explorateur Speke reçu à la cour du Buganda"
+        }
+      ]
+    },
+    {
+      "id": "east-africa-portuguese",
+      "name": "Portugais sur la côte",
+      "start": 1505,
+      "end": 1698,
+      "foreignRule": true,
+      "text": "Le Portugal pille puis contrôle les ports swahilis, sans pénétrer l'intérieur.",
+      "dates": [
+        {
+          "year": 1505,
+          "text": "Sac de Kilwa et de Mombasa"
+        },
+        {
+          "year": 1593,
+          "text": "Construction de Fort Jesus à Mombasa"
+        }
+      ]
+    },
+    {
+      "id": "east-africa-oman",
+      "name": "Oman et Zanzibar",
+      "start": 1698,
+      "end": 1890,
+      "foreignRule": true,
+      "text": "Les Omanais chassent les Portugais. Zanzibar devient capitale : clous de girofle, ivoire et traite d'esclaves vers l'intérieur.",
+      "dates": [
+        {
+          "year": 1698,
+          "text": "Prise de Fort Jesus"
+        },
+        {
+          "year": 1840,
+          "text": "Le sultan d'Oman s'installe à Zanzibar (vers)",
+          "label": "Zanzibar"
+        },
+        {
+          "year": 1873,
+          "text": "Fermeture du marché aux esclaves"
+        }
+      ]
+    },
+    {
+      "id": "east-africa-colonial",
+      "name": "Colonisation",
+      "start": 1885,
+      "end": 1963,
+      "foreignRule": true,
+      "text": "Partage entre Allemands et Britanniques. Après 1916, la Belgique administre le Rwanda et le Burundi.",
+      "dates": [
+        {
+          "year": 1905,
+          "text": "Révolte des Maji-Maji, écrasée par la famine"
+        },
+        {
+          "year": 1916,
+          "text": "Troupes belges au Rwanda et au Burundi"
+        },
+        {
+          "year": 1952,
+          "text": "Révolte des Mau-Mau au Kenya",
+          "label": "Mau-Mau"
+        }
+      ]
+    },
+    {
+      "id": "east-africa-contemporary",
+      "name": "États indépendants",
+      "start": 1961,
+      "end": null,
+      "text": "Socialisme de Nyerere en Tanzanie, dictature d'Idi Amin en Ouganda, génocide au Rwanda, puis intégration régionale.",
+      "dates": [
+        {
+          "year": 1961,
+          "text": "Indépendance du Tanganyika"
+        },
+        {
+          "year": 1963,
+          "text": "Indépendance du Kenya"
+        },
+        {
+          "year": 1964,
+          "text": "Révolution de Zanzibar, naissance de la Tanzanie"
+        },
+        {
+          "year": 1971,
+          "text": "Idi Amin prend le pouvoir en Ouganda"
+        },
+        {
+          "year": 1994,
+          "text": "Génocide des Tutsi au Rwanda",
+          "label": "Rwanda"
+        }
+      ]
+    }
+  ]
+}

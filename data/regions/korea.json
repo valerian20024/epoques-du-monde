@@ -1,0 +1,208 @@
+{
+  "id": "korea",
+  "name": "Corée",
+  "color": "#1d8348",
+  "before": "Une poterie très ancienne apparaît sur l'île de Jeju il y a environ 10 000 ans. La ligne couvre toute la péninsule et, au nord, une partie de la Mandchourie.",
+  "eras": [
+    {
+      "id": "korea-dolmens",
+      "name": "Villages et dolmens",
+      "start": -3000,
+      "end": -400,
+      "approximate": true,
+      "text": "Pêcheurs et potiers, puis riziculteurs du bronze. Une grande part des dolmens du monde se trouve ici.",
+      "dates": [
+        {
+          "year": -1000,
+          "text": "Époque des grands dolmens (Ier millénaire av. J.-C.)",
+          "label": "Dolmens"
+        }
+      ]
+    },
+    {
+      "id": "korea-gojoseon",
+      "name": "Gojoseon",
+      "start": -400,
+      "end": -108,
+      "approximate": true,
+      "text": "Premier royaume coréen nommé par les textes, au nord-ouest de la péninsule.",
+      "debated": "La tradition le fait fonder par Tangun en 2333 av. J.-C. Les textes et l'archéologie ne permettent pas de remonter aussi loin.",
+      "dates": [
+        {
+          "year": -194,
+          "text": "Wiman prend le pouvoir"
+        },
+        {
+          "year": -108,
+          "text": "Conquête par les Han"
+        }
+      ]
+    },
+    {
+      "id": "korea-commanderies",
+      "name": "Commanderies chinoises",
+      "start": -108,
+      "end": 313,
+      "foreignRule": true,
+      "text": "Les Han administrent le nord-ouest depuis Lelang, près de l'actuelle Pyongyang.",
+      "dates": [
+        {
+          "year": 313,
+          "text": "Goguryeo prend Lelang"
+        }
+      ]
+    },
+    {
+      "id": "korea-three-kingdoms",
+      "name": "Trois Royaumes",
+      "start": -57,
+      "end": 668,
+      "approximate": true,
+      "text": "Goguryeo au nord, Baekje et Silla au sud, avec les cités de Gaya. Le bouddhisme passe d'ici au Japon.",
+      "debated": "Les dates de fondation (57, 37 et 18 av. J.-C.) viennent d'une chronique du XIIe siècle. Les royaumes ne se consolident que plus tard.",
+      "dates": [
+        {
+          "year": 372,
+          "text": "Goguryeo adopte le bouddhisme"
+        },
+        {
+          "year": 414,
+          "text": "Stèle du roi Gwanggaeto",
+          "label": "Gwanggaeto"
+        },
+        {
+          "year": 660,
+          "text": "Chute de Baekje"
+        }
+      ]
+    },
+    {
+      "id": "korea-silla",
+      "name": "Silla unifié et Balhae",
+      "start": 668,
+      "end": 935,
+      "text": "Silla tient le sud et le centre, Balhae le nord et la Mandchourie. Gyeongju est une grande capitale bouddhique.",
+      "dates": [
+        {
+          "year": 676,
+          "text": "Silla repousse les Tang"
+        },
+        {
+          "year": 698,
+          "text": "Fondation de Balhae",
+          "label": "Balhae"
+        },
+        {
+          "year": 751,
+          "text": "Début du temple de Bulguksa"
+        },
+        {
+          "year": 926,
+          "text": "Les Khitans détruisent Balhae"
+        }
+      ]
+    },
+    {
+      "id": "korea-goryeo",
+      "name": "Goryeo",
+      "start": 918,
+      "end": 1392,
+      "text": "Le royaume qui donne son nom à la Corée : céladons, bouddhisme et imprimerie à caractères métalliques.",
+      "dates": [
+        {
+          "year": 936,
+          "text": "Réunification de la péninsule"
+        },
+        {
+          "year": 1234,
+          "text": "Caractères mobiles en métal (vers)",
+          "label": "Imprimerie"
+        },
+        {
+          "year": 1251,
+          "text": "Achèvement du Tripitaka gravé sur bois"
+        },
+        {
+          "year": 1377,
+          "text": "Jikji, plus ancien livre conservé imprimé en caractères métalliques"
+        }
+      ]
+    },
+    {
+      "id": "korea-mongols",
+      "name": "Tutelle mongole",
+      "start": 1259,
+      "end": 1356,
+      "foreignRule": true,
+      "text": "Après trente ans d'invasions, les rois de Goryeo épousent des princesses mongoles et fournissent navires et tribut.",
+      "dates": []
+    },
+    {
+      "id": "korea-joseon",
+      "name": "Joseon",
+      "start": 1392,
+      "end": 1910,
+      "text": "Cinq siècles d'une même dynastie confucéenne, devenue empire de Corée en 1897.",
+      "dates": [
+        {
+          "year": 1446,
+          "text": "Proclamation de l'alphabet hangeul",
+          "label": "Hangeul"
+        },
+        {
+          "year": 1592,
+          "text": "Invasions japonaises, victoires navales de Yi Sun-sin"
+        },
+        {
+          "year": 1636,
+          "text": "Soumission aux Mandchous"
+        },
+        {
+          "year": 1876,
+          "text": "Traité inégal avec le Japon"
+        }
+      ]
+    },
+    {
+      "id": "korea-japanese-rule",
+      "name": "Domination japonaise",
+      "start": 1910,
+      "end": 1945,
+      "foreignRule": true,
+      "text": "Colonisation, travail forcé, langue et noms coréens réprimés.",
+      "dates": [
+        {
+          "year": 1919,
+          "text": "Mouvement d'indépendance du 1er mars",
+          "label": "1er mars"
+        }
+      ]
+    },
+    {
+      "id": "korea-contemporary",
+      "name": "Deux Corées",
+      "start": 1945,
+      "end": null,
+      "text": "Partage, guerre, puis deux voies opposées : dictature dynastique au nord, industrialisation et démocratie au sud.",
+      "dates": [
+        {
+          "year": 1948,
+          "text": "Naissance des deux États"
+        },
+        {
+          "year": 1950,
+          "text": "Guerre de Corée, jusqu'en 1953",
+          "label": "Guerre"
+        },
+        {
+          "year": 1987,
+          "text": "Démocratisation du Sud"
+        },
+        {
+          "year": 2024,
+          "text": "Loi martiale éphémère à Séoul"
+        }
+      ]
+    }
+  ]
+}

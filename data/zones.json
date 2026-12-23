@@ -1,0 +1,82 @@
+[
+  {
+    "id": "oceania",
+    "name": "Océanie",
+    "regions": [
+      "pacific",
+      "australia"
+    ]
+  },
+  {
+    "id": "east-asia",
+    "name": "Asie de l'Est",
+    "regions": [
+      "japan",
+      "korea",
+      "china"
+    ]
+  },
+  {
+    "id": "southeast-asia",
+    "name": "Asie du Sud-Est",
+    "regions": [
+      "maritime-southeast-asia",
+      "vietnam",
+      "cambodia",
+      "siam",
+      "burma"
+    ]
+  },
+  {
+    "id": "south-and-west-asia",
+    "name": "Asie du Sud et de l'Ouest",
+    "regions": [
+      "india",
+      "central-asia",
+      "caucasus",
+      "middle-east"
+    ]
+  },
+  {
+    "id": "europe-and-russia",
+    "name": "Europe et Russie",
+    "regions": [
+      "russia",
+      "europe"
+    ]
+  },
+  {
+    "id": "africa",
+    "name": "Afrique",
+    "regions": [
+      "maghreb",
+      "west-africa",
+      "nubia",
+      "horn-of-africa",
+      "east-africa",
+      "madagascar",
+      "central-africa",
+      "southern-africa"
+    ]
+  },
+  {
+    "id": "north-america-and-caribbean",
+    "name": "Amérique du Nord et Caraïbes",
+    "regions": [
+      "arctic",
+      "north-america",
+      "mesoamerica",
+      "caribbean"
+    ]
+  },
+  {
+    "id": "south-america",
+    "name": "Amérique du Sud",
+    "regions": [
+      "andes",
+      "colombia-venezuela",
+      "brazil",
+      "southern-cone"
+    ]
+  }
+]

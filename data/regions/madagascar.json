@@ -1,0 +1,146 @@
+{
+  "id": "madagascar",
+  "name": "Madagascar",
+  "color": "#7a3fa0",
+  "before": "Longtemps sans humains, l'île abritait des lémuriens géants et des oiseaux-éléphants, disparus après l'arrivée des hommes.",
+  "eras": [
+    {
+      "id": "madagascar-first-visitors",
+      "name": "Premiers passages",
+      "start": -100,
+      "end": 600,
+      "approximate": true,
+      "text": "Des visiteurs laissent quelques traces, sans village durable attesté.",
+      "debated": "Les estimations de la première présence humaine s'étalent sur des milliers d'années. Une présence il y a 2 000 ans est défendue par certains et refusée par d'autres.",
+      "dates": []
+    },
+    {
+      "id": "madagascar-settlement",
+      "name": "Peuplement austronésien et africain",
+      "start": 600,
+      "end": 1500,
+      "approximate": true,
+      "text": "Des navigateurs venus d'Indonésie et des Bantous d'Afrique fondent une même société. La langue malgache est cousine de celles de Bornéo.",
+      "dates": [
+        {
+          "year": 700,
+          "text": "Villages attestés sur l'île (vers)",
+          "label": "Peuplement"
+        },
+        {
+          "year": 1100,
+          "text": "Essor du port de Mahilaka (vers)"
+        }
+      ]
+    },
+    {
+      "id": "madagascar-coastal-kingdoms",
+      "name": "Royaumes des côtes",
+      "start": 1500,
+      "end": 1820,
+      "approximate": true,
+      "text": "Antemoro lettrés en caractères arabes, puis Sakalava et Betsimisaraka, enrichis par le commerce, les armes et la traite.",
+      "dates": [
+        {
+          "year": 1500,
+          "text": "Premiers navigateurs portugais"
+        },
+        {
+          "year": 1643,
+          "text": "Les Français fondent Fort-Dauphin"
+        },
+        {
+          "year": 1712,
+          "text": "Ratsimilaho unit les Betsimisaraka (vers)",
+          "label": "Betsimisaraka"
+        }
+      ]
+    },
+    {
+      "id": "madagascar-imerina",
+      "name": "Imerina",
+      "start": 1540,
+      "end": 1810,
+      "approximate": true,
+      "text": "Royaume rizicole des hautes terres, longtemps divisé puis réunifié.",
+      "dates": [
+        {
+          "year": 1610,
+          "text": "Fondation d'Antananarivo (vers)"
+        },
+        {
+          "year": 1787,
+          "text": "Avènement d'Andrianampoinimerina (vers)",
+          "label": "Imerina"
+        }
+      ]
+    },
+    {
+      "id": "madagascar-kingdom",
+      "name": "Royaume de Madagascar",
+      "start": 1810,
+      "end": 1896,
+      "text": "Les Merina soumettent la plus grande partie de l'île, créent écoles, armée et industrie, et négocient avec Londres et Paris.",
+      "dates": [
+        {
+          "year": 1817,
+          "text": "Londres reconnaît Radama Ier roi de Madagascar"
+        },
+        {
+          "year": 1828,
+          "text": "Règne de Ranavalona Ire, hostile aux Européens",
+          "label": "Ranavalona"
+        },
+        {
+          "year": 1883,
+          "text": "Première guerre contre la France"
+        }
+      ]
+    },
+    {
+      "id": "madagascar-colonial",
+      "name": "Colonisation française",
+      "start": 1896,
+      "end": 1960,
+      "foreignRule": true,
+      "text": "Monarchie abolie, travail forcé et cultures d'exportation.",
+      "dates": [
+        {
+          "year": 1897,
+          "text": "Exil de la reine Ranavalona III"
+        },
+        {
+          "year": 1947,
+          "text": "Insurrection, réprimée dans le sang",
+          "label": "1947"
+        }
+      ]
+    },
+    {
+      "id": "madagascar-contemporary",
+      "name": "Madagascar indépendante",
+      "start": 1960,
+      "end": null,
+      "text": "Républiques successives, secouées par des crises politiques dans un pays resté pauvre.",
+      "dates": [
+        {
+          "year": 1960,
+          "text": "Indépendance",
+          "label": "Indépendance"
+        },
+        {
+          "year": 1972,
+          "text": "Un soulèvement étudiant renverse le régime"
+        },
+        {
+          "year": 2009,
+          "text": "Crise politique et prise de pouvoir"
+        },
+        {
+          "year": 2025,
+          "text": "Mouvement de la jeunesse, puis prise du pouvoir par des militaires"
+        }
+      ]
+    }
+  ]
+}

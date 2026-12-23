@@ -1,0 +1,159 @@
+{
+  "id": "arctic",
+  "name": "Arctique et Groenland",
+  "shortName": "Arctique",
+  "color": "#0f7f8c",
+  "before": "Le Grand Nord est l'une des dernières régions peuplées par les humains, depuis la Sibérie et l'Alaska, il y a environ 5 000 ans.",
+  "eras": [
+    {
+      "id": "arctic-paleo-inuit",
+      "name": "Premiers Paléo-Inuits",
+      "start": -2500,
+      "end": -800,
+      "approximate": true,
+      "text": "Petits groupes de chasseurs de rennes, de bœufs musqués et de phoques. Cultures d'Indépendance I et de Saqqaq au Groenland.",
+      "dates": [
+        {
+          "year": -2400,
+          "text": "Premiers habitants du Groenland (vers)",
+          "label": "Groenland"
+        }
+      ]
+    },
+    {
+      "id": "arctic-dorset",
+      "name": "Dorset",
+      "start": -800,
+      "end": 1300,
+      "approximate": true,
+      "text": "Chasseurs sur la glace de mer, sculpteurs d'ivoire minutieux, sans chiens de traîneau.",
+      "debated": "Le Groenland semble avoir été vide d'habitants pendant plusieurs siècles du premier millénaire.",
+      "dates": [
+        {
+          "year": 1300,
+          "text": "Disparition des derniers Dorset (vers)"
+        }
+      ]
+    },
+    {
+      "id": "arctic-bering",
+      "name": "Chasseurs de baleines de Béring",
+      "start": 200,
+      "end": 1000,
+      "approximate": true,
+      "text": "Des deux côtés du détroit, harpons perfectionnés, grands bateaux de peau et art de l'ivoire gravé.",
+      "dates": []
+    },
+    {
+      "id": "arctic-norse",
+      "name": "Vikings du Groenland",
+      "start": 985,
+      "end": 1450,
+      "approximate": true,
+      "text": "Des éleveurs venus d'Islande vivent au sud-ouest de l'île et exportent l'ivoire de morse vers l'Europe.",
+      "debated": "Climat, isolement, chute du commerce de l'ivoire : les causes de leur disparition restent débattues.",
+      "dates": [
+        {
+          "year": 985,
+          "text": "Erik le Rouge s'installe",
+          "label": "Erik le Rouge"
+        },
+        {
+          "year": 1021,
+          "text": "Des Vikings coupent du bois à Terre-Neuve"
+        },
+        {
+          "year": 1408,
+          "text": "Mariage de Hvalsey, dernière trace écrite"
+        }
+      ]
+    },
+    {
+      "id": "arctic-thule",
+      "name": "Thulé, ancêtres des Inuits",
+      "start": 1000,
+      "end": 1721,
+      "approximate": true,
+      "text": "Partis d'Alaska avec chiens, kayaks et chasse à la baleine, ils gagnent tout l'Arctique jusqu'au Groenland.",
+      "dates": [
+        {
+          "year": 1200,
+          "text": "Arrivée au Groenland (vers)",
+          "label": "Inuits"
+        },
+        {
+          "year": 1576,
+          "text": "Premier contact avec l'Anglais Frobisher"
+        }
+      ]
+    },
+    {
+      "id": "arctic-danish-rule",
+      "name": "Groenland danois",
+      "start": 1721,
+      "end": 1979,
+      "foreignRule": true,
+      "text": "Mission, comptoirs et monopole commercial, puis bases militaires américaines pendant la guerre froide.",
+      "dates": [
+        {
+          "year": 1721,
+          "text": "Arrivée du missionnaire Hans Egede",
+          "label": "Egede"
+        },
+        {
+          "year": 1953,
+          "text": "Fin du statut de colonie ; des Inughuits déplacés pour la base de Thulé"
+        }
+      ]
+    },
+    {
+      "id": "arctic-alaska",
+      "name": "Alaska et Grand Nord canadien",
+      "start": 1741,
+      "end": 1971,
+      "foreignRule": true,
+      "text": "Traite des fourrures russe, puis États-Unis et Canada : missions, pensionnats et sédentarisation forcée.",
+      "dates": [
+        {
+          "year": 1741,
+          "text": "Expédition de Béring en Alaska"
+        },
+        {
+          "year": 1867,
+          "text": "Les États-Unis achètent l'Alaska",
+          "label": "Alaska"
+        },
+        {
+          "year": 1953,
+          "text": "Le Canada déplace des familles inuites vers l'extrême nord"
+        }
+      ]
+    },
+    {
+      "id": "arctic-contemporary",
+      "name": "Autonomies",
+      "start": 1971,
+      "end": null,
+      "text": "Les peuples de l'Arctique obtiennent des droits fonciers et des gouvernements propres, dans une région qui se réchauffe vite et que les puissances convoitent.",
+      "dates": [
+        {
+          "year": 1979,
+          "text": "Autonomie du Groenland"
+        },
+        {
+          "year": 1999,
+          "text": "Création du Nunavut",
+          "label": "Nunavut"
+        },
+        {
+          "year": 2009,
+          "text": "Autonomie renforcée du Groenland"
+        },
+        {
+          "year": 2025,
+          "text": "Washington réclame le Groenland, qui refuse"
+        }
+      ]
+    }
+  ]
+}

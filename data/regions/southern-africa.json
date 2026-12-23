@@ -1,0 +1,215 @@
+{
+  "id": "southern-africa",
+  "name": "Afrique australe",
+  "color": "#a3324f",
+  "before": "À Blombos, sur la côte sud-africaine, des ocres gravées ont environ 75 000 ans : parmi les plus anciens signes humains connus.",
+  "eras": [
+    {
+      "id": "southern-africa-san",
+      "name": "San et Khoïkhoï",
+      "start": -3000,
+      "end": 1900,
+      "approximate": true,
+      "text": "Chasseurs-cueilleurs, puis éleveurs, auteurs d'un art rupestre immense, du Drakensberg à la Namibie. Leurs descendants vivent toujours dans la région.",
+      "debated": "Comme pour les nations aborigènes, une longue barre signale surtout le manque de repères datés, pas une absence d'histoire.",
+      "dates": [
+        {
+          "year": 1,
+          "text": "L'élevage du mouton atteint l'extrême sud (vers)"
+        }
+      ]
+    },
+    {
+      "id": "southern-africa-iron-age",
+      "name": "Premiers agriculteurs",
+      "start": 200,
+      "end": 1000,
+      "approximate": true,
+      "text": "Villages d'éleveurs et de forgerons de langues bantoues, installés parmi les San et les Khoïkhoï.",
+      "dates": [
+        {
+          "year": 300,
+          "text": "Villages au sud du Limpopo (vers)",
+          "label": "Limpopo"
+        },
+        {
+          "year": 500,
+          "text": "Têtes de terre cuite de Lydenburg (vers)"
+        }
+      ]
+    },
+    {
+      "id": "southern-africa-zimbabwe",
+      "name": "Grand Zimbabwe",
+      "start": 1100,
+      "end": 1450,
+      "approximate": true,
+      "text": "Grande cité de pierre sans mortier, enrichie par le bétail et par l'or vendu à la côte swahilie.",
+      "debated": "L'apogée est placé entre 1300 et 1450. Les premières occupations sont plus anciennes.",
+      "dates": [
+        {
+          "year": 1350,
+          "text": "Apogée de la cité (XIVe siècle)",
+          "label": "Grand Zimbabwe"
+        }
+      ]
+    },
+    {
+      "id": "southern-africa-mapungubwe",
+      "name": "Mapungubwe",
+      "start": 1220,
+      "end": 1300,
+      "approximate": true,
+      "text": "Sur le Limpopo, un royaume où l'élite vit au sommet d'une colline, séparée du peuple.",
+      "dates": [
+        {
+          "year": 1250,
+          "text": "Rhinocéros d'or de Mapungubwe (vers)"
+        }
+      ]
+    },
+    {
+      "id": "southern-africa-mutapa",
+      "name": "Mutapa, Torwa et Rozvi",
+      "start": 1450,
+      "end": 1840,
+      "approximate": true,
+      "text": "Héritiers de Grand Zimbabwe : cités de pierre de Khami et de Danangombe, or et résistance aux Portugais.",
+      "dates": [
+        {
+          "year": 1693,
+          "text": "Les Rozvi chassent les Portugais du plateau (vers)",
+          "label": "Rozvi"
+        }
+      ]
+    },
+    {
+      "id": "southern-africa-cape",
+      "name": "Le Cap et les républiques boers",
+      "start": 1652,
+      "end": 1910,
+      "foreignRule": true,
+      "text": "Une escale néerlandaise devient colonie de peuplement, puis britannique. Les Boers partent fonder leurs États.",
+      "dates": [
+        {
+          "year": 1652,
+          "text": "Les Néerlandais fondent Le Cap",
+          "label": "Le Cap"
+        },
+        {
+          "year": 1806,
+          "text": "Le Cap devient britannique"
+        },
+        {
+          "year": 1835,
+          "text": "Grand Trek"
+        },
+        {
+          "year": 1867,
+          "text": "Découverte de diamants"
+        },
+        {
+          "year": 1899,
+          "text": "Guerre des Boers"
+        }
+      ]
+    },
+    {
+      "id": "southern-africa-zulus",
+      "name": "Zoulous, Sotho, Ndebele",
+      "start": 1816,
+      "end": 1897,
+      "text": "De nouveaux royaumes naissent de guerres et de migrations, puis affrontent Boers et Britanniques.",
+      "dates": [
+        {
+          "year": 1816,
+          "text": "Shaka prend la tête des Zoulous",
+          "label": "Shaka"
+        },
+        {
+          "year": 1879,
+          "text": "Victoire zouloue d'Isandlwana"
+        }
+      ]
+    },
+    {
+      "id": "southern-africa-colonial",
+      "name": "Autres colonies",
+      "start": 1884,
+      "end": 1990,
+      "foreignRule": true,
+      "text": "Sud-Ouest africain allemand puis sud-africain, Rhodésies britanniques, Mozambique portugais.",
+      "dates": [
+        {
+          "year": 1896,
+          "text": "Soulèvement des Shona et des Ndebele"
+        },
+        {
+          "year": 1904,
+          "text": "Génocide des Herero et des Nama",
+          "label": "Herero"
+        },
+        {
+          "year": 1964,
+          "text": "Guerre d'indépendance du Mozambique"
+        }
+      ]
+    },
+    {
+      "id": "southern-africa-apartheid",
+      "name": "Union sud-africaine et apartheid",
+      "start": 1910,
+      "end": 1994,
+      "text": "Un État dirigé par la minorité blanche, qui érige la ségrégation en système à partir de 1948.",
+      "dates": [
+        {
+          "year": 1913,
+          "text": "Loi foncière : les Noirs exclus de la plupart des terres"
+        },
+        {
+          "year": 1948,
+          "text": "Début officiel de l'apartheid",
+          "label": "Apartheid"
+        },
+        {
+          "year": 1960,
+          "text": "Massacre de Sharpeville"
+        },
+        {
+          "year": 1990,
+          "text": "Libération de Nelson Mandela"
+        }
+      ]
+    },
+    {
+      "id": "southern-africa-contemporary",
+      "name": "États indépendants",
+      "start": 1964,
+      "end": null,
+      "text": "De la Zambie à la Namibie, des indépendances longtemps retardées par les régimes de minorité blanche.",
+      "dates": [
+        {
+          "year": 1964,
+          "text": "Indépendance de la Zambie et du Malawi"
+        },
+        {
+          "year": 1975,
+          "text": "Indépendance du Mozambique"
+        },
+        {
+          "year": 1980,
+          "text": "Indépendance du Zimbabwe"
+        },
+        {
+          "year": 1990,
+          "text": "Indépendance de la Namibie"
+        },
+        {
+          "year": 1994,
+          "text": "Mandela président",
+          "label": "Mandela"
+        }
+      ]
+    }
+  ]
+}
